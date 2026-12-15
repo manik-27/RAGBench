@@ -7,8 +7,11 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
+from .benchmark import benchmark
+from .config import Settings
 from .evaluation import evaluate
 from .models import (
+    BenchmarkRequest,
     Dataset,
     DatasetInput,
     Document,
@@ -18,13 +21,17 @@ from .models import (
     QueryResponse,
 )
 from .pipeline import chunk_document, run_query
+from .providers import DeterministicEmbedder, build_embedder, build_generator
 from .store import Store
 
 
-def create_app(store: Store | None = None) -> FastAPI:
+def create_app(store: Store | None = None, settings: Settings | None = None) -> FastAPI:
     app = FastAPI(title="RAGBench", version="0.1.0", description="Evaluate RAG systems with repeatable datasets.")
     app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:8000"], allow_methods=["*"], allow_headers=["*"])
     app.state.store = store or Store()
+    app.state.settings = settings or Settings.from_env()
+    app.state.embedder = build_embedder(app.state.settings)
+    app.state.generator = build_generator(app.state.settings)
     static_dir = Path(__file__).resolve().parent.parent / "static"
     app.mount("/static", StaticFiles(directory=static_dir), name="static")
 
@@ -40,12 +47,17 @@ def create_app(store: Store | None = None) -> FastAPI:
     def overview() -> dict:
         active_store = app.state.store
         return {"documents": len(active_store.documents), "chunks": len(active_store.chunks),
-                "datasets": len(active_store.datasets), "reports": [r.model_dump(mode="json") for r in active_store.reports[-5:] ]}
+                "datasets": len(active_store.datasets), "embedding_model": app.state.embedder.name,
+                "generation_provider": app.state.generator.name,
+                "reports": [r.model_dump(mode="json") for r in active_store.reports[-5:]]}
 
     @app.post("/api/documents", status_code=201)
     def ingest(payload: DocumentInput) -> dict:
         document = Document(**payload.model_dump())
-        chunks = chunk_document(document)
+        try:
+            chunks = chunk_document(document, app.state.embedder)
+        except RuntimeError as exc:
+            raise HTTPException(status_code=503, detail=str(exc)) from exc
         app.state.store.add_document(document, chunks)
         return {"document": document.model_dump(mode="json"), "chunks_created": len(chunks)}
 
@@ -55,7 +67,11 @@ def create_app(store: Store | None = None) -> FastAPI:
 
     @app.post("/api/query", response_model=QueryResponse)
     def query(payload: QueryRequest) -> QueryResponse:
-        answer, contexts, latency, usage = run_query(payload.question, app.state.store.chunks, payload.top_k)
+        try:
+            answer, contexts, latency, usage = run_query(payload.question, app.state.store.chunks, payload.top_k,
+                                                          app.state.embedder, app.state.generator)
+        except RuntimeError as exc:
+            raise HTTPException(status_code=503, detail=str(exc)) from exc
         return QueryResponse(answer=answer, contexts=contexts, latency_ms=latency, token_usage=usage)
 
     @app.post("/api/datasets", status_code=201)
@@ -75,13 +91,37 @@ def create_app(store: Store | None = None) -> FastAPI:
             raise HTTPException(status_code=404, detail="Dataset not found")
         if not app.state.store.chunks:
             raise HTTPException(status_code=400, detail="Ingest documents before evaluating")
-        report = evaluate(dataset, app.state.store)
+        report = evaluate(dataset, app.state.store, app.state.embedder, app.state.generator)
         app.state.store.add_report(report)
         return report
 
     @app.get("/api/reports")
     def reports() -> list[dict]:
         return [report.model_dump(mode="json") for report in app.state.store.reports]
+
+    @app.post("/api/benchmarks")
+    def run_benchmark(payload: BenchmarkRequest) -> dict:
+        dataset = next((item for item in app.state.store.datasets if item.id == payload.dataset_id), None)
+        if not dataset:
+            raise HTTPException(status_code=404, detail="Dataset not found")
+        if not app.state.store.chunks:
+            raise HTTPException(status_code=400, detail="Ingest documents before benchmarking")
+
+        def resolve_embedder(backend: str | None):
+            if backend == "deterministic":
+                return DeterministicEmbedder()
+            return app.state.embedder
+
+        try:
+            report = benchmark(dataset, app.state.store, payload.configurations, resolve_embedder, app.state.generator)
+        except RuntimeError as exc:
+            raise HTTPException(status_code=503, detail=str(exc)) from exc
+        app.state.store.add_benchmark(report)
+        return report.model_dump(mode="json")
+
+    @app.get("/api/benchmarks")
+    def benchmarks() -> list[dict]:
+        return [report.model_dump(mode="json") for report in app.state.store.benchmarks]
 
     return app
 

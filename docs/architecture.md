@@ -9,10 +9,10 @@ Browser / API client
  FastAPI routes ──────► Store (atomic JSON workspace file)
        │                         ▲
        ▼                         │
- Ingestion: document → overlapping chunks → local embeddings
+ Ingestion: document → overlapping chunks → Sentence Transformer embeddings → persisted vectors
        │
        ▼
- Query: question → embedding → cosine-ranked chunks → grounded answer
+ Query: question → embedding → cosine-ranked chunks → grounded answer with source titles
        │
        ▼
  Evaluation: fixed dataset → query runs → metric aggregation → persisted report
@@ -21,8 +21,10 @@ Browser / API client
 ## Boundaries
 
 - `models.py` defines the API and persisted domain shapes.
-- `pipeline.py` owns chunking, embedding, ranking, answer generation, and token estimation. Its narrow functions are the provider-replacement seam.
-- `evaluation.py` derives reproducible metric reports from a dataset and the current indexed corpus.
+- `providers.py` separates Sentence Transformer embeddings, the deterministic test double, the local extractive generator, and the OpenAI-compatible adapter. Provider credentials remain process-local.
+- `pipeline.py` owns chunking, ranking, answer assembly, and token estimation. Embeddings are stored with an explicit `embedding_model` identity.
+- `evaluation.py` derives reproducible rank metrics (Recall@K, Precision@K, MRR, nDCG@K) only from supplied relevance ground truth; faithfulness and answer relevance are labeled heuristics.
+- `benchmark.py` runs named configurations and persists latency, throughput, memory, and comparison metrics.
 - `store.py` provides a small atomic local persistence boundary. A relational database can replace it without changing callers.
 - `app.py` is the HTTP composition layer. `static/` is intentionally framework-free, reducing operational overhead for an internal workbench.
 
@@ -30,7 +32,7 @@ Browser / API client
 
 Datasets live as explicit question/reference/expected-source records. Save representative datasets under `datasets/` for review, then post them to the API to create a run. Reports include the run timestamp and every case-level result, so an aggregate score always has inspectable evidence.
 
-The default embedding and answer steps are deterministic; identical corpus and dataset produce stable content metrics. Latency naturally varies by machine. When replacing providers, record model/version, chunk configuration, and corpus revision beside the dataset to preserve comparability.
+The deterministic backend exists for tests. For production embeddings, model downloads and hardware can affect runtime; persist the model name, chunk configuration, corpus revision, and dataset revision with results to preserve comparability. Latency and memory naturally vary by machine.
 
 ## Production extension path
 

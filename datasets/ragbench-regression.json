@@ -1,0 +1,15 @@
+{
+  "name": "RAGBench regression",
+  "cases": [
+    {
+      "question": "Which retrieval quality metrics are available?",
+      "reference_answer": "Recall at K, Precision at K, MRR, and nDCG at K are available when relevance ground truth is provided.",
+      "expected_document_titles": ["RAGBench metrics"]
+    },
+    {
+      "question": "When is the local generator used?",
+      "reference_answer": "The local extractive generator is used when no OpenAI-compatible API key is configured.",
+      "expected_document_titles": ["RAGBench generation"]
+    }
+  ]
+}

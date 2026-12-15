@@ -24,6 +24,7 @@ class Chunk(BaseModel):
     content: str
     ordinal: int
     embedding: list[float]
+    embedding_model: str = "unknown"
 
 
 class Document(BaseModel):
@@ -58,6 +59,7 @@ class DatasetCase(BaseModel):
     question: str = Field(min_length=2)
     reference_answer: str = ""
     expected_document_titles: list[str] = []
+    expected_chunk_ids: list[str] = []
 
 
 class DatasetInput(BaseModel):
@@ -81,6 +83,8 @@ class CaseResult(BaseModel):
     answer_relevance: float
     latency_ms: float
     total_tokens: int
+    retrieval_metrics: dict[str, float] = {}
+    metric_kind: Literal["heuristic", "llm_judge"] = "heuristic"
 
 
 class EvaluationReport(BaseModel):
@@ -91,3 +95,33 @@ class EvaluationReport(BaseModel):
     cases: list[CaseResult]
     summary: dict[str, float]
     status: Literal["completed"] = "completed"
+    methodology: str = "heuristic"
+
+
+class BenchmarkConfig(BaseModel):
+    name: str = Field(min_length=1, max_length=100)
+    top_k: int = Field(default=4, ge=1, le=12)
+    embedding_backend: Literal["sentence-transformers", "deterministic"] | None = None
+
+
+class BenchmarkRequest(BaseModel):
+    dataset_id: str
+    configurations: list[BenchmarkConfig] = Field(min_length=1, max_length=10)
+
+
+class BenchmarkRun(BaseModel):
+    name: str
+    top_k: int
+    embedding_model: str
+    cases_per_second: float
+    latency_ms: float
+    peak_memory_mb: float | None = None
+    metrics: dict[str, float]
+
+
+class BenchmarkReport(BaseModel):
+    id: str = Field(default_factory=lambda: str(uuid4()))
+    dataset_id: str
+    dataset_name: str
+    created_at: datetime = Field(default_factory=utc_now)
+    runs: list[BenchmarkRun]
