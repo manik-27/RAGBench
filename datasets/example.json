@@ -1,0 +1,10 @@
+{
+  "name": "Reference checks",
+  "cases": [
+    {
+      "question": "How is faithfulness measured?",
+      "reference_answer": "Faithfulness measures whether answer claims are supported by retrieved context.",
+      "expected_document_titles": ["RAGBench reference notes"]
+    }
+  ]
+}
