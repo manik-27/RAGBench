@@ -13,15 +13,19 @@ def estimate_tokens(text: str) -> int:
 
 
 def cosine(left: list[float], right: list[float]) -> float:
+    if len(left) != len(right):
+        raise ValueError("Cannot compare embeddings with different dimensions")
     return sum(a * b for a, b in zip(left, right))
 
 
 def chunk_document(document: Document, embedder: EmbeddingProvider, size: int = 140, overlap: int = 30) -> list[Chunk]:
+    if size < 1 or overlap < 0 or overlap >= size:
+        raise ValueError("Chunk size must be positive and overlap must be smaller than size")
     words = document.content.split()
     if not words:
         return []
     draft_chunks: list[tuple[int, str]] = []
-    step = max(1, size - overlap)
+    step = size - overlap
     for ordinal, start in enumerate(range(0, len(words), step)):
         segment = " ".join(words[start : start + size])
         if segment:
@@ -36,6 +40,9 @@ def chunk_document(document: Document, embedder: EmbeddingProvider, size: int = 
 
 def retrieve(question: str, chunks: Iterable[Chunk], top_k: int, embedder: EmbeddingProvider) -> list[RetrievedChunk]:
     query_embedding = embedder.embed([question])[0]
+    chunks = list(chunks)
+    if any(chunk.embedding_model != embedder.name for chunk in chunks):
+        raise ValueError("Indexed embeddings do not match the configured model; re-index the corpus")
     ranked = sorted(
         ((cosine(query_embedding, chunk.embedding), chunk) for chunk in chunks),
         key=lambda item: item[0], reverse=True,

@@ -1,43 +1,41 @@
-# Architecture
+# Evidence and reproducibility
 
-## Request flow
+The browser imports the same engine as the Node benchmark. The local FastAPI service uses a Node subprocess to call that engine for advanced search. The original Python pipeline and persisted JSON report formats remain available through the classic endpoints.
 
-```text
-Browser / API client
-       │
-       ▼
- FastAPI routes ──────► Store (atomic JSON workspace file)
-       │                         ▲
-       ▼                         │
- Ingestion: document → overlapping chunks → Sentence Transformer embeddings → persisted vectors
-       │
-       ▼
- Query: question → embedding → cosine-ranked chunks → grounded answer with source titles
-       │
-       ▼
- Evaluation: fixed dataset → query runs → metric aggregation → persisted report
+```mermaid
+flowchart LR
+  A[PDF.js or text] --> B[Browser memory]
+  C[Stanford suite and cached MiniLM vectors] --> B
+  B --> D[Search engine]
+  E[FastAPI upload and pypdf] --> F[Local JSON store]
+  F --> G[Python embedding provider]
+  G --> D
+  D --> H[Ranked chunks and cited sentence]
+  H --> I[Case checks and comparison]
+  I --> J[Review gate and JSON export]
+  H --> K[Redacted query measurements]
 ```
 
-## Boundaries
+## Dataset and licenses
 
-- `models.py` defines the API and persisted domain shapes.
-- `providers.py` separates Sentence Transformer embeddings, the deterministic test double, the local extractive generator, and the OpenAI-compatible adapter. Provider credentials remain process-local.
-- `pipeline.py` owns chunking, ranking, answer assembly, and token estimation. Embeddings are stored with an explicit `embedding_model` identity.
-- `evaluation.py` derives reproducible rank metrics (Recall@K, Precision@K, MRR, nDCG@K) only from supplied relevance ground truth; faithfulness and answer relevance are labeled heuristics.
-- `benchmark.py` runs named configurations and persists latency, throughput, memory, and comparison metrics.
-- `store.py` provides a small atomic local persistence boundary. A relational database can replace it without changing callers.
-- `app.py` is the HTTP composition layer. `static/` is intentionally framework-free, reducing operational overhead for an internal workbench.
+[Stanford SQuAD 2.0](https://rajpurkar.github.io/SQuAD-explorer/) by Rajpurkar, Jia, Liang and contributors, with Wikipedia passages and crowd-authored questions. The selected and reformatted dataset in static/suite.json and its derived benchmark data are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Source IDs retain the Wikipedia article name and zero-based paragraph index. Original question IDs are preserved. PDF.js is redistributed with its [Apache license](../static/PDF-LICENSE.txt). [MiniLM model card](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2).
 
-## Data and reproducibility
+Download [dev-v2.0.json](https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json), SHA-256 80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8. Run from the checkout with the ml extra installed.
 
-Datasets live as explicit question/reference/expected-source records. Save representative datasets under `datasets/` for review, then post them to the API to create a run. Reports include the run timestamp and every case-level result, so an aggregate score always has inspectable evidence.
+```sh
+python scripts/sample.py /path/to/dev-v2.0.json
+python scripts/embed.py sentence-transformers/all-MiniLM-L6-v2
+node scripts/bench.mjs
+```
 
-The deterministic backend exists for tests. For production embeddings, model downloads and hardware can affect runtime; persist the model name, chunk configuration, corpus revision, and dataset revision with results to preserve comparability. Latency and memory naturally vary by machine.
+The sampler takes up to two eligible passages per article and the first four answerable and first impossible questions per passage. All answer offsets were checked programmatically. Impossible labels apply to the original paragraph and might be answerable elsewhere. No independent human verification or difficulty annotation was performed. The 70 passages yield 280 answerable and 70 adversarial no-answer cases. Every third passage supplies validation questions (115), leaving 235 for testing. Topics can overlap across splits. These splits are internal to the original development set. The 451 cached 384-dimensional normalized embeddings were generated with Sentence Transformers 6.3.0 on CPU, rounded to five decimals. Use the checked-in vectors for exact replay because upstream model revisions can change.
 
-## Production extension path
+## Interpretation
 
-1. Replace `embed()` with a versioned embedding adapter and persist its model identifier.
-2. Replace `generate_answer()` with a constrained LLM prompt that emits citations to retrieved chunk IDs.
-3. Add model-judge metrics with a fixed rubric and sampled human calibration.
-4. Move `Store` to Postgres/object storage and attach corpus/dataset/retriever revisions to each report.
-5. Add authentication, rate limiting, audit logging, and a narrowly configured CORS allowlist before exposing the service outside a trusted environment.
+Chunks overlap by one fifth. IDs combine source ID and word offset. Context represents each term by its passage occurrences and sums weighted term vectors. BM25 uses k1=1.2 and b=.75. Fusion adds reciprocal ranks with offset 60. Reranking adds 0.025 times the best sentence's IDF-weighted question coverage over the leading ten or K candidates, whichever is larger. Coverage below the configured floor leads to abstention. The injection filter and numeric disagreement detector are narrow heuristics. No tools execute retrieved instructions.
+
+Each answerable case has one relevant source. Only its first hit counts, with precision divided by K. Answer pass requires a normalized reference phrase in the extracted sentence and a citation to the right source. An impossible case passes on abstention. F1 uses unique normalized tokens. Faithfulness tests literal inclusion in the cited passage. These proxies cannot establish truth or entailment. Tokens approximate four characters each.
+
+A run hashes the ordered corpus and selected cases together and hashes the retrieval settings separately. Comparisons reject mismatched input versions. The gate blocks if pass-rate loss exceeds the selected limit or mean search time exceeds its ceiling. Otherwise any individual regression flags review. The gate is advisory in the UI. Validation trials maximize pass rate plus 0.2 times MRR minus 0.001 times mean milliseconds. Timing noise may change near ties. No held-out results enter selection.
+
+The browser records only query timestamps, citation flags, elapsed search time, estimated tokens and scenario cost. The local /api/monitor retains the latest 500 /api/search events in process memory and includes embedding and process startup in elapsed time. Alerts use the latest ten queries, warn below 70% cited after five requests or above 500 ms mean latency, and flag a drop above 15 points across two complete windows. Misses are uncited queries, including valid abstentions. Neither monitor observes ground-truth correctness. There is no cross-user telemetry, distributed service, production SLA or independent LLM judge.

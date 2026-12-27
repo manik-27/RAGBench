@@ -3,6 +3,7 @@ from __future__ import annotations
 import resource
 import time
 from statistics import fmean
+from types import SimpleNamespace
 
 from .evaluation import evaluate
 from .models import BenchmarkConfig, BenchmarkReport, BenchmarkRun, Dataset
@@ -24,7 +25,11 @@ def benchmark(dataset: Dataset, store: Store, configurations: list[BenchmarkConf
     for config in configurations:
         embedder = resolve_embedder(config.embedding_backend)
         started = time.perf_counter()
-        report = evaluate(dataset, store, embedder, generator, config.top_k)
+        chunks = store.chunks
+        vectors = embedder.embed([chunk.content for chunk in chunks])
+        converted = [chunk.model_copy(update={"embedding": vector, "embedding_model": embedder.name})
+                     for chunk, vector in zip(chunks, vectors, strict=True)]
+        report = evaluate(dataset, SimpleNamespace(chunks=converted), embedder, generator, config.top_k)
         elapsed = time.perf_counter() - started
         runs.append(BenchmarkRun(name=config.name, top_k=config.top_k, embedding_model=embedder.name,
                                  cases_per_second=round(len(dataset.cases) / max(elapsed, 0.0001), 3),

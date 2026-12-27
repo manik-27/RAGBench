@@ -1,0 +1,49 @@
+"""Run against a local server or the public static deployment."""
+
+import sys
+
+from playwright.sync_api import sync_playwright
+
+with sync_playwright() as p:
+    browser = p.chromium.launch()
+    page = browser.new_page()
+    page.set_default_timeout(10000)
+    page.on("pageerror", lambda e: print(str(e)[:100]))
+    page.goto(sys.argv[1])
+
+    def click(name):
+        page.get_by_role("button", name=name, exact=True).click()
+
+    click("Run comparison")
+    page.locator("#decision").filter(has_text="regressions").wait_for()
+    print(page.locator("#decision").inner_text())
+    page.locator("details summary").first.click()
+    assert "Reference" in page.locator("details").first.inner_text()
+    click("Optimize")
+    click("Run four trials")
+    assert page.locator("tbody tr").count() == 4
+    click("Safety")
+    assert page.locator("section em").all_text_contents() == ["Pass"] * 4
+    click("Sources")
+    page.locator("#title").fill("Browser fixture")
+    page.locator("#body").fill("Holiday approvals require a signed letter.")
+    click("Index privately")
+    page.locator("#file").set_input_files("tests/guide.pdf")
+    page.locator("#title").fill("Coastal fixture")
+    click("Index privately")
+    page.get_by_text("Indexed Coastal fixture", exact=True).wait_for()
+    click("Test")
+    page.locator("#q").fill("What do holiday approvals require?")
+    click("Retrieve evidence")
+    assert "signed letter" in page.locator("blockquote").inner_text()
+    click("Monitor")
+    assert page.locator("tbody tr").count() == 1
+    fresh = browser.new_page(viewport={"width": 375, "height": 780})
+    fresh.goto(sys.argv[1])
+    fresh.get_by_role("button", name="Sources", exact=True).click()
+    assert "Browser fixture" not in fresh.locator("body").inner_text()
+    assert fresh.evaluate("document.documentElement.scrollWidth<=innerWidth")
+    print(
+        "Comparison, evidence, optimizer, safety, private indexing, query, monitoring, mobile isolation passed"
+    )
+    browser.close()

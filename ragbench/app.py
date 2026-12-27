@@ -22,6 +22,7 @@ from .models import (
 )
 from .pipeline import chunk_document, run_query
 from .providers import DeterministicEmbedder, build_embedder, build_generator
+from .reliability import mount
 from .store import Store
 
 
@@ -56,7 +57,7 @@ def create_app(store: Store | None = None, settings: Settings | None = None) -> 
         document = Document(**payload.model_dump())
         try:
             chunks = chunk_document(document, app.state.embedder)
-        except RuntimeError as exc:
+        except (RuntimeError, ValueError) as exc:
             raise HTTPException(status_code=503, detail=str(exc)) from exc
         app.state.store.add_document(document, chunks)
         return {"document": document.model_dump(mode="json"), "chunks_created": len(chunks)}
@@ -70,7 +71,7 @@ def create_app(store: Store | None = None, settings: Settings | None = None) -> 
         try:
             answer, contexts, latency, usage = run_query(payload.question, app.state.store.chunks, payload.top_k,
                                                           app.state.embedder, app.state.generator)
-        except RuntimeError as exc:
+        except (RuntimeError, ValueError) as exc:
             raise HTTPException(status_code=503, detail=str(exc)) from exc
         return QueryResponse(answer=answer, contexts=contexts, latency_ms=latency, token_usage=usage)
 
@@ -110,6 +111,9 @@ def create_app(store: Store | None = None, settings: Settings | None = None) -> 
         def resolve_embedder(backend: str | None):
             if backend == "deterministic":
                 return DeterministicEmbedder()
+            if backend == 'sentence-transformers':
+                from .providers import SentenceTransformerEmbedder
+                return SentenceTransformerEmbedder(app.state.settings.embedding_model)
             return app.state.embedder
 
         try:
@@ -123,6 +127,8 @@ def create_app(store: Store | None = None, settings: Settings | None = None) -> 
     def benchmarks() -> list[dict]:
         return [report.model_dump(mode="json") for report in app.state.store.benchmarks]
 
+    mount(app)
+    app.mount("/", StaticFiles(directory=static_dir), name="web")
     return app
 
 
