@@ -19,6 +19,15 @@ with sync_playwright() as p:
     print(page.locator("#decision").inner_text())
     page.locator("details summary").first.click()
     assert "Reference" in page.locator("details").first.inner_text()
+    click("Evaluate")
+    page.get_by_text("Evaluate an external API", exact=True).click()
+    assert "Recorded loopback" in page.locator("body").inner_text()
+    click("Use GeoNames")
+    page.get_by_text("Use SQuAD", exact=True).wait_for()
+    click("Run comparison")
+    page.locator("#decision").filter(has_text="regression").wait_for()
+    assert page.locator("details > summary").count() >= 160
+    print("GeoNames and recorded local API report passed")
     click("Optimize")
     click("Run seven trials")
     assert page.locator("tbody tr").count() == 7

@@ -1,0 +1,8 @@
+{
+ "candidate":{"mode":"hybrid","model":"MiniLM","size":120,"k":3,"min":0.36,"rerank":true,"rate":0},
+ "maxNewFailures":0,
+ "maxAccuracyDrop":0,
+ "maxRecallDrop":0,
+ "maxMrrDrop":0,
+ "maxMeanMs":100
+}

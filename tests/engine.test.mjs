@@ -86,3 +86,22 @@ test("controls isolate reranking at fixed depth", () => {
     assert.equal(run.version, report.controls[i].version);
   }
 });
+
+test("GeoNames holdout, labels and matched retrieval", async () => {
+  const geo = read("geo"),
+    vectors = read("geo-vectors");
+  const validation = new Set(
+    geo.cases.filter((c) => c.split === "validation").map((c) => c.source),
+  );
+  const held = geo.cases.filter((c) => c.split === "test");
+  assert.equal(held.length, 160);
+  assert.equal(held.filter((c) => !c.refs.length).length, 40);
+  for (const c of held) {
+    assert.ok(!validation.has(c.source));
+    const passage = geo.docs.find((d) => d.id === c.source);
+    for (const ref of c.refs) assert.ok(passage.content.includes(ref));
+  }
+  const { base, next } = await regression(geo, vectors);
+  assert.deepEqual({ ...base.cfg, mode: "hybrid" }, next.cfg);
+  assert.equal(next.version, read("geo-report").candidate.version);
+});

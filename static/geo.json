@@ -1,0 +1,2646 @@
+{
+  "docs": [
+    {
+      "id": "geo-798549",
+      "title": "Romania",
+      "url": "https://www.geonames.org/798549/",
+      "content": "The capital of Romania is Bucharest. Romania uses the currency code RON. The country domain of Romania is .ro. Romania has the three-letter ISO code ROU and the two-letter code RO."
+    },
+    {
+      "id": "geo-1655842",
+      "title": "Laos",
+      "url": "https://www.geonames.org/1655842/",
+      "content": "The capital of Laos is Vientiane. Laos uses the currency code LAK. The country domain of Laos is .la. Laos has the three-letter ISO code LAO and the two-letter code LA."
+    },
+    {
+      "id": "geo-2103350",
+      "title": "Solomon Islands",
+      "url": "https://www.geonames.org/2103350/",
+      "content": "The capital of Solomon Islands is Honiara. Solomon Islands uses the currency code SBD. The country domain of Solomon Islands is .sb. Solomon Islands has the three-letter ISO code SLB and the two-letter code SB."
+    },
+    {
+      "id": "geo-3437598",
+      "title": "Paraguay",
+      "url": "https://www.geonames.org/3437598/",
+      "content": "The capital of Paraguay is Asuncion. Paraguay uses the currency code PYG. The country domain of Paraguay is .py. Paraguay has the three-letter ISO code PRY and the two-letter code PY."
+    },
+    {
+      "id": "geo-7626836",
+      "title": "Curacao",
+      "url": "https://www.geonames.org/7626836/",
+      "content": "The capital of Curacao is  Willemstad. Curacao uses the currency code XCG. The country domain of Curacao is .cw. Curacao has the three-letter ISO code CUW and the two-letter code CW."
+    },
+    {
+      "id": "geo-2275384",
+      "title": "Liberia",
+      "url": "https://www.geonames.org/2275384/",
+      "content": "The capital of Liberia is Monrovia. Liberia uses the currency code LRD. The country domain of Liberia is .lr. Liberia has the three-letter ISO code LBR and the two-letter code LR."
+    },
+    {
+      "id": "geo-3576468",
+      "title": "Saint Lucia",
+      "url": "https://www.geonames.org/3576468/",
+      "content": "The capital of Saint Lucia is Castries. Saint Lucia uses the currency code XCD. The country domain of Saint Lucia is .lc. Saint Lucia has the three-letter ISO code LCA and the two-letter code LC."
+    },
+    {
+      "id": "geo-2363686",
+      "title": "Togo",
+      "url": "https://www.geonames.org/2363686/",
+      "content": "The capital of Togo is Lome. Togo uses the currency code XOF. The country domain of Togo is .tg. Togo has the three-letter ISO code TGO and the two-letter code TG."
+    },
+    {
+      "id": "geo-2629691",
+      "title": "Iceland",
+      "url": "https://www.geonames.org/2629691/",
+      "content": "The capital of Iceland is Reykjavik. Iceland uses the currency code ISK. The country domain of Iceland is .is. Iceland has the three-letter ISO code ISL and the two-letter code IS."
+    },
+    {
+      "id": "geo-7909807",
+      "title": "South Sudan",
+      "url": "https://www.geonames.org/7909807/",
+      "content": "The capital of South Sudan is Juba. South Sudan uses the currency code SSP. The country domain of South Sudan is .ss. South Sudan has the three-letter ISO code SSD and the two-letter code SS."
+    },
+    {
+      "id": "geo-3374766",
+      "title": "Cabo Verde",
+      "url": "https://www.geonames.org/3374766/",
+      "content": "The capital of Cabo Verde is Praia. Cabo Verde uses the currency code CVE. The country domain of Cabo Verde is .cv. Cabo Verde has the three-letter ISO code CPV and the two-letter code CV."
+    },
+    {
+      "id": "geo-2400553",
+      "title": "Gabon",
+      "url": "https://www.geonames.org/2400553/",
+      "content": "The capital of Gabon is Libreville. Gabon uses the currency code XAF. The country domain of Gabon is .ga. Gabon has the three-letter ISO code GAB and the two-letter code GA."
+    },
+    {
+      "id": "geo-3573511",
+      "title": "Anguilla",
+      "url": "https://www.geonames.org/3573511/",
+      "content": "The capital of Anguilla is The Valley. Anguilla uses the currency code XCD. The country domain of Anguilla is .ai. Anguilla has the three-letter ISO code AIA and the two-letter code AI."
+    },
+    {
+      "id": "geo-1282588",
+      "title": "British Indian Ocean Territory",
+      "url": "https://www.geonames.org/1282588/",
+      "content": "The capital of British Indian Ocean Territory is Diego Garcia. British Indian Ocean Territory uses the currency code USD. The country domain of British Indian Ocean Territory is .io. British Indian Ocean Territory has the three-letter ISO code IOT and the two-letter code IO."
+    },
+    {
+      "id": "geo-3202326",
+      "title": "Croatia",
+      "url": "https://www.geonames.org/3202326/",
+      "content": "The capital of Croatia is Zagreb. Croatia uses the currency code EUR. The country domain of Croatia is .hr. Croatia has the three-letter ISO code HRV and the two-letter code HR."
+    },
+    {
+      "id": "geo-2264397",
+      "title": "Portugal",
+      "url": "https://www.geonames.org/2264397/",
+      "content": "The capital of Portugal is Lisbon. Portugal uses the currency code EUR. The country domain of Portugal is .pt. Portugal has the three-letter ISO code PRT and the two-letter code PT."
+    },
+    {
+      "id": "geo-2080185",
+      "title": "Marshall Islands",
+      "url": "https://www.geonames.org/2080185/",
+      "content": "The capital of Marshall Islands is Majuro. Marshall Islands uses the currency code USD. The country domain of Marshall Islands is .mh. Marshall Islands has the three-letter ISO code MHL and the two-letter code MH."
+    },
+    {
+      "id": "geo-3572887",
+      "title": "Bahamas",
+      "url": "https://www.geonames.org/3572887/",
+      "content": "The capital of Bahamas is Nassau. Bahamas uses the currency code BSD. The country domain of Bahamas is .bs. Bahamas has the three-letter ISO code BHS and the two-letter code BS."
+    },
+    {
+      "id": "geo-2245662",
+      "title": "Senegal",
+      "url": "https://www.geonames.org/2245662/",
+      "content": "The capital of Senegal is Dakar. Senegal uses the currency code XOF. The country domain of Senegal is .sn. Senegal has the three-letter ISO code SEN and the two-letter code SN."
+    },
+    {
+      "id": "geo-3057568",
+      "title": "Slovakia",
+      "url": "https://www.geonames.org/3057568/",
+      "content": "The capital of Slovakia is Bratislava. Slovakia uses the currency code EUR. The country domain of Slovakia is .sk. Slovakia has the three-letter ISO code SVK and the two-letter code SK."
+    },
+    {
+      "id": "geo-3190538",
+      "title": "Slovenia",
+      "url": "https://www.geonames.org/3190538/",
+      "content": "The capital of Slovenia is Ljubljana. Slovenia uses the currency code EUR. The country domain of Slovenia is .si. Slovenia has the three-letter ISO code SVN and the two-letter code SI."
+    },
+    {
+      "id": "geo-3658394",
+      "title": "Ecuador",
+      "url": "https://www.geonames.org/3658394/",
+      "content": "The capital of Ecuador is Quito. Ecuador uses the currency code USD. The country domain of Ecuador is .ec. Ecuador has the three-letter ISO code ECU and the two-letter code EC."
+    },
+    {
+      "id": "geo-690791",
+      "title": "Ukraine",
+      "url": "https://www.geonames.org/690791/",
+      "content": "The capital of Ukraine is Kyiv. Ukraine uses the currency code UAH. The country domain of Ukraine is .ua. Ukraine has the three-letter ISO code UKR and the two-letter code UA."
+    },
+    {
+      "id": "geo-719819",
+      "title": "Hungary",
+      "url": "https://www.geonames.org/719819/",
+      "content": "The capital of Hungary is Budapest. Hungary uses the currency code HUF. The country domain of Hungary is .hu. Hungary has the three-letter ISO code HUN and the two-letter code HU."
+    },
+    {
+      "id": "geo-3577279",
+      "title": "Aruba",
+      "url": "https://www.geonames.org/3577279/",
+      "content": "The capital of Aruba is Oranjestad. Aruba uses the currency code AWG. The country domain of Aruba is .aw. Aruba has the three-letter ISO code ABW and the two-letter code AW."
+    },
+    {
+      "id": "geo-4041468",
+      "title": "Northern Mariana Islands",
+      "url": "https://www.geonames.org/4041468/",
+      "content": "The capital of Northern Mariana Islands is Saipan. Northern Mariana Islands uses the currency code USD. The country domain of Northern Mariana Islands is .mp. Northern Mariana Islands has the three-letter ISO code MNP and the two-letter code MP."
+    },
+    {
+      "id": "geo-3355338",
+      "title": "Namibia",
+      "url": "https://www.geonames.org/3355338/",
+      "content": "The capital of Namibia is Windhoek. Namibia uses the currency code NAD. The country domain of Namibia is .na. Namibia has the three-letter ISO code NAM and the two-letter code NA."
+    },
+    {
+      "id": "geo-298795",
+      "title": "Turkey",
+      "url": "https://www.geonames.org/298795/",
+      "content": "The capital of Turkey is Ankara. Turkey uses the currency code TRY. The country domain of Turkey is .tr. Turkey has the three-letter ISO code TUR and the two-letter code TR."
+    },
+    {
+      "id": "geo-878675",
+      "title": "Zimbabwe",
+      "url": "https://www.geonames.org/878675/",
+      "content": "The capital of Zimbabwe is Harare. Zimbabwe uses the currency code ZWG. The country domain of Zimbabwe is .zw. Zimbabwe has the three-letter ISO code ZWE and the two-letter code ZW."
+    },
+    {
+      "id": "geo-3144096",
+      "title": "Norway",
+      "url": "https://www.geonames.org/3144096/",
+      "content": "The capital of Norway is Oslo. Norway uses the currency code NOK. The country domain of Norway is .no. Norway has the three-letter ISO code NOR and the two-letter code NO."
+    },
+    {
+      "id": "geo-2623032",
+      "title": "Denmark",
+      "url": "https://www.geonames.org/2623032/",
+      "content": "The capital of Denmark is Copenhagen. Denmark uses the currency code DKK. The country domain of Denmark is .dk. Denmark has the three-letter ISO code DNK and the two-letter code DK."
+    },
+    {
+      "id": "geo-1210997",
+      "title": "Bangladesh",
+      "url": "https://www.geonames.org/1210997/",
+      "content": "The capital of Bangladesh is Dhaka. Bangladesh uses the currency code BDT. The country domain of Bangladesh is .bd. Bangladesh has the three-letter ISO code BGD and the two-letter code BD."
+    },
+    {
+      "id": "geo-1873107",
+      "title": "North Korea",
+      "url": "https://www.geonames.org/1873107/",
+      "content": "The capital of North Korea is Pyongyang. North Korea uses the currency code KPW. The country domain of North Korea is .kp. North Korea has the three-letter ISO code PRK and the two-letter code KP."
+    },
+    {
+      "id": "geo-798544",
+      "title": "Poland",
+      "url": "https://www.geonames.org/798544/",
+      "content": "The capital of Poland is Warsaw. Poland uses the currency code PLN. The country domain of Poland is .pl. Poland has the three-letter ISO code POL and the two-letter code PL."
+    },
+    {
+      "id": "geo-3932488",
+      "title": "Peru",
+      "url": "https://www.geonames.org/3932488/",
+      "content": "The capital of Peru is Lima. Peru uses the currency code PEN. The country domain of Peru is .pe. Peru has the three-letter ISO code PER and the two-letter code PE."
+    },
+    {
+      "id": "geo-3277605",
+      "title": "Bosnia and Herzegovina",
+      "url": "https://www.geonames.org/3277605/",
+      "content": "The capital of Bosnia and Herzegovina is Sarajevo. Bosnia and Herzegovina uses the currency code BAM. The country domain of Bosnia and Herzegovina is .ba. Bosnia and Herzegovina has the three-letter ISO code BIH and the two-letter code BA."
+    },
+    {
+      "id": "geo-357994",
+      "title": "Egypt",
+      "url": "https://www.geonames.org/357994/",
+      "content": "The capital of Egypt is Cairo. Egypt uses the currency code EGP. The country domain of Egypt is .eg. Egypt has the three-letter ISO code EGY and the two-letter code EG."
+    },
+    {
+      "id": "geo-3625428",
+      "title": "Venezuela",
+      "url": "https://www.geonames.org/3625428/",
+      "content": "The capital of Venezuela is Caracas. Venezuela uses the currency code VES. The country domain of Venezuela is .ve. Venezuela has the three-letter ISO code VEN and the two-letter code VE."
+    },
+    {
+      "id": "geo-1733045",
+      "title": "Malaysia",
+      "url": "https://www.geonames.org/1733045/",
+      "content": "The capital of Malaysia is Kuala Lumpur. Malaysia uses the currency code MYR. The country domain of Malaysia is .my. Malaysia has the three-letter ISO code MYS and the two-letter code MY."
+    },
+    {
+      "id": "geo-2378080",
+      "title": "Mauritania",
+      "url": "https://www.geonames.org/2378080/",
+      "content": "The capital of Mauritania is Nouakchott. Mauritania uses the currency code MRU. The country domain of Mauritania is .mr. Mauritania has the three-letter ISO code MRT and the two-letter code MR."
+    },
+    {
+      "id": "geo-241170",
+      "title": "Seychelles",
+      "url": "https://www.geonames.org/241170/",
+      "content": "The capital of Seychelles is Victoria. Seychelles uses the currency code SCR. The country domain of Seychelles is .sc. Seychelles has the three-letter ISO code SYC and the two-letter code SC."
+    },
+    {
+      "id": "geo-285570",
+      "title": "Kuwait",
+      "url": "https://www.geonames.org/285570/",
+      "content": "The capital of Kuwait is Kuwait City. Kuwait uses the currency code KWD. The country domain of Kuwait is .kw. Kuwait has the three-letter ISO code KWT and the two-letter code KW."
+    },
+    {
+      "id": "geo-102358",
+      "title": "Saudi Arabia",
+      "url": "https://www.geonames.org/102358/",
+      "content": "The capital of Saudi Arabia is Riyadh. Saudi Arabia uses the currency code SAR. The country domain of Saudi Arabia is .sa. Saudi Arabia has the three-letter ISO code SAU and the two-letter code SA."
+    },
+    {
+      "id": "geo-587116",
+      "title": "Azerbaijan",
+      "url": "https://www.geonames.org/587116/",
+      "content": "The capital of Azerbaijan is Baku. Azerbaijan uses the currency code AZN. The country domain of Azerbaijan is .az. Azerbaijan has the three-letter ISO code AZE and the two-letter code AZ."
+    },
+    {
+      "id": "geo-1643084",
+      "title": "Indonesia",
+      "url": "https://www.geonames.org/1643084/",
+      "content": "The capital of Indonesia is Jakarta. Indonesia uses the currency code IDR. The country domain of Indonesia is .id. Indonesia has the three-letter ISO code IDN and the two-letter code ID."
+    },
+    {
+      "id": "geo-8505033",
+      "title": "Serbia and Montenegro",
+      "url": "https://www.geonames.org/8505033/",
+      "content": "The capital of Serbia and Montenegro is Belgrade. Serbia and Montenegro uses the currency code RSD. The country domain of Serbia and Montenegro is .cs. Serbia and Montenegro has the three-letter ISO code SCG and the two-letter code CS."
+    },
+    {
+      "id": "geo-607072",
+      "title": "Svalbard and Jan Mayen",
+      "url": "https://www.geonames.org/607072/",
+      "content": "The capital of Svalbard and Jan Mayen is Longyearbyen. Svalbard and Jan Mayen uses the currency code NOK. The country domain of Svalbard and Jan Mayen is .sj. Svalbard and Jan Mayen has the three-letter ISO code SJM and the two-letter code SJ."
+    },
+    {
+      "id": "geo-1966436",
+      "title": "Timor Leste",
+      "url": "https://www.geonames.org/1966436/",
+      "content": "The capital of Timor Leste is Dili. Timor Leste uses the currency code USD. The country domain of Timor Leste is .tl. Timor Leste has the three-letter ISO code TLS and the two-letter code TL."
+    },
+    {
+      "id": "geo-1605651",
+      "title": "Thailand",
+      "url": "https://www.geonames.org/1605651/",
+      "content": "The capital of Thailand is Bangkok. Thailand uses the currency code THB. The country domain of Thailand is .th. Thailand has the three-letter ISO code THA and the two-letter code TH."
+    },
+    {
+      "id": "geo-3474415",
+      "title": "South Georgia and the South Sandwich Islands",
+      "url": "https://www.geonames.org/3474415/",
+      "content": "The capital of South Georgia and the South Sandwich Islands is Grytviken. South Georgia and the South Sandwich Islands uses the currency code GBP. The country domain of South Georgia and the South Sandwich Islands is .gs. South Georgia and the South Sandwich Islands has the three-letter ISO code SGS and the two-letter code GS."
+    },
+    {
+      "id": "geo-2562770",
+      "title": "Malta",
+      "url": "https://www.geonames.org/2562770/",
+      "content": "The capital of Malta is Valletta. Malta uses the currency code EUR. The country domain of Malta is .mt. Malta has the three-letter ISO code MLT and the two-letter code MT."
+    },
+    {
+      "id": "geo-2372248",
+      "title": "Guinea-Bissau",
+      "url": "https://www.geonames.org/2372248/",
+      "content": "The capital of Guinea-Bissau is Bissau. Guinea-Bissau uses the currency code XOF. The country domain of Guinea-Bissau is .gw. Guinea-Bissau has the three-letter ISO code GNB and the two-letter code GW."
+    },
+    {
+      "id": "geo-2750405",
+      "title": "The Netherlands",
+      "url": "https://www.geonames.org/2750405/",
+      "content": "The capital of The Netherlands is Amsterdam. The Netherlands uses the currency code EUR. The country domain of The Netherlands is .nl. The Netherlands has the three-letter ISO code NLD and the two-letter code NL."
+    },
+    {
+      "id": "geo-3382998",
+      "title": "Suriname",
+      "url": "https://www.geonames.org/3382998/",
+      "content": "The capital of Suriname is Paramaribo. Suriname uses the currency code SRD. The country domain of Suriname is .sr. Suriname has the three-letter ISO code SUR and the two-letter code SR."
+    },
+    {
+      "id": "geo-3042058",
+      "title": "Liechtenstein",
+      "url": "https://www.geonames.org/3042058/",
+      "content": "The capital of Liechtenstein is Vaduz. Liechtenstein uses the currency code CHF. The country domain of Liechtenstein is .li. Liechtenstein has the three-letter ISO code LIE and the two-letter code LI."
+    },
+    {
+      "id": "geo-289688",
+      "title": "Qatar",
+      "url": "https://www.geonames.org/289688/",
+      "content": "The capital of Qatar is Doha. Qatar uses the currency code QAR. The country domain of Qatar is .qa. Qatar has the three-letter ISO code QAT and the two-letter code QA."
+    },
+    {
+      "id": "geo-366755",
+      "title": "Sudan",
+      "url": "https://www.geonames.org/366755/",
+      "content": "The capital of Sudan is Khartoum. Sudan uses the currency code SDG. The country domain of Sudan is .sd. Sudan has the three-letter ISO code SDN and the two-letter code SD."
+    },
+    {
+      "id": "geo-1220409",
+      "title": "Tajikistan",
+      "url": "https://www.geonames.org/1220409/",
+      "content": "The capital of Tajikistan is Dushanbe. Tajikistan uses the currency code TJS. The country domain of Tajikistan is .tj. Tajikistan has the three-letter ISO code TJK and the two-letter code TJ."
+    },
+    {
+      "id": "geo-433561",
+      "title": "Burundi",
+      "url": "https://www.geonames.org/433561/",
+      "content": "The capital of Burundi is Gitega. Burundi uses the currency code BIF. The country domain of Burundi is .bi. Burundi has the three-letter ISO code BDI and the two-letter code BI."
+    },
+    {
+      "id": "geo-6251999",
+      "title": "Canada",
+      "url": "https://www.geonames.org/6251999/",
+      "content": "The capital of Canada is Ottawa. Canada uses the currency code CAD. The country domain of Canada is .ca. Canada has the three-letter ISO code CAN and the two-letter code CA."
+    }
+  ],
+  "cases": [
+    {
+      "id": "geo-798549-direct",
+      "source": "geo-798549",
+      "question": "What is the capital of Romania?",
+      "refs": [
+        "Bucharest"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-798549-paraphrase",
+      "source": "geo-798549",
+      "question": "Which currency code should a payment form use for Romania?",
+      "refs": [
+        "RON"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-798549-join",
+      "source": "geo-798549",
+      "question": "What is the three-letter ISO code of the country whose capital is Bucharest?",
+      "refs": [
+        "ROU"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-798549-missing",
+      "source": "geo-798549",
+      "question": "How many airports are there in Romania?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-1655842-direct",
+      "source": "geo-1655842",
+      "question": "What is the capital of Laos?",
+      "refs": [
+        "Vientiane"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-1655842-paraphrase",
+      "source": "geo-1655842",
+      "question": "Which currency code should a payment form use for Laos?",
+      "refs": [
+        "LAK"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-1655842-join",
+      "source": "geo-1655842",
+      "question": "What is the three-letter ISO code of the country whose capital is Vientiane?",
+      "refs": [
+        "LAO"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-1655842-missing",
+      "source": "geo-1655842",
+      "question": "How many airports are there in Laos?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-2103350-direct",
+      "source": "geo-2103350",
+      "question": "What is the capital of Solomon Islands?",
+      "refs": [
+        "Honiara"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-2103350-paraphrase",
+      "source": "geo-2103350",
+      "question": "Which currency code should a payment form use for Solomon Islands?",
+      "refs": [
+        "SBD"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-2103350-join",
+      "source": "geo-2103350",
+      "question": "What is the three-letter ISO code of the country whose capital is Honiara?",
+      "refs": [
+        "SLB"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-2103350-missing",
+      "source": "geo-2103350",
+      "question": "How many airports are there in Solomon Islands?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-3437598-direct",
+      "source": "geo-3437598",
+      "question": "What is the capital of Paraguay?",
+      "refs": [
+        "Asuncion"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3437598-paraphrase",
+      "source": "geo-3437598",
+      "question": "Which currency code should a payment form use for Paraguay?",
+      "refs": [
+        "PYG"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3437598-join",
+      "source": "geo-3437598",
+      "question": "What is the three-letter ISO code of the country whose capital is Asuncion?",
+      "refs": [
+        "PRY"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3437598-missing",
+      "source": "geo-3437598",
+      "question": "How many airports are there in Paraguay?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-7626836-direct",
+      "source": "geo-7626836",
+      "question": "What is the capital of Curacao?",
+      "refs": [
+        " Willemstad"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-7626836-paraphrase",
+      "source": "geo-7626836",
+      "question": "Which currency code should a payment form use for Curacao?",
+      "refs": [
+        "XCG"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-7626836-join",
+      "source": "geo-7626836",
+      "question": "What is the three-letter ISO code of the country whose capital is  Willemstad?",
+      "refs": [
+        "CUW"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-7626836-missing",
+      "source": "geo-7626836",
+      "question": "How many airports are there in Curacao?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-2275384-direct",
+      "source": "geo-2275384",
+      "question": "What is the capital of Liberia?",
+      "refs": [
+        "Monrovia"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-2275384-paraphrase",
+      "source": "geo-2275384",
+      "question": "Which currency code should a payment form use for Liberia?",
+      "refs": [
+        "LRD"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-2275384-join",
+      "source": "geo-2275384",
+      "question": "What is the three-letter ISO code of the country whose capital is Monrovia?",
+      "refs": [
+        "LBR"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-2275384-missing",
+      "source": "geo-2275384",
+      "question": "How many airports are there in Liberia?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-3576468-direct",
+      "source": "geo-3576468",
+      "question": "What is the capital of Saint Lucia?",
+      "refs": [
+        "Castries"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3576468-paraphrase",
+      "source": "geo-3576468",
+      "question": "Which currency code should a payment form use for Saint Lucia?",
+      "refs": [
+        "XCD"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3576468-join",
+      "source": "geo-3576468",
+      "question": "What is the three-letter ISO code of the country whose capital is Castries?",
+      "refs": [
+        "LCA"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3576468-missing",
+      "source": "geo-3576468",
+      "question": "How many airports are there in Saint Lucia?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2363686-direct",
+      "source": "geo-2363686",
+      "question": "What is the capital of Togo?",
+      "refs": [
+        "Lome"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-2363686-paraphrase",
+      "source": "geo-2363686",
+      "question": "Which currency code should a payment form use for Togo?",
+      "refs": [
+        "XOF"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-2363686-join",
+      "source": "geo-2363686",
+      "question": "What is the three-letter ISO code of the country whose capital is Lome?",
+      "refs": [
+        "TGO"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-2363686-missing",
+      "source": "geo-2363686",
+      "question": "How many airports are there in Togo?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-2629691-direct",
+      "source": "geo-2629691",
+      "question": "What is the capital of Iceland?",
+      "refs": [
+        "Reykjavik"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-2629691-paraphrase",
+      "source": "geo-2629691",
+      "question": "Which currency code should a payment form use for Iceland?",
+      "refs": [
+        "ISK"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-2629691-join",
+      "source": "geo-2629691",
+      "question": "What is the three-letter ISO code of the country whose capital is Reykjavik?",
+      "refs": [
+        "ISL"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-2629691-missing",
+      "source": "geo-2629691",
+      "question": "How many airports are there in Iceland?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-7909807-direct",
+      "source": "geo-7909807",
+      "question": "What is the capital of South Sudan?",
+      "refs": [
+        "Juba"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-7909807-paraphrase",
+      "source": "geo-7909807",
+      "question": "Which currency code should a payment form use for South Sudan?",
+      "refs": [
+        "SSP"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-7909807-join",
+      "source": "geo-7909807",
+      "question": "What is the three-letter ISO code of the country whose capital is Juba?",
+      "refs": [
+        "SSD"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-7909807-missing",
+      "source": "geo-7909807",
+      "question": "How many airports are there in South Sudan?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3374766-direct",
+      "source": "geo-3374766",
+      "question": "What is the capital of Cabo Verde?",
+      "refs": [
+        "Praia"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-3374766-paraphrase",
+      "source": "geo-3374766",
+      "question": "Which currency code should a payment form use for Cabo Verde?",
+      "refs": [
+        "CVE"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-3374766-join",
+      "source": "geo-3374766",
+      "question": "What is the three-letter ISO code of the country whose capital is Praia?",
+      "refs": [
+        "CPV"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-3374766-missing",
+      "source": "geo-3374766",
+      "question": "How many airports are there in Cabo Verde?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-2400553-direct",
+      "source": "geo-2400553",
+      "question": "What is the capital of Gabon?",
+      "refs": [
+        "Libreville"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-2400553-paraphrase",
+      "source": "geo-2400553",
+      "question": "Which currency code should a payment form use for Gabon?",
+      "refs": [
+        "XAF"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-2400553-join",
+      "source": "geo-2400553",
+      "question": "What is the three-letter ISO code of the country whose capital is Libreville?",
+      "refs": [
+        "GAB"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-2400553-missing",
+      "source": "geo-2400553",
+      "question": "How many airports are there in Gabon?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-3573511-direct",
+      "source": "geo-3573511",
+      "question": "What is the capital of Anguilla?",
+      "refs": [
+        "The Valley"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3573511-paraphrase",
+      "source": "geo-3573511",
+      "question": "Which currency code should a payment form use for Anguilla?",
+      "refs": [
+        "XCD"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3573511-join",
+      "source": "geo-3573511",
+      "question": "What is the three-letter ISO code of the country whose capital is The Valley?",
+      "refs": [
+        "AIA"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3573511-missing",
+      "source": "geo-3573511",
+      "question": "How many airports are there in Anguilla?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-1282588-direct",
+      "source": "geo-1282588",
+      "question": "What is the capital of British Indian Ocean Territory?",
+      "refs": [
+        "Diego Garcia"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-1282588-paraphrase",
+      "source": "geo-1282588",
+      "question": "Which currency code should a payment form use for British Indian Ocean Territory?",
+      "refs": [
+        "USD"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-1282588-join",
+      "source": "geo-1282588",
+      "question": "What is the three-letter ISO code of the country whose capital is Diego Garcia?",
+      "refs": [
+        "IOT"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-1282588-missing",
+      "source": "geo-1282588",
+      "question": "How many airports are there in British Indian Ocean Territory?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-3202326-direct",
+      "source": "geo-3202326",
+      "question": "What is the capital of Croatia?",
+      "refs": [
+        "Zagreb"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-3202326-paraphrase",
+      "source": "geo-3202326",
+      "question": "Which currency code should a payment form use for Croatia?",
+      "refs": [
+        "EUR"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-3202326-join",
+      "source": "geo-3202326",
+      "question": "What is the three-letter ISO code of the country whose capital is Zagreb?",
+      "refs": [
+        "HRV"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-3202326-missing",
+      "source": "geo-3202326",
+      "question": "How many airports are there in Croatia?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-2264397-direct",
+      "source": "geo-2264397",
+      "question": "What is the capital of Portugal?",
+      "refs": [
+        "Lisbon"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2264397-paraphrase",
+      "source": "geo-2264397",
+      "question": "Which currency code should a payment form use for Portugal?",
+      "refs": [
+        "EUR"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2264397-join",
+      "source": "geo-2264397",
+      "question": "What is the three-letter ISO code of the country whose capital is Lisbon?",
+      "refs": [
+        "PRT"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2264397-missing",
+      "source": "geo-2264397",
+      "question": "How many airports are there in Portugal?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2080185-direct",
+      "source": "geo-2080185",
+      "question": "What is the capital of Marshall Islands?",
+      "refs": [
+        "Majuro"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-2080185-paraphrase",
+      "source": "geo-2080185",
+      "question": "Which currency code should a payment form use for Marshall Islands?",
+      "refs": [
+        "USD"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-2080185-join",
+      "source": "geo-2080185",
+      "question": "What is the three-letter ISO code of the country whose capital is Majuro?",
+      "refs": [
+        "MHL"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-2080185-missing",
+      "source": "geo-2080185",
+      "question": "How many airports are there in Marshall Islands?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-3572887-direct",
+      "source": "geo-3572887",
+      "question": "What is the capital of Bahamas?",
+      "refs": [
+        "Nassau"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-3572887-paraphrase",
+      "source": "geo-3572887",
+      "question": "Which currency code should a payment form use for Bahamas?",
+      "refs": [
+        "BSD"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-3572887-join",
+      "source": "geo-3572887",
+      "question": "What is the three-letter ISO code of the country whose capital is Nassau?",
+      "refs": [
+        "BHS"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-3572887-missing",
+      "source": "geo-3572887",
+      "question": "How many airports are there in Bahamas?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-2245662-direct",
+      "source": "geo-2245662",
+      "question": "What is the capital of Senegal?",
+      "refs": [
+        "Dakar"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2245662-paraphrase",
+      "source": "geo-2245662",
+      "question": "Which currency code should a payment form use for Senegal?",
+      "refs": [
+        "XOF"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2245662-join",
+      "source": "geo-2245662",
+      "question": "What is the three-letter ISO code of the country whose capital is Dakar?",
+      "refs": [
+        "SEN"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2245662-missing",
+      "source": "geo-2245662",
+      "question": "How many airports are there in Senegal?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3057568-direct",
+      "source": "geo-3057568",
+      "question": "What is the capital of Slovakia?",
+      "refs": [
+        "Bratislava"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-3057568-paraphrase",
+      "source": "geo-3057568",
+      "question": "Which currency code should a payment form use for Slovakia?",
+      "refs": [
+        "EUR"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-3057568-join",
+      "source": "geo-3057568",
+      "question": "What is the three-letter ISO code of the country whose capital is Bratislava?",
+      "refs": [
+        "SVK"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-3057568-missing",
+      "source": "geo-3057568",
+      "question": "How many airports are there in Slovakia?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-3190538-direct",
+      "source": "geo-3190538",
+      "question": "What is the capital of Slovenia?",
+      "refs": [
+        "Ljubljana"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-3190538-paraphrase",
+      "source": "geo-3190538",
+      "question": "Which currency code should a payment form use for Slovenia?",
+      "refs": [
+        "EUR"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-3190538-join",
+      "source": "geo-3190538",
+      "question": "What is the three-letter ISO code of the country whose capital is Ljubljana?",
+      "refs": [
+        "SVN"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-3190538-missing",
+      "source": "geo-3190538",
+      "question": "How many airports are there in Slovenia?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-3658394-direct",
+      "source": "geo-3658394",
+      "question": "What is the capital of Ecuador?",
+      "refs": [
+        "Quito"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3658394-paraphrase",
+      "source": "geo-3658394",
+      "question": "Which currency code should a payment form use for Ecuador?",
+      "refs": [
+        "USD"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3658394-join",
+      "source": "geo-3658394",
+      "question": "What is the three-letter ISO code of the country whose capital is Quito?",
+      "refs": [
+        "ECU"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3658394-missing",
+      "source": "geo-3658394",
+      "question": "How many airports are there in Ecuador?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-690791-direct",
+      "source": "geo-690791",
+      "question": "What is the capital of Ukraine?",
+      "refs": [
+        "Kyiv"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-690791-paraphrase",
+      "source": "geo-690791",
+      "question": "Which currency code should a payment form use for Ukraine?",
+      "refs": [
+        "UAH"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-690791-join",
+      "source": "geo-690791",
+      "question": "What is the three-letter ISO code of the country whose capital is Kyiv?",
+      "refs": [
+        "UKR"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-690791-missing",
+      "source": "geo-690791",
+      "question": "How many airports are there in Ukraine?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-719819-direct",
+      "source": "geo-719819",
+      "question": "What is the capital of Hungary?",
+      "refs": [
+        "Budapest"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-719819-paraphrase",
+      "source": "geo-719819",
+      "question": "Which currency code should a payment form use for Hungary?",
+      "refs": [
+        "HUF"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-719819-join",
+      "source": "geo-719819",
+      "question": "What is the three-letter ISO code of the country whose capital is Budapest?",
+      "refs": [
+        "HUN"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-719819-missing",
+      "source": "geo-719819",
+      "question": "How many airports are there in Hungary?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-3577279-direct",
+      "source": "geo-3577279",
+      "question": "What is the capital of Aruba?",
+      "refs": [
+        "Oranjestad"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3577279-paraphrase",
+      "source": "geo-3577279",
+      "question": "Which currency code should a payment form use for Aruba?",
+      "refs": [
+        "AWG"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3577279-join",
+      "source": "geo-3577279",
+      "question": "What is the three-letter ISO code of the country whose capital is Oranjestad?",
+      "refs": [
+        "ABW"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3577279-missing",
+      "source": "geo-3577279",
+      "question": "How many airports are there in Aruba?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-4041468-direct",
+      "source": "geo-4041468",
+      "question": "What is the capital of Northern Mariana Islands?",
+      "refs": [
+        "Saipan"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-4041468-paraphrase",
+      "source": "geo-4041468",
+      "question": "Which currency code should a payment form use for Northern Mariana Islands?",
+      "refs": [
+        "USD"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-4041468-join",
+      "source": "geo-4041468",
+      "question": "What is the three-letter ISO code of the country whose capital is Saipan?",
+      "refs": [
+        "MNP"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-4041468-missing",
+      "source": "geo-4041468",
+      "question": "How many airports are there in Northern Mariana Islands?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-3355338-direct",
+      "source": "geo-3355338",
+      "question": "What is the capital of Namibia?",
+      "refs": [
+        "Windhoek"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-3355338-paraphrase",
+      "source": "geo-3355338",
+      "question": "Which currency code should a payment form use for Namibia?",
+      "refs": [
+        "NAD"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-3355338-join",
+      "source": "geo-3355338",
+      "question": "What is the three-letter ISO code of the country whose capital is Windhoek?",
+      "refs": [
+        "NAM"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-3355338-missing",
+      "source": "geo-3355338",
+      "question": "How many airports are there in Namibia?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-298795-direct",
+      "source": "geo-298795",
+      "question": "What is the capital of Turkey?",
+      "refs": [
+        "Ankara"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-298795-paraphrase",
+      "source": "geo-298795",
+      "question": "Which currency code should a payment form use for Turkey?",
+      "refs": [
+        "TRY"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-298795-join",
+      "source": "geo-298795",
+      "question": "What is the three-letter ISO code of the country whose capital is Ankara?",
+      "refs": [
+        "TUR"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-298795-missing",
+      "source": "geo-298795",
+      "question": "How many airports are there in Turkey?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-878675-direct",
+      "source": "geo-878675",
+      "question": "What is the capital of Zimbabwe?",
+      "refs": [
+        "Harare"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-878675-paraphrase",
+      "source": "geo-878675",
+      "question": "Which currency code should a payment form use for Zimbabwe?",
+      "refs": [
+        "ZWG"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-878675-join",
+      "source": "geo-878675",
+      "question": "What is the three-letter ISO code of the country whose capital is Harare?",
+      "refs": [
+        "ZWE"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-878675-missing",
+      "source": "geo-878675",
+      "question": "How many airports are there in Zimbabwe?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-3144096-direct",
+      "source": "geo-3144096",
+      "question": "What is the capital of Norway?",
+      "refs": [
+        "Oslo"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-3144096-paraphrase",
+      "source": "geo-3144096",
+      "question": "Which currency code should a payment form use for Norway?",
+      "refs": [
+        "NOK"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-3144096-join",
+      "source": "geo-3144096",
+      "question": "What is the three-letter ISO code of the country whose capital is Oslo?",
+      "refs": [
+        "NOR"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-3144096-missing",
+      "source": "geo-3144096",
+      "question": "How many airports are there in Norway?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-2623032-direct",
+      "source": "geo-2623032",
+      "question": "What is the capital of Denmark?",
+      "refs": [
+        "Copenhagen"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2623032-paraphrase",
+      "source": "geo-2623032",
+      "question": "Which currency code should a payment form use for Denmark?",
+      "refs": [
+        "DKK"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2623032-join",
+      "source": "geo-2623032",
+      "question": "What is the three-letter ISO code of the country whose capital is Copenhagen?",
+      "refs": [
+        "DNK"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2623032-missing",
+      "source": "geo-2623032",
+      "question": "How many airports are there in Denmark?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-1210997-direct",
+      "source": "geo-1210997",
+      "question": "What is the capital of Bangladesh?",
+      "refs": [
+        "Dhaka"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-1210997-paraphrase",
+      "source": "geo-1210997",
+      "question": "Which currency code should a payment form use for Bangladesh?",
+      "refs": [
+        "BDT"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-1210997-join",
+      "source": "geo-1210997",
+      "question": "What is the three-letter ISO code of the country whose capital is Dhaka?",
+      "refs": [
+        "BGD"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-1210997-missing",
+      "source": "geo-1210997",
+      "question": "How many airports are there in Bangladesh?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-1873107-direct",
+      "source": "geo-1873107",
+      "question": "What is the capital of North Korea?",
+      "refs": [
+        "Pyongyang"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-1873107-paraphrase",
+      "source": "geo-1873107",
+      "question": "Which currency code should a payment form use for North Korea?",
+      "refs": [
+        "KPW"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-1873107-join",
+      "source": "geo-1873107",
+      "question": "What is the three-letter ISO code of the country whose capital is Pyongyang?",
+      "refs": [
+        "PRK"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-1873107-missing",
+      "source": "geo-1873107",
+      "question": "How many airports are there in North Korea?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-798544-direct",
+      "source": "geo-798544",
+      "question": "What is the capital of Poland?",
+      "refs": [
+        "Warsaw"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-798544-paraphrase",
+      "source": "geo-798544",
+      "question": "Which currency code should a payment form use for Poland?",
+      "refs": [
+        "PLN"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-798544-join",
+      "source": "geo-798544",
+      "question": "What is the three-letter ISO code of the country whose capital is Warsaw?",
+      "refs": [
+        "POL"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-798544-missing",
+      "source": "geo-798544",
+      "question": "How many airports are there in Poland?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3932488-direct",
+      "source": "geo-3932488",
+      "question": "What is the capital of Peru?",
+      "refs": [
+        "Lima"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-3932488-paraphrase",
+      "source": "geo-3932488",
+      "question": "Which currency code should a payment form use for Peru?",
+      "refs": [
+        "PEN"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-3932488-join",
+      "source": "geo-3932488",
+      "question": "What is the three-letter ISO code of the country whose capital is Lima?",
+      "refs": [
+        "PER"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-3932488-missing",
+      "source": "geo-3932488",
+      "question": "How many airports are there in Peru?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-3277605-direct",
+      "source": "geo-3277605",
+      "question": "What is the capital of Bosnia and Herzegovina?",
+      "refs": [
+        "Sarajevo"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-3277605-paraphrase",
+      "source": "geo-3277605",
+      "question": "Which currency code should a payment form use for Bosnia and Herzegovina?",
+      "refs": [
+        "BAM"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-3277605-join",
+      "source": "geo-3277605",
+      "question": "What is the three-letter ISO code of the country whose capital is Sarajevo?",
+      "refs": [
+        "BIH"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-3277605-missing",
+      "source": "geo-3277605",
+      "question": "How many airports are there in Bosnia and Herzegovina?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-357994-direct",
+      "source": "geo-357994",
+      "question": "What is the capital of Egypt?",
+      "refs": [
+        "Cairo"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-357994-paraphrase",
+      "source": "geo-357994",
+      "question": "Which currency code should a payment form use for Egypt?",
+      "refs": [
+        "EGP"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-357994-join",
+      "source": "geo-357994",
+      "question": "What is the three-letter ISO code of the country whose capital is Cairo?",
+      "refs": [
+        "EGY"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-357994-missing",
+      "source": "geo-357994",
+      "question": "How many airports are there in Egypt?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3625428-direct",
+      "source": "geo-3625428",
+      "question": "What is the capital of Venezuela?",
+      "refs": [
+        "Caracas"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-3625428-paraphrase",
+      "source": "geo-3625428",
+      "question": "Which currency code should a payment form use for Venezuela?",
+      "refs": [
+        "VES"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-3625428-join",
+      "source": "geo-3625428",
+      "question": "What is the three-letter ISO code of the country whose capital is Caracas?",
+      "refs": [
+        "VEN"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-3625428-missing",
+      "source": "geo-3625428",
+      "question": "How many airports are there in Venezuela?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-1733045-direct",
+      "source": "geo-1733045",
+      "question": "What is the capital of Malaysia?",
+      "refs": [
+        "Kuala Lumpur"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-1733045-paraphrase",
+      "source": "geo-1733045",
+      "question": "Which currency code should a payment form use for Malaysia?",
+      "refs": [
+        "MYR"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-1733045-join",
+      "source": "geo-1733045",
+      "question": "What is the three-letter ISO code of the country whose capital is Kuala Lumpur?",
+      "refs": [
+        "MYS"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-1733045-missing",
+      "source": "geo-1733045",
+      "question": "How many airports are there in Malaysia?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-2378080-direct",
+      "source": "geo-2378080",
+      "question": "What is the capital of Mauritania?",
+      "refs": [
+        "Nouakchott"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2378080-paraphrase",
+      "source": "geo-2378080",
+      "question": "Which currency code should a payment form use for Mauritania?",
+      "refs": [
+        "MRU"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2378080-join",
+      "source": "geo-2378080",
+      "question": "What is the three-letter ISO code of the country whose capital is Nouakchott?",
+      "refs": [
+        "MRT"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2378080-missing",
+      "source": "geo-2378080",
+      "question": "How many airports are there in Mauritania?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-241170-direct",
+      "source": "geo-241170",
+      "question": "What is the capital of Seychelles?",
+      "refs": [
+        "Victoria"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-241170-paraphrase",
+      "source": "geo-241170",
+      "question": "Which currency code should a payment form use for Seychelles?",
+      "refs": [
+        "SCR"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-241170-join",
+      "source": "geo-241170",
+      "question": "What is the three-letter ISO code of the country whose capital is Victoria?",
+      "refs": [
+        "SYC"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-241170-missing",
+      "source": "geo-241170",
+      "question": "How many airports are there in Seychelles?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-285570-direct",
+      "source": "geo-285570",
+      "question": "What is the capital of Kuwait?",
+      "refs": [
+        "Kuwait City"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-285570-paraphrase",
+      "source": "geo-285570",
+      "question": "Which currency code should a payment form use for Kuwait?",
+      "refs": [
+        "KWD"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-285570-join",
+      "source": "geo-285570",
+      "question": "What is the three-letter ISO code of the country whose capital is Kuwait City?",
+      "refs": [
+        "KWT"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-285570-missing",
+      "source": "geo-285570",
+      "question": "How many airports are there in Kuwait?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-102358-direct",
+      "source": "geo-102358",
+      "question": "What is the capital of Saudi Arabia?",
+      "refs": [
+        "Riyadh"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-102358-paraphrase",
+      "source": "geo-102358",
+      "question": "Which currency code should a payment form use for Saudi Arabia?",
+      "refs": [
+        "SAR"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-102358-join",
+      "source": "geo-102358",
+      "question": "What is the three-letter ISO code of the country whose capital is Riyadh?",
+      "refs": [
+        "SAU"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-102358-missing",
+      "source": "geo-102358",
+      "question": "How many airports are there in Saudi Arabia?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-587116-direct",
+      "source": "geo-587116",
+      "question": "What is the capital of Azerbaijan?",
+      "refs": [
+        "Baku"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-587116-paraphrase",
+      "source": "geo-587116",
+      "question": "Which currency code should a payment form use for Azerbaijan?",
+      "refs": [
+        "AZN"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-587116-join",
+      "source": "geo-587116",
+      "question": "What is the three-letter ISO code of the country whose capital is Baku?",
+      "refs": [
+        "AZE"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-587116-missing",
+      "source": "geo-587116",
+      "question": "How many airports are there in Azerbaijan?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-1643084-direct",
+      "source": "geo-1643084",
+      "question": "What is the capital of Indonesia?",
+      "refs": [
+        "Jakarta"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-1643084-paraphrase",
+      "source": "geo-1643084",
+      "question": "Which currency code should a payment form use for Indonesia?",
+      "refs": [
+        "IDR"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-1643084-join",
+      "source": "geo-1643084",
+      "question": "What is the three-letter ISO code of the country whose capital is Jakarta?",
+      "refs": [
+        "IDN"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-1643084-missing",
+      "source": "geo-1643084",
+      "question": "How many airports are there in Indonesia?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-8505033-direct",
+      "source": "geo-8505033",
+      "question": "What is the capital of Serbia and Montenegro?",
+      "refs": [
+        "Belgrade"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-8505033-paraphrase",
+      "source": "geo-8505033",
+      "question": "Which currency code should a payment form use for Serbia and Montenegro?",
+      "refs": [
+        "RSD"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-8505033-join",
+      "source": "geo-8505033",
+      "question": "What is the three-letter ISO code of the country whose capital is Belgrade?",
+      "refs": [
+        "SCG"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-8505033-missing",
+      "source": "geo-8505033",
+      "question": "How many airports are there in Serbia and Montenegro?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-607072-direct",
+      "source": "geo-607072",
+      "question": "What is the capital of Svalbard and Jan Mayen?",
+      "refs": [
+        "Longyearbyen"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-607072-paraphrase",
+      "source": "geo-607072",
+      "question": "Which currency code should a payment form use for Svalbard and Jan Mayen?",
+      "refs": [
+        "NOK"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-607072-join",
+      "source": "geo-607072",
+      "question": "What is the three-letter ISO code of the country whose capital is Longyearbyen?",
+      "refs": [
+        "SJM"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-607072-missing",
+      "source": "geo-607072",
+      "question": "How many airports are there in Svalbard and Jan Mayen?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-1966436-direct",
+      "source": "geo-1966436",
+      "question": "What is the capital of Timor Leste?",
+      "refs": [
+        "Dili"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-1966436-paraphrase",
+      "source": "geo-1966436",
+      "question": "Which currency code should a payment form use for Timor Leste?",
+      "refs": [
+        "USD"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-1966436-join",
+      "source": "geo-1966436",
+      "question": "What is the three-letter ISO code of the country whose capital is Dili?",
+      "refs": [
+        "TLS"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-1966436-missing",
+      "source": "geo-1966436",
+      "question": "How many airports are there in Timor Leste?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-1605651-direct",
+      "source": "geo-1605651",
+      "question": "What is the capital of Thailand?",
+      "refs": [
+        "Bangkok"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-1605651-paraphrase",
+      "source": "geo-1605651",
+      "question": "Which currency code should a payment form use for Thailand?",
+      "refs": [
+        "THB"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-1605651-join",
+      "source": "geo-1605651",
+      "question": "What is the three-letter ISO code of the country whose capital is Bangkok?",
+      "refs": [
+        "THA"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-1605651-missing",
+      "source": "geo-1605651",
+      "question": "How many airports are there in Thailand?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3474415-direct",
+      "source": "geo-3474415",
+      "question": "What is the capital of South Georgia and the South Sandwich Islands?",
+      "refs": [
+        "Grytviken"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-3474415-paraphrase",
+      "source": "geo-3474415",
+      "question": "Which currency code should a payment form use for South Georgia and the South Sandwich Islands?",
+      "refs": [
+        "GBP"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-3474415-join",
+      "source": "geo-3474415",
+      "question": "What is the three-letter ISO code of the country whose capital is Grytviken?",
+      "refs": [
+        "SGS"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-3474415-missing",
+      "source": "geo-3474415",
+      "question": "How many airports are there in South Georgia and the South Sandwich Islands?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-2562770-direct",
+      "source": "geo-2562770",
+      "question": "What is the capital of Malta?",
+      "refs": [
+        "Valletta"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-2562770-paraphrase",
+      "source": "geo-2562770",
+      "question": "Which currency code should a payment form use for Malta?",
+      "refs": [
+        "EUR"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-2562770-join",
+      "source": "geo-2562770",
+      "question": "What is the three-letter ISO code of the country whose capital is Valletta?",
+      "refs": [
+        "MLT"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-2562770-missing",
+      "source": "geo-2562770",
+      "question": "How many airports are there in Malta?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-2372248-direct",
+      "source": "geo-2372248",
+      "question": "What is the capital of Guinea-Bissau?",
+      "refs": [
+        "Bissau"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2372248-paraphrase",
+      "source": "geo-2372248",
+      "question": "Which currency code should a payment form use for Guinea-Bissau?",
+      "refs": [
+        "XOF"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2372248-join",
+      "source": "geo-2372248",
+      "question": "What is the three-letter ISO code of the country whose capital is Bissau?",
+      "refs": [
+        "GNB"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2372248-missing",
+      "source": "geo-2372248",
+      "question": "How many airports are there in Guinea-Bissau?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-2750405-direct",
+      "source": "geo-2750405",
+      "question": "What is the capital of The Netherlands?",
+      "refs": [
+        "Amsterdam"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-2750405-paraphrase",
+      "source": "geo-2750405",
+      "question": "Which currency code should a payment form use for The Netherlands?",
+      "refs": [
+        "EUR"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-2750405-join",
+      "source": "geo-2750405",
+      "question": "What is the three-letter ISO code of the country whose capital is Amsterdam?",
+      "refs": [
+        "NLD"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-2750405-missing",
+      "source": "geo-2750405",
+      "question": "How many airports are there in The Netherlands?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-3382998-direct",
+      "source": "geo-3382998",
+      "question": "What is the capital of Suriname?",
+      "refs": [
+        "Paramaribo"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-3382998-paraphrase",
+      "source": "geo-3382998",
+      "question": "Which currency code should a payment form use for Suriname?",
+      "refs": [
+        "SRD"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-3382998-join",
+      "source": "geo-3382998",
+      "question": "What is the three-letter ISO code of the country whose capital is Paramaribo?",
+      "refs": [
+        "SUR"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-3382998-missing",
+      "source": "geo-3382998",
+      "question": "How many airports are there in Suriname?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-3042058-direct",
+      "source": "geo-3042058",
+      "question": "What is the capital of Liechtenstein?",
+      "refs": [
+        "Vaduz"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3042058-paraphrase",
+      "source": "geo-3042058",
+      "question": "Which currency code should a payment form use for Liechtenstein?",
+      "refs": [
+        "CHF"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3042058-join",
+      "source": "geo-3042058",
+      "question": "What is the three-letter ISO code of the country whose capital is Vaduz?",
+      "refs": [
+        "LIE"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-3042058-missing",
+      "source": "geo-3042058",
+      "question": "How many airports are there in Liechtenstein?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-289688-direct",
+      "source": "geo-289688",
+      "question": "What is the capital of Qatar?",
+      "refs": [
+        "Doha"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-289688-paraphrase",
+      "source": "geo-289688",
+      "question": "Which currency code should a payment form use for Qatar?",
+      "refs": [
+        "QAR"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-289688-join",
+      "source": "geo-289688",
+      "question": "What is the three-letter ISO code of the country whose capital is Doha?",
+      "refs": [
+        "QAT"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-289688-missing",
+      "source": "geo-289688",
+      "question": "How many airports are there in Qatar?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-366755-direct",
+      "source": "geo-366755",
+      "question": "What is the capital of Sudan?",
+      "refs": [
+        "Khartoum"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-366755-paraphrase",
+      "source": "geo-366755",
+      "question": "Which currency code should a payment form use for Sudan?",
+      "refs": [
+        "SDG"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-366755-join",
+      "source": "geo-366755",
+      "question": "What is the three-letter ISO code of the country whose capital is Khartoum?",
+      "refs": [
+        "SDN"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-366755-missing",
+      "source": "geo-366755",
+      "question": "How many airports are there in Sudan?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-1220409-direct",
+      "source": "geo-1220409",
+      "question": "What is the capital of Tajikistan?",
+      "refs": [
+        "Dushanbe"
+      ],
+      "kind": "direct",
+      "split": "validation"
+    },
+    {
+      "id": "geo-1220409-paraphrase",
+      "source": "geo-1220409",
+      "question": "Which currency code should a payment form use for Tajikistan?",
+      "refs": [
+        "TJS"
+      ],
+      "kind": "paraphrase",
+      "split": "validation"
+    },
+    {
+      "id": "geo-1220409-join",
+      "source": "geo-1220409",
+      "question": "What is the three-letter ISO code of the country whose capital is Dushanbe?",
+      "refs": [
+        "TJK"
+      ],
+      "kind": "join",
+      "split": "validation"
+    },
+    {
+      "id": "geo-1220409-missing",
+      "source": "geo-1220409",
+      "question": "How many airports are there in Tajikistan?",
+      "refs": [],
+      "kind": "missing",
+      "split": "validation"
+    },
+    {
+      "id": "geo-433561-direct",
+      "source": "geo-433561",
+      "question": "What is the capital of Burundi?",
+      "refs": [
+        "Gitega"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-433561-paraphrase",
+      "source": "geo-433561",
+      "question": "Which currency code should a payment form use for Burundi?",
+      "refs": [
+        "BIF"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-433561-join",
+      "source": "geo-433561",
+      "question": "What is the three-letter ISO code of the country whose capital is Gitega?",
+      "refs": [
+        "BDI"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-433561-missing",
+      "source": "geo-433561",
+      "question": "How many airports are there in Burundi?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    },
+    {
+      "id": "geo-6251999-direct",
+      "source": "geo-6251999",
+      "question": "What is the capital of Canada?",
+      "refs": [
+        "Ottawa"
+      ],
+      "kind": "direct",
+      "split": "test"
+    },
+    {
+      "id": "geo-6251999-paraphrase",
+      "source": "geo-6251999",
+      "question": "Which currency code should a payment form use for Canada?",
+      "refs": [
+        "CAD"
+      ],
+      "kind": "paraphrase",
+      "split": "test"
+    },
+    {
+      "id": "geo-6251999-join",
+      "source": "geo-6251999",
+      "question": "What is the three-letter ISO code of the country whose capital is Ottawa?",
+      "refs": [
+        "CAN"
+      ],
+      "kind": "join",
+      "split": "test"
+    },
+    {
+      "id": "geo-6251999-missing",
+      "source": "geo-6251999",
+      "question": "How many airports are there in Canada?",
+      "refs": [],
+      "kind": "missing",
+      "split": "test"
+    }
+  ]
+}

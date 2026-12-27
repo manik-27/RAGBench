@@ -4,7 +4,8 @@ from pathlib import Path
 
 from sentence_transformers import SentenceTransformer
 
-suite = json.loads(Path("static/suite.json").read_text())
+geo = sys.argv[2:] == ["geo"]
+suite = json.loads(Path("static/geo.json" if geo else "static/suite.json").read_text())
 texts = {}
 for doc in suite["docs"]:
     words = doc["content"].split()
@@ -15,7 +16,7 @@ for doc in suite["docs"]:
 texts.update({c["id"]: c["question"] for c in suite["cases"]})
 model = SentenceTransformer(sys.argv[1], device="cpu")
 vectors = model.encode(list(texts.values()), normalize_embeddings=True, show_progress_bar=False)
-Path("static/vectors.json").write_text(
+Path("static/geo-vectors.json" if geo else "static/vectors.json").write_text(
     json.dumps(
         {k: [round(float(x), 5) for x in v] for k, v in zip(texts, vectors, strict=True)},
         separators=(",", ":"),

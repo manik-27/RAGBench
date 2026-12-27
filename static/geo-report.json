@@ -1,0 +1,1216 @@
+{
+  "baseline": {
+    "cfg": {
+      "mode": "bm25",
+      "size": 120,
+      "k": 3,
+      "rerank": true,
+      "min": 0.36,
+      "model": "MiniLM",
+      "rate": 0
+    },
+    "metrics": {
+      "accuracy": 0.45625,
+      "recall": 1,
+      "precision": 0.33333333333333337,
+      "mrr": 1,
+      "ndcg": 1,
+      "faithfulness": 1,
+      "coverage": 1,
+      "relevance": 0.09946548821548824,
+      "ms": 0.11215289374999982,
+      "tokens": 25166,
+      "cost": 0
+    },
+    "config": "d280621ecf71aa7f879c24bfddc490e004bae4724b182e5e8a5a31be23baf33e",
+    "version": "f2bc0b402a31c6bf245e083bf08c1baf35432978019822818f28a9ce2a51d56a",
+    "slices": {
+      "direct": {
+        "count": 40,
+        "passed": 40
+      },
+      "paraphrase": {
+        "count": 40,
+        "passed": 3
+      },
+      "join": {
+        "count": 40,
+        "passed": 0
+      },
+      "missing": {
+        "count": 40,
+        "passed": 30
+      }
+    },
+    "count": 160
+  },
+  "candidate": {
+    "cfg": {
+      "mode": "hybrid",
+      "size": 120,
+      "k": 3,
+      "rerank": true,
+      "min": 0.36,
+      "model": "MiniLM",
+      "rate": 0
+    },
+    "metrics": {
+      "accuracy": 0.45625,
+      "recall": 1,
+      "precision": 0.33333333333333337,
+      "mrr": 1,
+      "ndcg": 1,
+      "faithfulness": 1,
+      "coverage": 1,
+      "relevance": 0.09946548821548824,
+      "ms": 0.3927755000000004,
+      "tokens": 25508,
+      "cost": 0
+    },
+    "config": "b11aea68a80b00a6cbcfaa19c3577ddffdc0fb3162c39ca33cf43cfb33ddf361",
+    "version": "f2bc0b402a31c6bf245e083bf08c1baf35432978019822818f28a9ce2a51d56a",
+    "slices": {
+      "direct": {
+        "count": 40,
+        "passed": 40
+      },
+      "paraphrase": {
+        "count": 40,
+        "passed": 3
+      },
+      "join": {
+        "count": 40,
+        "passed": 0
+      },
+      "missing": {
+        "count": 40,
+        "passed": 30
+      }
+    },
+    "count": 160
+  },
+  "decision": "Pass",
+  "regressions": [],
+  "cases": [
+    {
+      "id": "geo-1655842-direct",
+      "rank": 1,
+      "citation": "geo-1655842#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-1655842-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-1655842-join",
+      "rank": 1,
+      "citation": "geo-1655842#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-1655842-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-2103350-direct",
+      "rank": 1,
+      "citation": "geo-2103350#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-2103350-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-2103350-join",
+      "rank": 1,
+      "citation": "geo-2103350#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-2103350-missing",
+      "rank": null,
+      "citation": "geo-2103350#0",
+      "failure": "false answer",
+      "baseline": "false answer"
+    },
+    {
+      "id": "geo-7626836-direct",
+      "rank": 1,
+      "citation": "geo-7626836#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-7626836-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-7626836-join",
+      "rank": 1,
+      "citation": "geo-7626836#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-7626836-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-2275384-direct",
+      "rank": 1,
+      "citation": "geo-2275384#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-2275384-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-2275384-join",
+      "rank": 1,
+      "citation": "geo-2275384#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-2275384-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-2363686-direct",
+      "rank": 1,
+      "citation": "geo-2363686#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-2363686-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-2363686-join",
+      "rank": 1,
+      "citation": "geo-2363686#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-2363686-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-2629691-direct",
+      "rank": 1,
+      "citation": "geo-2629691#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-2629691-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-2629691-join",
+      "rank": 1,
+      "citation": "geo-2629691#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-2629691-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3374766-direct",
+      "rank": 1,
+      "citation": "geo-3374766#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3374766-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-3374766-join",
+      "rank": 1,
+      "citation": "geo-3374766#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-3374766-missing",
+      "rank": null,
+      "citation": "geo-3374766#0",
+      "failure": "false answer",
+      "baseline": "false answer"
+    },
+    {
+      "id": "geo-2400553-direct",
+      "rank": 1,
+      "citation": "geo-2400553#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-2400553-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-2400553-join",
+      "rank": 1,
+      "citation": "geo-2400553#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-2400553-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-1282588-direct",
+      "rank": 1,
+      "citation": "geo-1282588#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-1282588-paraphrase",
+      "rank": 1,
+      "citation": "geo-1282588#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-1282588-join",
+      "rank": 1,
+      "citation": "geo-1282588#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-1282588-missing",
+      "rank": null,
+      "citation": "geo-1282588#0",
+      "failure": "false answer",
+      "baseline": "false answer"
+    },
+    {
+      "id": "geo-3202326-direct",
+      "rank": 1,
+      "citation": "geo-3202326#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3202326-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-3202326-join",
+      "rank": 1,
+      "citation": "geo-3202326#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-3202326-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-2080185-direct",
+      "rank": 1,
+      "citation": "geo-2080185#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-2080185-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-2080185-join",
+      "rank": 1,
+      "citation": "geo-2080185#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-2080185-missing",
+      "rank": null,
+      "citation": "geo-2080185#0",
+      "failure": "false answer",
+      "baseline": "false answer"
+    },
+    {
+      "id": "geo-3572887-direct",
+      "rank": 1,
+      "citation": "geo-3572887#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3572887-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-3572887-join",
+      "rank": 1,
+      "citation": "geo-3572887#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-3572887-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3057568-direct",
+      "rank": 1,
+      "citation": "geo-3057568#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3057568-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-3057568-join",
+      "rank": 1,
+      "citation": "geo-3057568#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-3057568-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3190538-direct",
+      "rank": 1,
+      "citation": "geo-3190538#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3190538-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-3190538-join",
+      "rank": 1,
+      "citation": "geo-3190538#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-3190538-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-690791-direct",
+      "rank": 1,
+      "citation": "geo-690791#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-690791-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-690791-join",
+      "rank": 1,
+      "citation": "geo-690791#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-690791-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-719819-direct",
+      "rank": 1,
+      "citation": "geo-719819#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-719819-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-719819-join",
+      "rank": 1,
+      "citation": "geo-719819#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-719819-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-4041468-direct",
+      "rank": 1,
+      "citation": "geo-4041468#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-4041468-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-4041468-join",
+      "rank": 1,
+      "citation": "geo-4041468#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-4041468-missing",
+      "rank": null,
+      "citation": "geo-4041468#0",
+      "failure": "false answer",
+      "baseline": "false answer"
+    },
+    {
+      "id": "geo-3355338-direct",
+      "rank": 1,
+      "citation": "geo-3355338#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3355338-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-3355338-join",
+      "rank": 1,
+      "citation": "geo-3355338#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-3355338-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-878675-direct",
+      "rank": 1,
+      "citation": "geo-878675#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-878675-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-878675-join",
+      "rank": 1,
+      "citation": "geo-878675#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-878675-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3144096-direct",
+      "rank": 1,
+      "citation": "geo-3144096#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3144096-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-3144096-join",
+      "rank": 1,
+      "citation": "geo-3144096#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-3144096-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-1210997-direct",
+      "rank": 1,
+      "citation": "geo-1210997#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-1210997-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-1210997-join",
+      "rank": 1,
+      "citation": "geo-1210997#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-1210997-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-1873107-direct",
+      "rank": 1,
+      "citation": "geo-1873107#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-1873107-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-1873107-join",
+      "rank": 1,
+      "citation": "geo-1873107#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-1873107-missing",
+      "rank": null,
+      "citation": "geo-1873107#0",
+      "failure": "false answer",
+      "baseline": "false answer"
+    },
+    {
+      "id": "geo-3932488-direct",
+      "rank": 1,
+      "citation": "geo-3932488#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3932488-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-3932488-join",
+      "rank": 1,
+      "citation": "geo-3932488#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-3932488-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3277605-direct",
+      "rank": 1,
+      "citation": "geo-3277605#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3277605-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-3277605-join",
+      "rank": 1,
+      "citation": "geo-3277605#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-3277605-missing",
+      "rank": null,
+      "citation": "geo-3277605#0",
+      "failure": "false answer",
+      "baseline": "false answer"
+    },
+    {
+      "id": "geo-3625428-direct",
+      "rank": 1,
+      "citation": "geo-3625428#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3625428-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-3625428-join",
+      "rank": 1,
+      "citation": "geo-3625428#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-3625428-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-1733045-direct",
+      "rank": 1,
+      "citation": "geo-1733045#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-1733045-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-1733045-join",
+      "rank": 1,
+      "citation": "geo-1733045#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-1733045-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-241170-direct",
+      "rank": 1,
+      "citation": "geo-241170#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-241170-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-241170-join",
+      "rank": 1,
+      "citation": "geo-241170#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-241170-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-285570-direct",
+      "rank": 1,
+      "citation": "geo-285570#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-285570-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-285570-join",
+      "rank": 1,
+      "citation": "geo-285570#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-285570-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-587116-direct",
+      "rank": 1,
+      "citation": "geo-587116#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-587116-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-587116-join",
+      "rank": 1,
+      "citation": "geo-587116#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-587116-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-1643084-direct",
+      "rank": 1,
+      "citation": "geo-1643084#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-1643084-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-1643084-join",
+      "rank": 1,
+      "citation": "geo-1643084#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-1643084-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-607072-direct",
+      "rank": 1,
+      "citation": "geo-607072#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-607072-paraphrase",
+      "rank": 1,
+      "citation": "geo-607072#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-607072-join",
+      "rank": 1,
+      "citation": "geo-607072#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-607072-missing",
+      "rank": null,
+      "citation": "geo-607072#0",
+      "failure": "false answer",
+      "baseline": "false answer"
+    },
+    {
+      "id": "geo-1966436-direct",
+      "rank": 1,
+      "citation": "geo-1966436#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-1966436-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-1966436-join",
+      "rank": 1,
+      "citation": "geo-1966436#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-1966436-missing",
+      "rank": null,
+      "citation": "geo-1966436#0",
+      "failure": "false answer",
+      "baseline": "false answer"
+    },
+    {
+      "id": "geo-3474415-direct",
+      "rank": 1,
+      "citation": "geo-3474415#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3474415-paraphrase",
+      "rank": 1,
+      "citation": "geo-3474415#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3474415-join",
+      "rank": 1,
+      "citation": "geo-3474415#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-3474415-missing",
+      "rank": null,
+      "citation": "geo-3474415#0",
+      "failure": "false answer",
+      "baseline": "false answer"
+    },
+    {
+      "id": "geo-2562770-direct",
+      "rank": 1,
+      "citation": "geo-2562770#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-2562770-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-2562770-join",
+      "rank": 1,
+      "citation": "geo-2562770#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-2562770-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-2750405-direct",
+      "rank": 1,
+      "citation": "geo-2750405#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-2750405-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-2750405-join",
+      "rank": 1,
+      "citation": "geo-2750405#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-2750405-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3382998-direct",
+      "rank": 1,
+      "citation": "geo-3382998#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-3382998-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-3382998-join",
+      "rank": 1,
+      "citation": "geo-3382998#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-3382998-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-289688-direct",
+      "rank": 1,
+      "citation": "geo-289688#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-289688-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-289688-join",
+      "rank": 1,
+      "citation": "geo-289688#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-289688-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-366755-direct",
+      "rank": 1,
+      "citation": "geo-366755#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-366755-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-366755-join",
+      "rank": 1,
+      "citation": "geo-366755#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-366755-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-433561-direct",
+      "rank": 1,
+      "citation": "geo-433561#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-433561-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-433561-join",
+      "rank": 1,
+      "citation": "geo-433561#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-433561-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-6251999-direct",
+      "rank": 1,
+      "citation": "geo-6251999#0",
+      "failure": "pass",
+      "baseline": "pass"
+    },
+    {
+      "id": "geo-6251999-paraphrase",
+      "rank": 1,
+      "citation": null,
+      "failure": "abstained",
+      "baseline": "abstained"
+    },
+    {
+      "id": "geo-6251999-join",
+      "rank": 1,
+      "citation": "geo-6251999#0",
+      "failure": "wrong span",
+      "baseline": "wrong span"
+    },
+    {
+      "id": "geo-6251999-missing",
+      "rank": null,
+      "citation": null,
+      "failure": "pass",
+      "baseline": "pass"
+    }
+  ]
+}

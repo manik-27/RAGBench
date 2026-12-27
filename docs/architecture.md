@@ -49,3 +49,20 @@ The baseline copies the candidate's cutoff, chunk length, minimum coverage and r
 TinyRoBERTa weights SHA-256 are 39955cbf5f636762a2ef642b718c8c6e172d153c94a13de40b37efd00822cd80. The CPU reader maximizes start plus end logits over contiguous context spans of up to 30 tokens. It abstains unless this exceeds the null score. Validation chose a margin of zero from integer thresholds −8 through 8, with ties resolved toward zero. The benchmark stores raw span proposals including rejected ones. Use the margin and threshold to determine abstention. The API also abstains on detected conflicts or blocked passages. The reader experiment scores the first passage directly and uses the same source and phrase requirements as the browser.
 
 The browser monitor is ephemeral. The optional authenticated local aggregate endpoint retains daily totals on disk across restarts and returns the latest 90 populated days. It excludes query strings, documents, IP addresses, identifiers and answers. It has no effect on the public demo.
+
+## GeoNames transfer set
+
+The [GeoNames countryInfo export](https://download.geonames.org/export/dump/countryInfo.txt) is provided by GeoNames under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [source terms](https://download.geonames.org/export/dump/readme.txt) describe attribution. The source file used here has SHA-256 79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04. The upstream export can change. The [frozen subset](../datasets/geonames.json) retains ISO2, ISO3, name, capital, domain, currency code and GeoNames identifier, in that order.
+
+The sampler excludes missing fields and identical country/capital names, sorts by the SHA-256 of ISO2 and selects 60 records. The first and every third record thereafter go to validation. Each passage has direct, paraphrased, cross-sentence and missing-information questions. Reference answers derive from the source fields. Airport counts were deliberately omitted. Labels describe the supplied passages, not current geopolitical facts. These generated questions were not independently human reviewed.
+
+Run the following with the ml extra installed. The first command uses the frozen rows. An optional file argument rebuilds the subset only from the exact original export. The committed vectors support offline replay without downloading a model.
+
+```sh
+python scripts/geography.py
+python scripts/embed.py sentence-transformers/all-MiniLM-L6-v2 geo
+node scripts/domains.mjs
+python -m scripts.fixture
+```
+
+Only regenerate measured reports when intentionally reviewing a baseline change. The ordinary CI gate reads them without modifying them.

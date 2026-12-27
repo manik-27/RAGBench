@@ -24,6 +24,25 @@ The checked-in Node run evaluated 235 test questions including 47 labeled unansw
 
 **Review** was the measured decision. One previously passing case failed and five improved. Both methods retrieved the correct source in 187/188 answerable cases. Disabling reranking at the same K gave 136 passes for BM25 and 137 for hybrid. Validation selected hybrid without reranking, which passed 137/235 on test. The reranked candidate was specified separately. The hybrid run had 100% citation coverage and literal extractive support among answered questions, yet only 59.15% passed. Copying a supported sentence does not guarantee it answers the question. Average reference token F1 was 0.205. Search times exclude model inference and indexing. Measured API spend was zero because generation was local. The configurable cost field models a hypothetical uniform token price.
 
+## Cross-domain evaluation
+
+Choose **Use GeoNames** on Evaluate to rerun the comparison on a separate geography corpus. [GeoNames](https://www.geonames.org/) supplies the country facts under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We transformed 60 records into short passages and 240 templated questions. Validation uses 20 countries and testing uses 40 different countries. The SQuAD settings were kept fixed for this comparison.
+
+| Held-out domain | BM25 pass | Hybrid pass | Hybrid Recall@3 |
+|---|---:|---:|---:|
+| SQuAD 2.0 | 135/235 | 139/235 | 187/188 |
+| GeoNames | 73/160 | 73/160 | 120/120 |
+
+On GeoNames, hybrid passed 40/40 direct questions, 3/40 paraphrases, 0/40 questions requiring facts across sentences and 30/40 missing-answer checks. This is a diagnostic of single-sentence extraction. Question templates and the proportion of unanswerable cases differ between datasets, so the gap cannot be attributed solely to domain shift. [Measured slices](static/geo-report.json) · [Provenance and replay](docs/architecture.md#geonames-transfer-set)
+
+## Endpoint evaluation and release checks
+
+[Run the loopback HTTP fixture or connect a service](docs/endpoints.md). The public demo shows a recorded local endpoint run. Only the CLI can send public test questions to an external API with explicit consent.
+
+The [quality workflow](.github/workflows/quality.yml) runs on pushes and pull requests. It checks lint, Python and Node tests, nine safety probes and 395 frozen cases across both domains. Run `node scripts/gate.mjs` to replay it locally. Run `node scripts/gate.mjs --negative-control` to deliberately require full question-term coverage and verify a nonzero exit. Neither command overwrites baseline files.
+
+[quality.json](quality.json) controls the candidate and thresholds. The gate compares against each committed hybrid result, while the browser compares against matched BM25. The gate defaults to zero newly failing cases and zero loss in pass rate, recall or MRR, with a 100 ms mean search ceiling. The workflow uploads the small JSON gate report for 14 days. Changes to baseline files require human review because updating them in the same change as the candidate can mask a regression. This workflow sets a check result and leaves repository merge policies alone.
+
 ## Optional CPU reader
 
 [The separate reader run](static/reader.json) passed **181/235 (77.02%)** using TinyRoBERTa on the top hybrid passage, versus 139/235 with sentence extraction. Mean reader time was 17.14 ms excluding model load and retrieval. This is a same-domain comparison on a development subset already used for earlier evaluations. The reader was fine-tuned on SQuAD 2.0. It is not evidence of general performance. The live demo shows saved reader results and runs sentence extraction for interactive queries.

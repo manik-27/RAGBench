@@ -82,12 +82,24 @@ let tab = 0,
   history = [],
   events = [],
   pair = [],
+  geo,
+  geoReport,
+  fixture,
+  stanford,
+  stanfordVectors,
+  geoVectors,
   suite,
   vectors,
   record,
   reader,
   data;
 const desc = (r) =>
+  (r.results[0].id.startsWith("geo-")
+    ? "GeoNames"
+    : /^\d+$/.test(r.results[0].id)
+      ? "Private"
+      : "SQuAD") +
+  " · " +
   r.cfg.mode.toUpperCase() +
   " · K " +
   r.cfg.k +
@@ -186,7 +198,11 @@ function render(n = tab) {
   tabs.forEach((_, i) => on("t" + i, () => render(i)));
   $("page").innerHTML =
     "<em>" +
-    (data === suite ? "SQuAD 2.0 · Stanford" : "Private · This tab") +
+    (data === suite
+      ? suite === geo
+        ? "GeoNames · Geography"
+        : "SQuAD 2.0 · Stanford"
+      : "Private · This tab") +
     " &nbsp; / &nbsp; " +
     data.docs.length +
     " passages · " +
@@ -216,23 +232,86 @@ function home() {
   });
   on("upload", () => render(1));
   on("t2b", () => render(2));
-  const a = record.baseline,
-    b = record.candidate;
+  const geography = suite === geo;
+  on("domain", async () => {
+    if (!geo) {
+      const [g, v] = await Promise.all(
+        ["geo", "geo-vectors"].map(async (name) =>
+          (await fetch(name + ".json")).json(),
+        ),
+      );
+      geo = g;
+      geoVectors = v;
+    }
+    suite = geography ? stanford : geo;
+    vectors = geography ? stanfordVectors : geoVectors;
+    data = suite;
+    cfg = { ...defaults, model: "MiniLM" };
+    render(0);
+  });
+  const shown = geography ? geoReport : record,
+    a = shown.baseline,
+    b = shown.candidate;
+  const domains =
+    "<details><summary>Compare domains · matched hybrid retrieval at K=3</summary>" +
+    table(
+      ["Test set", "Cases", "Recall", "Pass rate"],
+      [
+        [
+          "SQuAD 2.0",
+          235,
+          pct(record.candidate.metrics.recall),
+          pct(record.candidate.metrics.accuracy),
+        ],
+        [
+          "GeoNames",
+          160,
+          pct(geoReport.candidate.metrics.recall),
+          pct(geoReport.candidate.metrics.accuracy),
+        ],
+      ],
+    ) +
+    "<p>GeoNames uses questions generated from public country records. All answerable cases retrieved the right country. Cross-sentence questions exposed extraction failures.</p>" +
+    Object.entries(geoReport.candidate.slices)
+      .map(([name, v]) => bar(esc(name), v.passed / v.count))
+      .join("") +
+    '<a href="https://www.geonames.org/">GeoNames</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="geo.json" download>Download geography set</a></details>';
+  const endpoint =
+    "<details><summary>Evaluate an external API</summary><p>Recorded loopback test · a local Node HTTP endpoint answered GeoNames questions using BM25. This public page sends no questions to external services.</p>" +
+    metrics({
+      "HTTP requests": fixture.count,
+      Errors: fixture.errors,
+      "Answer match": pct(fixture.answer_match),
+      "Source recall": pct(fixture.recall),
+    }) +
+    '<a href="fixture.json" download>Download fixture results</a> · <a href="https://github.com/manik-27/RAGBench/blob/main/docs/endpoints.md">Connect your own API locally</a></details>';
   return (
     '<h1>Evaluate retrieval quality</h1><p>Run a matched BM25 comparison, then open a regression to see what changed. Inspect each answer against its source.</p><div class="row">' +
     btn("both", "Run comparison", true) +
     btn("single", "Evaluate all cases") +
     btn("upload", "Add documents") +
-    '</div><div class="grid"><section><em>Published benchmark · 235 test cases</em><h2>Did retrieval find the source?</h2>' +
+    btn("domain", geography ? "Use SQuAD" : "Use GeoNames") +
+    '</div><div class="grid"><section><em>' +
+    (geography ? "GeoNames" : "SQuAD") +
+    " · " +
+    b.count +
+    " test cases</em><h2>Did retrieval find the source?</h2>" +
     bar("BM25 · K 3", a.metrics.recall, true) +
     bar("Hybrid + MiniLM · K 3", b.metrics.recall) +
-    "<small>Recall across 188 answerable questions. Both runs use the same depth and sentence reranker.</small></section><section><em>Published benchmark · Answer quality</em><h2>Did the answer pass?</h2>" +
+    "<small>Recall across " +
+    (geography ? 120 : 188) +
+    " answerable questions. Both runs use the same depth and sentence reranker.</small></section><section><em>Published benchmark · Answer quality</em><h2>Did the answer pass?</h2>" +
     metrics({
       "Hybrid pass rate": pct(b.metrics.accuracy),
-      Regressions: record.regressions.length,
-      Decision: record.decision,
+      Regressions: shown.regressions.length,
+      Decision: shown.decision,
     }) +
-    '<a href="measured.json" download>Download measured results</a></section></div><details><summary>Local QA experiment · ' +
+    '<a href="' +
+    (geography ? "geo-report" : "measured") +
+    '.json" download>Download measured results</a></section></div>' +
+    domains +
+    endpoint +
+    "<details><summary>SQuAD local QA experiment · " +
     pct(reader.correct / reader.count) +
     " passed with TinyRoBERTa</summary><p>Separate CPU run using the first hybrid passage. The reader selects a short answer or abstains. It was trained on SQuAD 2.0. The interactive browser uses sentence extraction.</p>" +
     bar("Sentence extraction", b.metrics.accuracy, true) +
@@ -317,7 +396,11 @@ function sources() {
     "<h1>Source library</h1>" +
     btn(
       "switch",
-      data === suite ? "Open private workspace" : "Use Stanford suite",
+      data === suite
+        ? "Open private workspace"
+        : suite === geo
+          ? "Use geography suite"
+          : "Use Stanford suite",
     ) +
     '<div class="grid"><section><h2>Index a document</h2><label>PDF, Markdown or text<input id="file" type="file" accept=".pdf,.txt,.md"></label><label>Title<input id="title"></label><label>Or paste text<textarea id="body"></textarea></label>' +
     btn("add", "Index privately", true) +
@@ -652,11 +735,13 @@ function monitoring() {
   );
 }
 try {
-  [suite, vectors, record, reader] = await Promise.all(
-    ["suite", "vectors", "measured", "reader"].map(async (name) =>
-      (await fetch(name + ".json")).json(),
+  [suite, vectors, record, reader, geoReport, fixture] = await Promise.all(
+    ["suite", "vectors", "measured", "reader", "geo-report", "fixture"].map(
+      async (name) => (await fetch(name + ".json")).json(),
     ),
   );
+  stanford = suite;
+  stanfordVectors = vectors;
   data = suite;
   render();
 } catch (e) {

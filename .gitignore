@@ -8,3 +8,5 @@ data/
 coverage.xml
 dist/
 *.egg-info/
+
+artifacts/
