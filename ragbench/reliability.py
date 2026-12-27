@@ -1,4 +1,7 @@
 import json
+import os
+import secrets
+import sqlite3
 import subprocess
 import time
 from collections import deque
@@ -8,7 +11,7 @@ from statistics import fmean
 from threading import Lock
 from typing import Literal
 
-from fastapi import HTTPException, UploadFile
+from fastapi import Header, HTTPException, UploadFile
 from pydantic import BaseModel, Field
 from pypdf import PdfReader
 
@@ -23,12 +26,43 @@ class Search(BaseModel):
     k: int = Field(default=3, ge=1, le=12)
     rerank: bool = True
     min: float = Field(default=0.36, ge=0, le=1)
+    reader: Literal["sentence", "tinyroberta"] = "sentence"
     rate: float = Field(default=0, ge=0, le=1000)
 
 
 def mount(app):
     events = deque(maxlen=500)
     lock = Lock()
+
+    bucket = deque()
+    stats_path = app.state.store.root / "aggregates.sqlite3"
+    access = os.getenv("RAGBENCH_METRICS_KEY")
+    if access and len(access) < 32:
+        raise ValueError("RAGBENCH_METRICS_KEY must have at least 32 characters")
+    if access:
+        with sqlite3.connect(stats_path) as conn:
+            conn.execute(
+                "CREATE TABLE IF NOT EXISTS daily(day TEXT PRIMARY KEY, requests INTEGER, cited INTEGER, elapsed REAL, tokens INTEGER, cost REAL)"
+            )
+
+    @app.get("/api/metrics")
+    def aggregates(authorization: str = Header(default="")):
+        if not access:
+            raise HTTPException(404, "Persistent metrics disabled")
+        with lock:
+            now = time.monotonic()
+            while bucket and bucket[0] < now - 60:
+                bucket.popleft()
+            if len(bucket) >= 30:
+                raise HTTPException(429, "Try again later")
+            bucket.append(now)
+        if not secrets.compare_digest(authorization.encode(), ("Bearer " + access).encode()):
+            raise HTTPException(401, "Unauthorized")
+        with sqlite3.connect(stats_path) as conn:
+            conn.row_factory = sqlite3.Row
+            return [
+                dict(row) for row in conn.execute("SELECT * FROM daily ORDER BY day DESC LIMIT 90")
+            ]
 
     @app.get("/api/monitor")
     def monitor():
@@ -119,6 +153,26 @@ def mount(app):
         except (OSError, subprocess.SubprocessError) as exc:
             raise HTTPException(503, "Search requires Node 22+ and a bounded corpus") from exc
         response = json.loads(result.stdout)
+        if payload.reader == "tinyroberta":
+            from .reader import predict
+
+            path = os.getenv("RAGBENCH_READER_DIR")
+            if not path:
+                raise HTTPException(503, "Configure a local reader directory")
+            answer = ""
+            hit = response["evidence"][0]
+            if not response["blocked"] and not response["conflict"]:
+                try:
+                    span, margin = predict(path, payload.question, hit["text"])
+                except (ImportError, OSError, ValueError, RuntimeError) as exc:
+                    raise HTTPException(503, "Local reader unavailable") from exc
+                if margin > 0:
+                    answer = span
+            response.update(
+                answer=answer, citation=hit["id"] if answer else None, reader="tinyroberta"
+            )
+            response["tokens"] = (len(payload.question) + len(hit["text"]) + len(answer) + 3) // 4
+            response["cost"] = response["tokens"] * payload.rate / 1e6
         response["elapsed_ms"] = (time.perf_counter() - start) * 1000
         with lock:
             events.append(
@@ -130,4 +184,17 @@ def mount(app):
                     "cost": response["cost"],
                 }
             )
+        if access:
+            with sqlite3.connect(stats_path) as conn:
+                conn.execute(
+                    """INSERT INTO daily VALUES(date('now'),1,?,?,?,?)
+                    ON CONFLICT(day) DO UPDATE SET requests=requests+1,cited=cited+excluded.cited,
+                    elapsed=elapsed+excluded.elapsed,tokens=tokens+excluded.tokens,cost=cost+excluded.cost""",
+                    (
+                        bool(response["citation"]),
+                        response["elapsed_ms"],
+                        response["tokens"],
+                        response["cost"],
+                    ),
+                )
         return response

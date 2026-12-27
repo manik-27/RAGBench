@@ -49,3 +49,34 @@ def test_monitor_excludes_content(client):
     response = client.get("/api/monitor")
     assert response.json()["alerts"] == ["low citation coverage"]
     assert "private" not in response.text.lower() and "zebra" not in response.text
+
+
+def test_opt_in_aggregates(tmp_path, monkeypatch):
+    import secrets
+
+    key = secrets.token_urlsafe(36)
+    monkeypatch.setenv("RAGBENCH_METRICS_KEY", key)
+
+    def start():
+        return TestClient(create_app(Store(tmp_path), Settings(embedding_backend="deterministic")))
+
+    c = start()
+    c.post("/api/upload", files={"file": ("memo.md", b"Ferries run daily.")})
+    c.post("/api/search", json={"question": "When do ferries run?"})
+    c = start()
+    assert c.get("/api/metrics").status_code == 401
+    response = c.get("/api/metrics", headers={"Authorization": "Bearer " + key})
+    assert response.json()[0]["requests"] == 1 and "ferries" not in response.text.lower()
+    for _ in range(28):
+        c.get("/api/metrics")
+    assert c.get("/api/metrics").status_code == 429
+
+
+def test_reader_abstention(client, monkeypatch):
+    monkeypatch.setenv("RAGBENCH_READER_DIR", "local")
+    monkeypatch.setattr("ragbench.reader.predict", lambda *_: ("daily", -1))
+    client.post("/api/upload", files={"file": ("guide.txt", b"Ferries run daily.")})
+    response = client.post(
+        "/api/search", json={"question": "When do ferries run?", "reader": "tinyroberta"}
+    )
+    assert not response.json()["answer"] and response.json()["citation"] is None

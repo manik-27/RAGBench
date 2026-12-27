@@ -85,11 +85,16 @@ let tab = 0,
   suite,
   vectors,
   record,
+  reader,
   data;
 const desc = (r) =>
   r.cfg.mode.toUpperCase() +
   " · K " +
   r.cfg.k +
+  " · " +
+  r.cfg.size +
+  "w · " +
+  (r.cfg.rerank ? "reranked" : "raw") +
   " · " +
   r.split +
   " · " +
@@ -214,20 +219,25 @@ function home() {
   const a = record.baseline,
     b = record.candidate;
   return (
-    '<h1>Evaluate retrieval quality</h1><p>Compare a BM25 baseline with your current settings. Inspect each answer against its source.</p><div class="row">' +
+    '<h1>Evaluate retrieval quality</h1><p>Run a matched BM25 comparison, then open a regression to see what changed. Inspect each answer against its source.</p><div class="row">' +
     btn("both", "Run comparison", true) +
     btn("single", "Evaluate all cases") +
     btn("upload", "Add documents") +
     '</div><div class="grid"><section><em>Published benchmark · 235 test cases</em><h2>Did retrieval find the source?</h2>' +
-    bar("BM25 · K 1", a.metrics.recall, true) +
+    bar("BM25 · K 3", a.metrics.recall, true) +
     bar("Hybrid + MiniLM · K 3", b.metrics.recall) +
-    "<small>Recall across 188 answerable questions. The cutoffs differ.</small></section><section><em>Published benchmark · Answer quality</em><h2>Did the answer pass?</h2>" +
+    "<small>Recall across 188 answerable questions. Both runs use the same depth and sentence reranker.</small></section><section><em>Published benchmark · Answer quality</em><h2>Did the answer pass?</h2>" +
     metrics({
       "Hybrid pass rate": pct(b.metrics.accuracy),
       Regressions: record.regressions.length,
       Decision: record.decision,
     }) +
-    '<a href="measured.json" download>Download measured results</a></section></div><article><h2>Current configuration</h2>' +
+    '<a href="measured.json" download>Download measured results</a></section></div><details><summary>Local QA experiment · ' +
+    pct(reader.correct / reader.count) +
+    " passed with TinyRoBERTa</summary><p>Separate CPU run using the first hybrid passage. The reader selects a short answer or abstains. It was trained on SQuAD 2.0. The interactive browser uses sentence extraction.</p>" +
+    bar("Sentence extraction", b.metrics.accuracy, true) +
+    bar("Neural span reader", reader.correct / reader.count) +
+    '<a href="reader.json" download>Download reader predictions</a></details><article><h2>Current configuration</h2>' +
     cfg.mode +
     " · " +
     cfg.model +
@@ -237,7 +247,7 @@ function home() {
     cfg.size +
     " words · reranking " +
     (cfg.rerank ? "on" : "off") +
-    "<p>Local sentence extraction. Reference spans checked by script. No independent judge.</p>" +
+    "<p>Sentence extraction. Private MiniLM runs on device and downloads about 44 MB once. Reference spans checked by script. No independent judge.</p>" +
     btn("t2b", "Edit configuration") +
     "</article>"
   );
@@ -245,7 +255,8 @@ function home() {
 function sources() {
   on("switch", () => {
     data = data === suite ? personal : suite;
-    cfg.model = data === suite ? "MiniLM" : "Context";
+    cfg.model =
+      data === suite && cfg.size === 120 ? "MiniLM" : "Browser MiniLM";
     render();
   });
   on("add", async () => {
@@ -282,7 +293,7 @@ function sources() {
     if (personal.docs.some((d) => d.id === id)) throw Error("Already indexed.");
     personal.docs.push({ title, content, id });
     data = personal;
-    cfg.model = "Context";
+    cfg.model = "Browser MiniLM";
     render();
     $("msg").textContent = "Indexed " + title;
   });
@@ -336,7 +347,7 @@ function sources() {
 }
 function configure() {
   const modes = ["bm25", "dense", "hybrid"],
-    models = ["Context", "MiniLM"];
+    models = ["Context", "MiniLM", "Browser MiniLM"];
   on("apply", () => {
     if (!$("settings").reportValidity()) return;
     cfg = {
@@ -348,7 +359,8 @@ function configure() {
       min: +$("min").value,
       rate: +$("rate").value,
     };
-    if (cfg.size !== 120 || data !== suite) cfg.model = "Context";
+    if ((cfg.size !== 120 || data !== suite) && cfg.model === "MiniLM")
+      cfg.model = "Browser MiniLM";
     render(0);
   });
   return (
@@ -360,13 +372,13 @@ function configure() {
     select("rr", "Sentence reranking", ["Off", "On"], +cfg.rerank) +
     field("min", "Minimum term coverage", cfg.min, 0, 1, 0.01) +
     field("rate", "Scenario USD per million tokens", cfg.rate, 0, 1000, 0.01) +
-    "</form><p>MiniLM uses cached vectors for the original 120-word suite. Custom sizes, files and new questions use corpus co-occurrence vectors (Context). Local extraction incurs no API charge.</p>" +
+    "</form><p>MiniLM uses cached vectors for the original 120-word suite. Browser MiniLM runs on your device for new questions, files and custom sizes. First use downloads about 44 MB. Context is a lightweight fallback. Local extraction incurs no API charge.</p>" +
     btn("apply", "Apply settings", true) +
     "</section>"
   );
 }
 function test() {
-  on("ask", () => {
+  on("ask", async () => {
     const q = $("q").value.trim();
     if (!q || !data.docs.length)
       throw Error("A question and source are required.");
@@ -374,17 +386,36 @@ function test() {
       c = data.cases.find((x) => x.question === q),
       use =
         data === suite && c && cfg.model === "MiniLM" && cfg.mode !== "bm25";
+    const started = performance.now();
+    let label = "Context",
+      neural = null;
+    if (cfg.mode === "bm25") label = "BM25";
+    else if (use) {
+      label = "MiniLM snapshot";
+      neural = {
+        question: vectors[c.id],
+        vectors: idx.chunks.map((x) => vectors[x.id]),
+      };
+    } else if (cfg.model !== "Context") {
+      $("out").textContent =
+        "Loading MiniLM locally · about 44 MB on first use…";
+      try {
+        const model = await import("./runtime.mjs");
+        const batch = await model.encode(idx.chunks, [q]);
+        neural = { vectors: batch.vectors, question: batch.questions[0] };
+        label = "Browser MiniLM · on device";
+      } catch {
+        label = "Model unavailable · Context fallback";
+      }
+    }
+    if (tab !== 3) return;
     const r = query(
       idx,
       q,
-      cfg,
-      use
-        ? {
-            question: vectors[c.id],
-            vectors: idx.chunks.map((x) => vectors[x.id]),
-          }
-        : null,
+      label.startsWith("Browser") ? { ...cfg, model: "Browser MiniLM" } : cfg,
+      neural,
     );
+    r.ms = performance.now() - started;
     events.push({
       at: new Date().toISOString(),
       ms: r.ms,
@@ -393,11 +424,7 @@ function test() {
       tokens: r.tokens,
     });
     $("out").innerHTML =
-      "<section><em>" +
-      (cfg.mode === "bm25" ? "BM25" : use ? "MiniLM" : "Context") +
-      "</em>" +
-      detail(r) +
-      "</section>";
+      "<section><em>" + label + "</em>" + detail(r) + "</section>";
   });
   return (
     '<h1>Inspect a query</h1><section><label>Question<input id="q" value="' +
@@ -473,7 +500,7 @@ function comparison() {
           g.decision +
           " · " +
           g.regressions.length +
-          " regressions · " +
+          (g.regressions.length === 1 ? " regression · " : " regressions · ") +
           (100 * g.delta).toFixed(2) +
           " percentage points";
       };
@@ -568,14 +595,14 @@ function optimizer() {
     });
   });
   return (
-    "<h1>Auto optimizer</h1><p>Four configurations compete on validation cases. Score = pass rate + 0.2 × MRR − 0.001 × mean milliseconds. Only the winner runs on the test split.</p>" +
-    btn("opt", "Run four trials", true) +
+    "<h1>Auto optimizer</h1><p>Seven configurations compete on validation cases. Score = pass rate + 0.2 × MRR − 0.001 × mean milliseconds. Only the winner runs on the test split.</p>" +
+    btn("opt", "Run seven trials", true) +
     '<div id="out"></div>'
   );
 }
 function checks() {
   return (
-    "<h1>Safety checks</h1><p>Four fixed local probes run on opening this view. These heuristics only cover narrow examples.</p>" +
+    "<h1>Safety checks</h1><p>Nine fixed local probes run on opening this view. These heuristics only cover narrow examples.</p>" +
     safety()
       .map(
         (r) =>
@@ -594,7 +621,7 @@ function checks() {
 function monitoring() {
   const { recent, prior, alerts } = monitor(events);
   return (
-    "<h1>Query monitor</h1><p>Only queries from Test in this tab. No question, document or answer text is logged.</p>" +
+    "<h1>Query monitor</h1><p>Session only · Test queries reset on reload. Local API metrics are separate. No question, document or answer text is logged.</p>" +
     (events.length
       ? "<section>" +
         metrics({
@@ -625,8 +652,8 @@ function monitoring() {
   );
 }
 try {
-  [suite, vectors, record] = await Promise.all(
-    ["suite", "vectors", "measured"].map(async (name) =>
+  [suite, vectors, record, reader] = await Promise.all(
+    ["suite", "vectors", "measured", "reader"].map(async (name) =>
       (await fetch(name + ".json")).json(),
     ),
   );

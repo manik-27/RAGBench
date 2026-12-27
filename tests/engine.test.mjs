@@ -14,6 +14,8 @@ test("source spans and partition", () => {
 });
 test("regression evidence and gate", async () => {
   const { base, next, gate } = await regression(data, vectors);
+  assert.equal(base.cfg.k, next.cfg.k);
+  assert.equal(base.cfg.rerank, next.cfg.rerank);
   assert.deepEqual(
     gate.regressions.map((r) => r.id),
     read("measured").regressions,
@@ -27,7 +29,7 @@ test("holdout stays separate", async () => {
     { ...defaults, model: "MiniLM" },
     vectors,
   );
-  assert.equal(runs.length, 4);
+  assert.equal(runs.length, 7);
   assert.deepEqual(held.cfg, runs[0].cfg);
   assert.ok(
     runs.every((r) => r.results.every((c) => c.split === "validation")),
@@ -43,4 +45,44 @@ test("no synthetic alerts on empty monitor and real drift detected", () => {
     ).alerts.length,
     2,
   );
+});
+
+test("reader replay uses source-linked proposals and validation-only threshold", () => {
+  const report = read("reader"),
+    cases = data.cases.filter((c) => c.split === "test");
+  const best = Math.max(...Object.values(report.validation));
+  assert.equal(report.validation[report.threshold], best);
+  assert.deepEqual(
+    report.predictions.map((p) => p.id),
+    cases.map((c) => c.id),
+  );
+  const normalize = (s) =>
+    " " +
+    s
+      .toLowerCase()
+      .replace(/[^\p{L}\p{N}_]+/gu, " ")
+      .trim() +
+    " ";
+  const passed = report.predictions.filter((p, i) => {
+    const c = cases[i];
+    if (!p.span || p.margin <= report.threshold) return !c.refs.length;
+    assert.ok(
+      data.docs
+        .find((d) => d.id === p.source)
+        .content.replace(/\s+/g, " ")
+        .includes(p.span),
+    );
+    return (
+      p.source === c.source &&
+      c.refs.some((ref) => normalize(p.span).includes(normalize(ref)))
+    );
+  });
+  assert.equal(passed.length, report.correct);
+});
+test("controls isolate reranking at fixed depth", () => {
+  const report = read("measured");
+  for (const [i, run] of [report.baseline, report.candidate].entries()) {
+    assert.deepEqual({ ...run.cfg, rerank: false }, report.controls[i].cfg);
+    assert.equal(run.version, report.controls[i].version);
+  }
 });

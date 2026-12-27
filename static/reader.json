@@ -1,0 +1,1673 @@
+{
+  "model": "deepset/tinyroberta-squad2",
+  "threshold": 0,
+  "validation": {
+    "-8": 97,
+    "-7": 97,
+    "-6": 96,
+    "-5": 96,
+    "-4": 96,
+    "-3": 96,
+    "-2": 97,
+    "-1": 97,
+    "0": 97,
+    "1": 97,
+    "2": 96,
+    "3": 95,
+    "4": 94,
+    "5": 94,
+    "6": 93,
+    "7": 91,
+    "8": 88
+  },
+  "correct": 181,
+  "count": 235,
+  "ms": 17.142880851083355,
+  "predictions": [
+    {
+      "id": "56ddde6b9a695914005b9628",
+      "span": "Normandy",
+      "margin": -17.433653116226196,
+      "source": "Normans-14",
+      "citation": "Normans-14#0"
+    },
+    {
+      "id": "56ddde6b9a695914005b9629",
+      "span": "10th and 11th centuries",
+      "margin": 13.226943373680115,
+      "source": "Normans-0",
+      "citation": "Normans-0#0"
+    },
+    {
+      "id": "56ddde6b9a695914005b962a",
+      "span": "Denmark, Iceland and Norway",
+      "margin": 4.615092754364014,
+      "source": "Normans-0",
+      "citation": "Normans-0#0"
+    },
+    {
+      "id": "56ddde6b9a695914005b962b",
+      "span": "Rollo",
+      "margin": 7.3027119636535645,
+      "source": "Normans-0",
+      "citation": "Normans-0#0"
+    },
+    {
+      "id": "5ad39d53604f3c001a3fe8d1",
+      "span": "The Normans",
+      "margin": -12.91981291770935,
+      "source": "Normans-0",
+      "citation": "Normans-0#0"
+    },
+    {
+      "id": "56de15dbcffd8e1900b4b5c8",
+      "span": "Duke Richard II of Normandy",
+      "margin": 3.604996919631958,
+      "source": "Normans-14",
+      "citation": "Normans-14#0"
+    },
+    {
+      "id": "56de15dbcffd8e1900b4b5c9",
+      "span": "Duke Richard II",
+      "margin": -16.195672392845154,
+      "source": "Normans-14",
+      "citation": "Normans-14#0"
+    },
+    {
+      "id": "56de15dbcffd8e1900b4b5ca",
+      "span": "Normandy",
+      "margin": 10.583566546440125,
+      "source": "Normans-14",
+      "citation": "Normans-14#0"
+    },
+    {
+      "id": "56de15dbcffd8e1900b4b5cb",
+      "span": "Sweyn Forkbeard",
+      "margin": -4.159636497497559,
+      "source": "Normans-14",
+      "citation": "Normans-14#0"
+    },
+    {
+      "id": "5ad3f187604f3c001a3ff86f",
+      "span": "Emma",
+      "margin": -17.89558517932892,
+      "source": "Normans-14",
+      "citation": "Normans-14#0"
+    },
+    {
+      "id": "56e17644e3433e1400422f40",
+      "span": "analysis of algorithms and computability theory",
+      "margin": 3.136209487915039,
+      "source": "Computational_complexity_theory-2",
+      "citation": "Computational_complexity_theory-2#0"
+    },
+    {
+      "id": "56e17644e3433e1400422f41",
+      "span": "computational complexity theory",
+      "margin": 7.815227508544922,
+      "source": "Computational_complexity_theory-2",
+      "citation": "Computational_complexity_theory-2#0"
+    },
+    {
+      "id": "56e17644e3433e1400422f42",
+      "span": "computational complexity theory",
+      "margin": 10.241859197616577,
+      "source": "Computational_complexity_theory-2",
+      "citation": "Computational_complexity_theory-2#0"
+    },
+    {
+      "id": "56e17644e3433e1400422f43",
+      "span": "computational complexity theory",
+      "margin": 8.311529397964478,
+      "source": "Computational_complexity_theory-2",
+      "citation": "Computational_complexity_theory-2#0"
+    },
+    {
+      "id": "5ad5344b5b96ef001a10ab86",
+      "span": "analysis of algorithms and computability theory",
+      "margin": -2.50443172454834,
+      "source": "Computational_complexity_theory-2",
+      "citation": "Computational_complexity_theory-2#0"
+    },
+    {
+      "id": "5705e26d75f01819005e76d4",
+      "span": "SoCal",
+      "margin": 15.013907670974731,
+      "source": "Southern_California-0",
+      "citation": "Southern_California-0#0"
+    },
+    {
+      "id": "5705e26d75f01819005e76d5",
+      "span": "10",
+      "margin": 7.97940719127655,
+      "source": "Southern_California-0",
+      "citation": "Southern_California-0#0"
+    },
+    {
+      "id": "5705e26d75f01819005e76d6",
+      "span": "economic center",
+      "margin": 16.882587760686874,
+      "source": "Southern_California-0",
+      "citation": "Southern_California-0#0"
+    },
+    {
+      "id": "5705e26d75f01819005e76d7",
+      "span": "demographics and economic ties",
+      "margin": 10.076308488845825,
+      "source": "Southern_California-0",
+      "citation": "Southern_California-0#0"
+    },
+    {
+      "id": "5ad0178577cf76001a68698a",
+      "span": "Kern and San Luis Obispo counties",
+      "margin": -19.126351475715637,
+      "source": "Southern_California-0",
+      "citation": "Southern_California-0#0"
+    },
+    {
+      "id": "57092322efce8f15003a7db0",
+      "span": "BSkyB",
+      "margin": -5.038599967956543,
+      "source": "Sky_(United_Kingdom)-0",
+      "citation": "Sky_(United_Kingdom)-0#0"
+    },
+    {
+      "id": "57092322efce8f15003a7db1",
+      "span": "BSkyB",
+      "margin": 12.005260705947876,
+      "source": "Sky_(United_Kingdom)-0",
+      "citation": "Sky_(United_Kingdom)-0#0"
+    },
+    {
+      "id": "57092322efce8f15003a7db2",
+      "span": "2014",
+      "margin": 12.34780740737915,
+      "source": "Sky_(United_Kingdom)-0",
+      "citation": "Sky_(United_Kingdom)-0#0"
+    },
+    {
+      "id": "57092322efce8f15003a7db3",
+      "span": "British Sky Broadcasting Group plc",
+      "margin": 12.243349075317383,
+      "source": "Sky_(United_Kingdom)-0",
+      "citation": "Sky_(United_Kingdom)-0#0"
+    },
+    {
+      "id": "5a2c08aebfd06b001a5ae989",
+      "span": "British Sky Broadcasting Group",
+      "margin": -13.931435525417328,
+      "source": "Sky_(United_Kingdom)-0",
+      "citation": "Sky_(United_Kingdom)-0#0"
+    },
+    {
+      "id": "57094a79efce8f15003a7dc4",
+      "span": "2006",
+      "margin": -3.6419763565063477,
+      "source": "Sky_(United_Kingdom)-1",
+      "citation": "Sky_(United_Kingdom)-1#0"
+    },
+    {
+      "id": "57094a79efce8f15003a7dc5",
+      "span": "two",
+      "margin": 10.805076837539673,
+      "source": "Sky_(United_Kingdom)-1",
+      "citation": "Sky_(United_Kingdom)-1#0"
+    },
+    {
+      "id": "57094a79efce8f15003a7dc6",
+      "span": "Sky",
+      "margin": 7.682687997817993,
+      "source": "Sky_(United_Kingdom)-1",
+      "citation": "Sky_(United_Kingdom)-1#0"
+    },
+    {
+      "id": "57094a79efce8f15003a7dc7",
+      "span": "\u00a34.2bn",
+      "margin": 11.464837789535522,
+      "source": "Sky_(United_Kingdom)-1",
+      "citation": "Sky_(United_Kingdom)-1#0"
+    },
+    {
+      "id": "5a2c0c2fbfd06b001a5ae99b",
+      "span": "BSkyB",
+      "margin": -18.584187150001526,
+      "source": "Sky_(United_Kingdom)-1",
+      "citation": "Sky_(United_Kingdom)-1#0"
+    },
+    {
+      "id": "570d2556fed7b91900d45c47",
+      "span": "Melbourne is home to a number of museums, art galleries and theatres and is also described as the \"sporting capital of Australia",
+      "margin": -20.52448344230652,
+      "source": "Victoria_(Australia)-0",
+      "citation": "Victoria_(Australia)-0#0"
+    },
+    {
+      "id": "570d2556fed7b91900d45c48",
+      "span": "New South Wales",
+      "margin": 15.077855825424194,
+      "source": "Victoria_(Australia)-1",
+      "citation": "Victoria_(Australia)-1#0"
+    },
+    {
+      "id": "570d2556fed7b91900d45c49",
+      "span": "Buckland Valley",
+      "margin": 15.302807569503784,
+      "source": "Victoria_(Australia)-1",
+      "citation": "Victoria_(Australia)-1#0"
+    },
+    {
+      "id": "570d2556fed7b91900d45c4a",
+      "span": "over 1,000",
+      "margin": 13.815151929855347,
+      "source": "Victoria_(Australia)-1",
+      "citation": "Victoria_(Australia)-1#0"
+    },
+    {
+      "id": "5a637a8868151a001a922304",
+      "span": "Bendigo",
+      "margin": -10.790739297866821,
+      "source": "Victoria_(Australia)-1",
+      "citation": "Victoria_(Australia)-1#0"
+    },
+    {
+      "id": "57105da9a58dae1900cd699e",
+      "span": "Geneva",
+      "margin": -3.855640411376953,
+      "source": "Huguenot-1",
+      "citation": "Huguenot-1#96"
+    },
+    {
+      "id": "57105da9a58dae1900cd699f",
+      "span": "two million",
+      "margin": -0.3322629928588867,
+      "source": "Huguenot-0",
+      "citation": "Huguenot-0#0"
+    },
+    {
+      "id": "57105da9a58dae1900cd69a0",
+      "span": "1562 to 1598",
+      "margin": 14.7838613986969,
+      "source": "Huguenot-0",
+      "citation": "Huguenot-0#0"
+    },
+    {
+      "id": "57105da9a58dae1900cd69a1",
+      "span": "Edict of Nantes",
+      "margin": 13.112784028053284,
+      "source": "Huguenot-0",
+      "citation": "Huguenot-0#0"
+    },
+    {
+      "id": "5ad23fded7d075001a4288fc",
+      "span": "1560",
+      "margin": -3.5092647075653076,
+      "source": "Huguenot-1",
+      "citation": "Huguenot-1#96"
+    },
+    {
+      "id": "57112686b654c5140001fbd3",
+      "span": "solar power",
+      "margin": 16.44989788532257,
+      "source": "Steam_engine-0",
+      "citation": "Steam_engine-0#0"
+    },
+    {
+      "id": "57112686b654c5140001fbd4",
+      "span": "Rankine cycle",
+      "margin": 16.310914874076843,
+      "source": "Steam_engine-0",
+      "citation": "Steam_engine-0#0"
+    },
+    {
+      "id": "57112686b654c5140001fbd5",
+      "span": "steam",
+      "margin": 15.008758306503296,
+      "source": "Steam_engine-0",
+      "citation": "Steam_engine-0#0"
+    },
+    {
+      "id": "57112686b654c5140001fbd6",
+      "span": "high",
+      "margin": 11.061869502067566,
+      "source": "Steam_engine-0",
+      "citation": "Steam_engine-0#0"
+    },
+    {
+      "id": "5ad3bd8f604f3c001a3fef2d",
+      "span": "solar power",
+      "margin": -3.0125913619995117,
+      "source": "Steam_engine-0",
+      "citation": "Steam_engine-0#0"
+    },
+    {
+      "id": "571126dfa58dae1900cd6cb2",
+      "span": "atmospheric engine",
+      "margin": 12.281253099441528,
+      "source": "Steam_engine-1",
+      "citation": "Steam_engine-1#0"
+    },
+    {
+      "id": "571126dfa58dae1900cd6cb3",
+      "span": "Thomas Newcomen",
+      "margin": 16.317381858825684,
+      "source": "Steam_engine-1",
+      "citation": "Steam_engine-1#0"
+    },
+    {
+      "id": "571126dfa58dae1900cd6cb4",
+      "span": "1712",
+      "margin": 16.3910151720047,
+      "source": "Steam_engine-1",
+      "citation": "Steam_engine-1#0"
+    },
+    {
+      "id": "571126dfa58dae1900cd6cb5",
+      "span": "atmospheric engine",
+      "margin": -22.359031915664673,
+      "source": "Steam_engine-1",
+      "citation": "Steam_engine-1#0"
+    },
+    {
+      "id": "5ad3c637604f3c001a3ff017",
+      "span": "atmospheric engine",
+      "margin": -19.942484617233276,
+      "source": "Steam_engine-1",
+      "citation": "Steam_engine-1#0"
+    },
+    {
+      "id": "571a49de4faf5e1900b8a94a",
+      "span": "photosynthesis",
+      "margin": 16.86734640598297,
+      "source": "Oxygen-1",
+      "citation": "Oxygen-1#0"
+    },
+    {
+      "id": "571a49de4faf5e1900b8a94b",
+      "span": "sunlight",
+      "margin": 15.828278869390488,
+      "source": "Oxygen-1",
+      "citation": "Oxygen-1#0"
+    },
+    {
+      "id": "571a49de4faf5e1900b8a94c",
+      "span": "high-altitude ozone layer",
+      "margin": -0.0875251293182373,
+      "source": "Oxygen-1",
+      "citation": "Oxygen-1#96"
+    },
+    {
+      "id": "571c3c47dd7acb1400e4c09c",
+      "span": "oxygen",
+      "margin": 12.778346300125122,
+      "source": "Oxygen-1",
+      "citation": "Oxygen-1#0"
+    },
+    {
+      "id": "5ad21e1ad7d075001a42846e",
+      "span": "nucleic acids, carbohydrates, and fats",
+      "margin": 5.87276816368103,
+      "source": "Oxygen-1",
+      "citation": "Oxygen-1#0"
+    },
+    {
+      "id": "5725b33f6a3fe71400b8952d",
+      "span": "October 1973",
+      "margin": 15.258008003234863,
+      "source": "1973_oil_crisis-0",
+      "citation": "1973_oil_crisis-0#0"
+    },
+    {
+      "id": "5725b33f6a3fe71400b8952e",
+      "span": "US$3 per barrel",
+      "margin": 6.62769079208374,
+      "source": "1973_oil_crisis-0",
+      "citation": "1973_oil_crisis-0#0"
+    },
+    {
+      "id": "5725b33f6a3fe71400b8952f",
+      "span": "1979",
+      "margin": 12.370914101600647,
+      "source": "1973_oil_crisis-0",
+      "citation": "1973_oil_crisis-0#0"
+    },
+    {
+      "id": "5725b33f6a3fe71400b89530",
+      "span": "shock",
+      "margin": 3.125326633453369,
+      "source": "1973_oil_crisis-0",
+      "citation": "1973_oil_crisis-0#0"
+    },
+    {
+      "id": "5a38a8d2a4b263001a8c1875",
+      "span": "October 1973",
+      "margin": -16.914941668510437,
+      "source": "1973_oil_crisis-0",
+      "citation": "1973_oil_crisis-0#0"
+    },
+    {
+      "id": "5725b7f389a1e219009abd5d",
+      "span": "applied by the courts of member states and the Court of Justice of the European Union",
+      "margin": 9.820538401603699,
+      "source": "European_Union_law-1",
+      "citation": "European_Union_law-1#0"
+    },
+    {
+      "id": "5725b7f389a1e219009abd5e",
+      "span": "the Treaties establishing the European Union",
+      "margin": 13.527756214141846,
+      "source": "European_Union_law-0",
+      "citation": "European_Union_law-0#0"
+    },
+    {
+      "id": "5725b7f389a1e219009abd5f",
+      "span": "regulations and directives which are based on the Treaties",
+      "margin": -1.2541284561157227,
+      "source": "European_Union_law-0",
+      "citation": "European_Union_law-0#0"
+    },
+    {
+      "id": "5725b7f389a1e219009abd60",
+      "span": "European Parliament and the Council of the European Union",
+      "margin": 14.362541913986206,
+      "source": "European_Union_law-0",
+      "citation": "European_Union_law-0#0"
+    },
+    {
+      "id": "5ad108f9645df0001a2d0a74",
+      "span": "primary law, secondary law and supplementary law",
+      "margin": -21.986826181411743,
+      "source": "European_Union_law-0",
+      "citation": "European_Union_law-0#0"
+    },
+    {
+      "id": "5725bbec271a42140099d0d1",
+      "span": "the courts of member states and the Court of Justice of the European Union",
+      "margin": 14.273630023002625,
+      "source": "European_Union_law-1",
+      "citation": "European_Union_law-1#0"
+    },
+    {
+      "id": "5725bbec271a42140099d0d2",
+      "span": "the courts of member states",
+      "margin": 13.999000310897827,
+      "source": "European_Union_law-1",
+      "citation": "European_Union_law-1#0"
+    },
+    {
+      "id": "5725bbec271a42140099d0d4",
+      "span": "The European Court of Justice",
+      "margin": 10.845914363861084,
+      "source": "European_Union_law-1",
+      "citation": "European_Union_law-1#0"
+    },
+    {
+      "id": "5725bbec271a42140099d0d5",
+      "span": "secondary law",
+      "margin": -10.998230867087841,
+      "source": "European_Union_law-0",
+      "citation": "European_Union_law-0#0"
+    },
+    {
+      "id": "5ad10e0f645df0001a2d0b72",
+      "span": "Court of Justice of the European Union",
+      "margin": -20.680412530899048,
+      "source": "European_Union_law-1",
+      "citation": "European_Union_law-1#0"
+    },
+    {
+      "id": "5725be0f271a42140099d117",
+      "span": "wetter",
+      "margin": 13.208953261375427,
+      "source": "Amazon_rainforest-1",
+      "citation": "Amazon_rainforest-1#0"
+    },
+    {
+      "id": "5725be0f271a42140099d118",
+      "span": "Climate fluctuations",
+      "margin": 12.642479419708252,
+      "source": "Amazon_rainforest-1",
+      "citation": "Amazon_rainforest-1#0"
+    },
+    {
+      "id": "5725be0f271a42140099d119",
+      "span": "Oligocene",
+      "margin": 14.779806852340698,
+      "source": "Amazon_rainforest-1",
+      "citation": "Amazon_rainforest-1#0"
+    },
+    {
+      "id": "5725be0f271a42140099d11a",
+      "span": "last glacial maximum",
+      "margin": 7.356743335723877,
+      "source": "Amazon_rainforest-1",
+      "citation": "Amazon_rainforest-1#0"
+    },
+    {
+      "id": "5a0c677bf5590b0018dab3ee",
+      "span": "wetter",
+      "margin": -18.45683765411377,
+      "source": "Amazon_rainforest-1",
+      "citation": "Amazon_rainforest-1#0"
+    },
+    {
+      "id": "5725c0f289a1e219009abdf2",
+      "span": "a phylum of animals that live in marine waters worldwide",
+      "margin": 13.558700203895569,
+      "source": "Ctenophora-0",
+      "citation": "Ctenophora-0#0"
+    },
+    {
+      "id": "5725c0f289a1e219009abdf3",
+      "span": "combs",
+      "margin": 10.206450939178467,
+      "source": "Ctenophora-0",
+      "citation": "Ctenophora-0#0"
+    },
+    {
+      "id": "5725c0f289a1e219009abdf4",
+      "span": "water",
+      "margin": -8.572118639945984,
+      "source": "Ctenophora-0",
+      "citation": "Ctenophora-0#96"
+    },
+    {
+      "id": "5725c0f289a1e219009abdf5",
+      "span": "1.5 m",
+      "margin": -9.7515629529953,
+      "source": "Ctenophora-0",
+      "citation": "Ctenophora-0#0"
+    },
+    {
+      "id": "5a8349a2e60761001a2eb509",
+      "span": "ctenophores, these layers are two cells deep, while those in cnidarians are only one cell deep",
+      "margin": -8.238082140684128,
+      "source": "Ctenophora-0",
+      "citation": "Ctenophora-0#96"
+    },
+    {
+      "id": "5725ce4d38643c19005acd4d",
+      "span": "Fresno",
+      "margin": 10.563784122467041,
+      "source": "Fresno,_California-0",
+      "citation": "Fresno,_California-0#0"
+    },
+    {
+      "id": "5725ce4d38643c19005acd4e",
+      "span": "220 miles",
+      "margin": 13.03784430027008,
+      "source": "Fresno,_California-0",
+      "citation": "Fresno,_California-0#0"
+    },
+    {
+      "id": "5725ce4d38643c19005acd4f",
+      "span": "ash tree",
+      "margin": 12.158730030059814,
+      "source": "Fresno,_California-0",
+      "citation": "Fresno,_California-0#0"
+    },
+    {
+      "id": "5725ce4d38643c19005acd50",
+      "span": "ash leaf",
+      "margin": 16.112446904182434,
+      "source": "Fresno,_California-0",
+      "citation": "Fresno,_California-0#0"
+    },
+    {
+      "id": "5a7b054521c2de001afe9cce",
+      "span": "520,159",
+      "margin": -20.762524366378784,
+      "source": "Fresno,_California-0",
+      "citation": "Fresno,_California-0#0"
+    },
+    {
+      "id": "5725cfd0271a42140099d225",
+      "span": "1872",
+      "margin": 5.986645936965942,
+      "source": "Fresno,_California-1",
+      "citation": "Fresno,_California-1#0"
+    },
+    {
+      "id": "5725cfd0271a42140099d226",
+      "span": "convenience of the railroad and worried about flooding",
+      "margin": 9.572198390960693,
+      "source": "Fresno,_California-1",
+      "citation": "Fresno,_California-1#0"
+    },
+    {
+      "id": "5725cfd0271a42140099d227",
+      "span": "1885",
+      "margin": 15.219572901725769,
+      "source": "Fresno,_California-1",
+      "citation": "Fresno,_California-1#0"
+    },
+    {
+      "id": "5725cfd0271a42140099d228",
+      "span": "47",
+      "margin": 13.880458295345306,
+      "source": "Fresno,_California-1",
+      "citation": "Fresno,_California-1#0"
+    },
+    {
+      "id": "5a7b05cd21c2de001afe9cd8",
+      "span": "1872",
+      "margin": 14.465147137641907,
+      "source": "Fresno,_California-1",
+      "citation": "Fresno,_California-1#0"
+    },
+    {
+      "id": "5725d52f89a1e219009abf78",
+      "span": "another principal networking paradigm",
+      "margin": 12.740005791187286,
+      "source": "Packet_switching-1",
+      "citation": "Packet_switching-1#0"
+    },
+    {
+      "id": "5725d52f89a1e219009abf79",
+      "span": "a fee per unit of connection time",
+      "margin": 13.387805938720703,
+      "source": "Packet_switching-1",
+      "citation": "Packet_switching-1#0"
+    },
+    {
+      "id": "5725d52f89a1e219009abf7a",
+      "span": "by a fee per unit of information transmitted",
+      "margin": 5.862645626068115,
+      "source": "Packet_switching-1",
+      "citation": "Packet_switching-1#0"
+    },
+    {
+      "id": "572634a789a1e219009ac56c",
+      "span": "circuit switching",
+      "margin": 8.927849769592285,
+      "source": "Packet_switching-1",
+      "citation": "Packet_switching-1#0"
+    },
+    {
+      "id": "5a55068b134fea001a0e180c",
+      "span": "a method which pre-allocates dedicated network bandwidth specifically for each communication session",
+      "margin": 14.932604551315308,
+      "source": "Packet_switching-1",
+      "citation": "Packet_switching-1#0"
+    },
+    {
+      "id": "57264684708984140094c123",
+      "span": "Central Asia",
+      "margin": 13.400996208190918,
+      "source": "Black_Death-0",
+      "citation": "Black_Death-0#0"
+    },
+    {
+      "id": "57264684708984140094c124",
+      "span": "Spreading",
+      "margin": 11.775077223777771,
+      "source": "Black_Death-0",
+      "citation": "Black_Death-0#0"
+    },
+    {
+      "id": "57264684708984140094c125",
+      "span": "30\u201360%",
+      "margin": 17.43771904706955,
+      "source": "Black_Death-0",
+      "citation": "Black_Death-0#0"
+    },
+    {
+      "id": "57264684708984140094c126",
+      "span": "17th century",
+      "margin": 14.162645697593689,
+      "source": "Black_Death-0",
+      "citation": "Black_Death-0#0"
+    },
+    {
+      "id": "5a2eb84ba83784001a7d241f",
+      "span": "1343",
+      "margin": -12.207803428173065,
+      "source": "Black_Death-0",
+      "citation": "Black_Death-0#0"
+    },
+    {
+      "id": "572657d9dd62a815002e8230",
+      "span": "melt",
+      "margin": 13.836041808128357,
+      "source": "Geology-0",
+      "citation": "Geology-0#0"
+    },
+    {
+      "id": "572657d9dd62a815002e8231",
+      "span": "metamorphic",
+      "margin": -2.409167766571045,
+      "source": "Geology-0",
+      "citation": "Geology-0#0"
+    },
+    {
+      "id": "572657d9dd62a815002e8232",
+      "span": "a new magma",
+      "margin": 13.921839594841003,
+      "source": "Geology-0",
+      "citation": "Geology-0#96"
+    },
+    {
+      "id": "572657d9dd62a815002e8233",
+      "span": "igneous, sedimentary, and metamorphic",
+      "margin": 15.56475293636322,
+      "source": "Geology-0",
+      "citation": "Geology-0#0"
+    },
+    {
+      "id": "5a57c667770dc0001aeefd66",
+      "span": "igneous, sedimentary, and metamorphic",
+      "margin": -14.078381508588791,
+      "source": "Geology-0",
+      "citation": "Geology-0#0"
+    },
+    {
+      "id": "57265d08708984140094c397",
+      "span": "seafloor spreading",
+      "margin": 14.910154581069946,
+      "source": "Geology-1",
+      "citation": "Geology-1#0"
+    },
+    {
+      "id": "57265d08708984140094c398",
+      "span": "the crust and rigid uppermost portion of the upper mantle",
+      "margin": 13.031303405761719,
+      "source": "Geology-1",
+      "citation": "Geology-1#0"
+    },
+    {
+      "id": "57265d08708984140094c399",
+      "span": "asthenosphere",
+      "margin": 9.212573289871216,
+      "source": "Geology-1",
+      "citation": "Geology-1#0"
+    },
+    {
+      "id": "57265d08708984140094c39a",
+      "span": "the convecting mantle",
+      "margin": 13.806275844573975,
+      "source": "Geology-1",
+      "citation": "Geology-1#96"
+    },
+    {
+      "id": "5a57ca90770dc0001aeefd70",
+      "span": "1960s",
+      "margin": -16.469027817249298,
+      "source": "Geology-1",
+      "citation": "Geology-1#0"
+    },
+    {
+      "id": "5726d9935951b619008f7fed",
+      "span": "healthcare",
+      "margin": 14.663885414600372,
+      "source": "Pharmacy-1",
+      "citation": "Pharmacy-1#0"
+    },
+    {
+      "id": "5726d9935951b619008f7fee",
+      "span": "optimal",
+      "margin": 13.139845967292786,
+      "source": "Pharmacy-1",
+      "citation": "Pharmacy-1#0"
+    },
+    {
+      "id": "5726d9935951b619008f7fef",
+      "span": "drug",
+      "margin": 10.436439990997314,
+      "source": "Pharmacy-1",
+      "citation": "Pharmacy-1#0"
+    },
+    {
+      "id": "5726d9935951b619008f7ff0",
+      "span": "optimisation of a drug treatment for an individual",
+      "margin": 7.516235828399658,
+      "source": "Pharmacy-1",
+      "citation": "Pharmacy-1#0"
+    },
+    {
+      "id": "5a6cb66c4eec6b001a80a62e",
+      "span": "healthcare",
+      "margin": -23.078380584716797,
+      "source": "Pharmacy-1",
+      "citation": "Pharmacy-1#0"
+    },
+    {
+      "id": "57271c235951b619008f860b",
+      "span": "Civil disobedience",
+      "margin": 16.612048864364624,
+      "source": "Civil_disobedience-0",
+      "citation": "Civil_disobedience-0#0"
+    },
+    {
+      "id": "57271c235951b619008f860c",
+      "span": "American Civil Rights Movement, in the Singing Revolution",
+      "margin": 5.29020357131958,
+      "source": "Civil_disobedience-0",
+      "citation": "Civil_disobedience-0#0"
+    },
+    {
+      "id": "57271c235951b619008f860d",
+      "span": "Singing Revolution",
+      "margin": 12.702125906944275,
+      "source": "Civil_disobedience-0",
+      "citation": "Civil_disobedience-0#0"
+    },
+    {
+      "id": "57271c235951b619008f860e",
+      "span": "Ukraine",
+      "margin": 15.016450583934784,
+      "source": "Civil_disobedience-0",
+      "citation": "Civil_disobedience-0#0"
+    },
+    {
+      "id": "5a66413dc2b11c001a425ec7",
+      "span": "oust",
+      "margin": -18.504823088645935,
+      "source": "Civil_disobedience-0",
+      "citation": "Civil_disobedience-0#0"
+    },
+    {
+      "id": "57273a465951b619008f86ff",
+      "span": "Construction",
+      "margin": 14.195202559232712,
+      "source": "Construction-0",
+      "citation": "Construction-0#0"
+    },
+    {
+      "id": "57273a465951b619008f8700",
+      "span": "manufacturing",
+      "margin": 11.872289061546326,
+      "source": "Construction-0",
+      "citation": "Construction-0#0"
+    },
+    {
+      "id": "57273a465951b619008f8701",
+      "span": "six to nine percent",
+      "margin": 5.45412278175354,
+      "source": "Construction-0",
+      "citation": "Construction-0#0"
+    },
+    {
+      "id": "57273a465951b619008f8702",
+      "span": "design, and financing",
+      "margin": -10.795148730278015,
+      "source": "Construction-0",
+      "citation": "Construction-0#0"
+    },
+    {
+      "id": "5a234eef82b03a001a4aa76a",
+      "span": "manufacturing",
+      "margin": -18.850655794143677,
+      "source": "Construction-0",
+      "citation": "Construction-0#0"
+    },
+    {
+      "id": "57273cca708984140094db33",
+      "span": "An architect",
+      "margin": 14.480394959449768,
+      "source": "Construction-1",
+      "citation": "Construction-1#0"
+    },
+    {
+      "id": "57273cca708984140094db34",
+      "span": "a construction manager, design engineer, construction engineer or project manager",
+      "margin": 11.859399437904358,
+      "source": "Construction-1",
+      "citation": "Construction-1#0"
+    },
+    {
+      "id": "57273cca708984140094db35",
+      "span": "effective planning",
+      "margin": 17.398417741060257,
+      "source": "Construction-1",
+      "citation": "Construction-1#0"
+    },
+    {
+      "id": "57273cca708984140094db36",
+      "span": "megaprojects",
+      "margin": 18.24071854352951,
+      "source": "Construction-1",
+      "citation": "Construction-1#0"
+    },
+    {
+      "id": "5a2350d582b03a001a4aa773",
+      "span": "charging their students tuition",
+      "margin": -5.753809690475464,
+      "source": "Private_school-0",
+      "citation": "Private_school-0#0"
+    },
+    {
+      "id": "57274712708984140094dbad",
+      "span": "tuition",
+      "margin": -14.553123116493225,
+      "source": "Private_school-0",
+      "citation": "Private_school-0#0"
+    },
+    {
+      "id": "57274712708984140094dbae",
+      "span": "independent schools, non-governmental, or nonstate schools",
+      "margin": -13.841306479647756,
+      "source": "Private_school-0",
+      "citation": "Private_school-0#0"
+    },
+    {
+      "id": "57274712708984140094dbaf",
+      "span": "Australia",
+      "margin": -7.879215478897095,
+      "source": "Private_school-1",
+      "citation": "Private_school-1#0"
+    },
+    {
+      "id": "57274712708984140094dbb0",
+      "span": "North America",
+      "margin": -10.235799074172974,
+      "source": "Private_school-1",
+      "citation": "Private_school-1#0"
+    },
+    {
+      "id": "5a678908f038b7001ab0c296",
+      "span": "high",
+      "margin": -24.568237781524658,
+      "source": "Harvard_University-1",
+      "citation": "Harvard_University-1#0"
+    },
+    {
+      "id": "5727aa413acd2414000de921",
+      "span": "Andrew Jackson",
+      "margin": 1.3441295623779297,
+      "source": "Jacksonville,_Florida-1",
+      "citation": "Jacksonville,_Florida-1#96"
+    },
+    {
+      "id": "5727aa413acd2414000de922",
+      "span": "1977",
+      "margin": 12.196880102157593,
+      "source": "Harvard_University-0",
+      "citation": "Harvard_University-0#96"
+    },
+    {
+      "id": "5727aa413acd2414000de923",
+      "span": "James Bryant Conant",
+      "margin": 10.546308994293213,
+      "source": "Harvard_University-0",
+      "citation": "Harvard_University-0#96"
+    },
+    {
+      "id": "5727aa413acd2414000de924",
+      "span": "Association of American Universities",
+      "margin": 16.642319560050964,
+      "source": "Harvard_University-0",
+      "citation": "Harvard_University-0#96"
+    },
+    {
+      "id": "5a81ee4b31013a001a334f9d",
+      "span": "coeducational",
+      "margin": -5.0142107009887695,
+      "source": "Harvard_University-0",
+      "citation": "Harvard_University-0#96"
+    },
+    {
+      "id": "5727c94bff5b5019007d954a",
+      "span": "Jacksonville",
+      "margin": 11.739527702331543,
+      "source": "Jacksonville,_Florida-0",
+      "citation": "Jacksonville,_Florida-0#0"
+    },
+    {
+      "id": "5727c94bff5b5019007d954b",
+      "span": "1,345,596",
+      "margin": 17.322031140327454,
+      "source": "Jacksonville,_Florida-0",
+      "citation": "Jacksonville,_Florida-0#0"
+    },
+    {
+      "id": "5727c94bff5b5019007d954c",
+      "span": "12th",
+      "margin": 14.390183806419373,
+      "source": "Jacksonville,_Florida-0",
+      "citation": "Jacksonville,_Florida-0#0"
+    },
+    {
+      "id": "5727c94bff5b5019007d954d",
+      "span": "Duval County",
+      "margin": 15.190160691738129,
+      "source": "Jacksonville,_Florida-0",
+      "citation": "Jacksonville,_Florida-0#0"
+    },
+    {
+      "id": "5a1c539bb4fb5d00187145fa",
+      "span": "Jacksonville",
+      "margin": -20.468987464904785,
+      "source": "Jacksonville,_Florida-0",
+      "citation": "Jacksonville,_Florida-0#0"
+    },
+    {
+      "id": "5727cb4b2ca10214002d9676",
+      "span": "St. Johns River",
+      "margin": 9.730584383010864,
+      "source": "Jacksonville,_Florida-1",
+      "citation": "Jacksonville,_Florida-1#0"
+    },
+    {
+      "id": "5727cb4b2ca10214002d9677",
+      "span": "340 miles",
+      "margin": 7.616309881210327,
+      "source": "Jacksonville,_Florida-1",
+      "citation": "Jacksonville,_Florida-1#0"
+    },
+    {
+      "id": "5727cb4b2ca10214002d9678",
+      "span": "Fort Caroline",
+      "margin": 15.069162726402283,
+      "source": "Jacksonville,_Florida-1",
+      "citation": "Jacksonville,_Florida-1#0"
+    },
+    {
+      "id": "5727cb4b2ca10214002d9679",
+      "span": "Timucua",
+      "margin": 6.81906270980835,
+      "source": "Jacksonville,_Florida-1",
+      "citation": "Jacksonville,_Florida-1#0"
+    },
+    {
+      "id": "5a1c55b4b4fb5d0018714605",
+      "span": "Miami. The Jacksonville Beaches",
+      "margin": -20.854199647903442,
+      "source": "Jacksonville,_Florida-1",
+      "citation": "Jacksonville,_Florida-1#0"
+    },
+    {
+      "id": "5727e9523acd2414000def95",
+      "span": "Neoclassical economics",
+      "margin": 3.009565830230713,
+      "source": "Economic_inequality-2",
+      "citation": "Economic_inequality-2#0"
+    },
+    {
+      "id": "5727e9523acd2414000def96",
+      "span": "differences in value added by labor, capital and land",
+      "margin": 9.786735534667969,
+      "source": "Economic_inequality-2",
+      "citation": "Economic_inequality-2#0"
+    },
+    {
+      "id": "5727e9523acd2414000def97",
+      "span": "differences in value added by different classifications of workers",
+      "margin": -4.600154399871826,
+      "source": "Economic_inequality-2",
+      "citation": "Economic_inequality-2#0"
+    },
+    {
+      "id": "5727e9523acd2414000def98",
+      "span": "productivity gap",
+      "margin": 5.912712574005127,
+      "source": "Economic_inequality-2",
+      "citation": "Economic_inequality-2#0"
+    },
+    {
+      "id": "5ad243a7d7d075001a428a06",
+      "span": "Inherited wealth",
+      "margin": -4.10437536239624,
+      "source": "Economic_inequality-1",
+      "citation": "Economic_inequality-1#0"
+    },
+    {
+      "id": "57283c464b864d19001647c8",
+      "span": "private research university",
+      "margin": 14.8274165391922,
+      "source": "University_of_Chicago-0",
+      "citation": "University_of_Chicago-0#0"
+    },
+    {
+      "id": "57283c464b864d19001647c9",
+      "span": "1890",
+      "margin": 14.988429963588715,
+      "source": "University_of_Chicago-0",
+      "citation": "University_of_Chicago-0#0"
+    },
+    {
+      "id": "57283c464b864d19001647ca",
+      "span": "seven",
+      "margin": 13.920735836029053,
+      "source": "University_of_Chicago-0",
+      "citation": "University_of_Chicago-0#0"
+    },
+    {
+      "id": "57283c464b864d19001647cb",
+      "span": "four",
+      "margin": 13.852234899997711,
+      "source": "University_of_Chicago-0",
+      "citation": "University_of_Chicago-0#0"
+    },
+    {
+      "id": "5acf774877cf76001a684e96",
+      "span": "University of Chicago",
+      "margin": -18.334978818893433,
+      "source": "University_of_Chicago-0",
+      "citation": "University_of_Chicago-0#0"
+    },
+    {
+      "id": "57285ed5ff5b5019007da1b6",
+      "span": "Great Yuan",
+      "margin": 9.471131086349487,
+      "source": "Yuan_dynasty-1",
+      "citation": "Yuan_dynasty-1#0"
+    },
+    {
+      "id": "57285ed5ff5b5019007da1b7",
+      "span": "Great Yuan",
+      "margin": 11.420410633087158,
+      "source": "Yuan_dynasty-1",
+      "citation": "Yuan_dynasty-1#0"
+    },
+    {
+      "id": "57285ed5ff5b5019007da1b8",
+      "span": "Kublai Khan",
+      "margin": 15.466040015220642,
+      "source": "Yuan_dynasty-1",
+      "citation": "Yuan_dynasty-1#0"
+    },
+    {
+      "id": "57285ed5ff5b5019007da1b9",
+      "span": "Kublai Khan",
+      "margin": 17.19680631160736,
+      "source": "Yuan_dynasty-0",
+      "citation": "Yuan_dynasty-0#0"
+    },
+    {
+      "id": "5ad3ffb3604f3c001a3ffc93",
+      "span": "Great Yuan",
+      "margin": -17.73796796798706,
+      "source": "Yuan_dynasty-1",
+      "citation": "Yuan_dynasty-1#0"
+    },
+    {
+      "id": "572860e03acd2414000df977",
+      "span": "the first foreign dynasty to rule all of China",
+      "margin": -7.030460834503174,
+      "source": "Yuan_dynasty-0",
+      "citation": "Yuan_dynasty-0#0"
+    },
+    {
+      "id": "572860e03acd2414000df978",
+      "span": "Ming dynasty",
+      "margin": 9.752155303955078,
+      "source": "Yuan_dynasty-1",
+      "citation": "Yuan_dynasty-1#0"
+    },
+    {
+      "id": "572860e03acd2414000df979",
+      "span": "Northern Yuan dynasty",
+      "margin": 3.6446175575256348,
+      "source": "Yuan_dynasty-0",
+      "citation": "Yuan_dynasty-0#96"
+    },
+    {
+      "id": "572860e03acd2414000df97a",
+      "span": "Genghis Khan",
+      "margin": 15.533208012580872,
+      "source": "Yuan_dynasty-1",
+      "citation": "Yuan_dynasty-1#0"
+    },
+    {
+      "id": "5ad3ffef604f3c001a3ffcaf",
+      "span": "the first foreign dynasty to rule all of China",
+      "margin": -5.4658812284469604,
+      "source": "Yuan_dynasty-0",
+      "citation": "Yuan_dynasty-0#0"
+    },
+    {
+      "id": "5728f2e26aef051400154896",
+      "span": "Immunodeficiency",
+      "margin": 15.373364686965942,
+      "source": "Immune_system-1",
+      "citation": "Immune_system-1#0"
+    },
+    {
+      "id": "5728f2e26aef051400154897",
+      "span": "autoimmunity",
+      "margin": 14.23308539390564,
+      "source": "Immune_system-1",
+      "citation": "Immune_system-1#0"
+    },
+    {
+      "id": "5728f2e26aef051400154898",
+      "span": "Immunology",
+      "margin": 13.77702796459198,
+      "source": "Immune_system-1",
+      "citation": "Immune_system-1#0"
+    },
+    {
+      "id": "5728f2e26aef051400154899",
+      "span": "HIV/AIDS",
+      "margin": 12.73799180984497,
+      "source": "Immune_system-1",
+      "citation": "Immune_system-1#0"
+    },
+    {
+      "id": "5ad49faaba00c4001a268e24",
+      "span": "infections",
+      "margin": -23.810548782348633,
+      "source": "Immune_system-1",
+      "citation": "Immune_system-1#0"
+    },
+    {
+      "id": "57293b843f37b31900478133",
+      "span": "United Nations",
+      "margin": 6.08669376373291,
+      "source": "Intergovernmental_Panel_on_Climate_Change-0",
+      "citation": "Intergovernmental_Panel_on_Climate_Change-0#0"
+    },
+    {
+      "id": "57293b843f37b31900478134",
+      "span": "the World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP),",
+      "margin": 4.269525527954102,
+      "source": "Intergovernmental_Panel_on_Climate_Change-0",
+      "citation": "Intergovernmental_Panel_on_Climate_Change-0#0"
+    },
+    {
+      "id": "57293b843f37b31900478135",
+      "span": "greenhouse gas concentrations in the atmosphere",
+      "margin": 7.339458703994751,
+      "source": "Intergovernmental_Panel_on_Climate_Change-0",
+      "citation": "Intergovernmental_Panel_on_Climate_Change-0#0"
+    },
+    {
+      "id": "57293b843f37b31900478136",
+      "span": "United Nations Framework Convention on Climate Change",
+      "margin": 11.766999006271362,
+      "source": "Intergovernmental_Panel_on_Climate_Change-0",
+      "citation": "Intergovernmental_Panel_on_Climate_Change-0#0"
+    },
+    {
+      "id": "5a3e2a95378766001a0024af",
+      "span": "The Intergovernmental Panel on Climate Change",
+      "margin": -11.594373226165771,
+      "source": "Intergovernmental_Panel_on_Climate_Change-0",
+      "citation": "Intergovernmental_Panel_on_Climate_Change-0#0"
+    },
+    {
+      "id": "57296d571d04691400779413",
+      "span": "positive",
+      "margin": -12.363254487514496,
+      "source": "Prime_number-0",
+      "citation": "Prime_number-0#0"
+    },
+    {
+      "id": "57296d571d04691400779414",
+      "span": "composite number",
+      "margin": 1.4864630699157715,
+      "source": "Prime_number-0",
+      "citation": "Prime_number-0#0"
+    },
+    {
+      "id": "57296d571d04691400779415",
+      "span": "fundamental theorem of arithmetic",
+      "margin": 14.815470218658447,
+      "source": "Prime_number-0",
+      "citation": "Prime_number-0#0"
+    },
+    {
+      "id": "57296d571d04691400779416",
+      "span": "primes",
+      "margin": 14.327032089233398,
+      "source": "Prime_number-0",
+      "citation": "Prime_number-0#0"
+    },
+    {
+      "id": "5a89117e19b91f001a626f2d",
+      "span": "positive",
+      "margin": -17.4668151140213,
+      "source": "Prime_number-0",
+      "citation": "Prime_number-0#0"
+    },
+    {
+      "id": "57296f293f37b319004783a3",
+      "span": "primality",
+      "margin": 14.928215265274048,
+      "source": "Prime_number-1",
+      "citation": "Prime_number-1#0"
+    },
+    {
+      "id": "57296f293f37b319004783a4",
+      "span": "trial division",
+      "margin": 16.040987730026245,
+      "source": "Prime_number-1",
+      "citation": "Prime_number-1#0"
+    },
+    {
+      "id": "57296f293f37b319004783a5",
+      "span": "Miller\u2013Rabin primality test",
+      "margin": 14.327727913856506,
+      "source": "Prime_number-1",
+      "citation": "Prime_number-1#0"
+    },
+    {
+      "id": "57296f293f37b319004783a6",
+      "span": "Miller\u2013Rabin primality test",
+      "margin": 14.001969814300537,
+      "source": "Prime_number-1",
+      "citation": "Prime_number-1#0"
+    },
+    {
+      "id": "5a89128d3b2508001a72a494",
+      "span": "primality",
+      "margin": 6.542767524719238,
+      "source": "Prime_number-1",
+      "citation": "Prime_number-1#0"
+    },
+    {
+      "id": "572f55e8a23a5019007fc56b",
+      "span": "Gaulish name R\u0113nos",
+      "margin": 12.827329277992249,
+      "source": "Rhine-1",
+      "citation": "Rhine-1#0"
+    },
+    {
+      "id": "572f55e8a23a5019007fc56c",
+      "span": "Rhin",
+      "margin": 11.593977928161621,
+      "source": "Rhine-1",
+      "citation": "Rhine-1#0"
+    },
+    {
+      "id": "572f55e8a23a5019007fc56d",
+      "span": "R\u012bnaz",
+      "margin": 4.667531967163086,
+      "source": "Rhine-1",
+      "citation": "Rhine-1#0"
+    },
+    {
+      "id": "572f55e8a23a5019007fc56e",
+      "span": "1st century BC",
+      "margin": -5.458189964294434,
+      "source": "Rhine-1",
+      "citation": "Rhine-1#0"
+    },
+    {
+      "id": "5ad262fbd7d075001a4290dc",
+      "span": "Gaulish name R\u0113nos",
+      "margin": -17.498268723487854,
+      "source": "Rhine-1",
+      "citation": "Rhine-1#0"
+    },
+    {
+      "id": "572fac17947a6a140053cb54",
+      "span": "1998",
+      "margin": 7.403099775314331,
+      "source": "Scottish_Parliament-0",
+      "citation": "Scottish_Parliament-0#0"
+    },
+    {
+      "id": "572fac17947a6a140053cb55",
+      "span": "Scotland Act 1998",
+      "margin": 9.329758405685425,
+      "source": "Scottish_Parliament-0",
+      "citation": "Scottish_Parliament-0#0"
+    },
+    {
+      "id": "572fac17947a6a140053cb56",
+      "span": "the areas in which it can make laws",
+      "margin": 10.851694345474243,
+      "source": "Scottish_Parliament-0",
+      "citation": "Scottish_Parliament-0#0"
+    },
+    {
+      "id": "572fac17947a6a140053cb57",
+      "span": "the Parliament of the United Kingdom",
+      "margin": 10.79375696182251,
+      "source": "Scottish_Parliament-0",
+      "citation": "Scottish_Parliament-0#0"
+    },
+    {
+      "id": "5ad0213377cf76001a686b0c",
+      "span": "Scotland Act 1998",
+      "margin": -17.943777799606323,
+      "source": "Scottish_Parliament-0",
+      "citation": "Scottish_Parliament-0#0"
+    },
+    {
+      "id": "572ff626947a6a140053ce8e",
+      "span": "Islamism",
+      "margin": 11.834094285964966,
+      "source": "Islamism-0",
+      "citation": "Islamism-0#0"
+    },
+    {
+      "id": "572ff626947a6a140053ce8f",
+      "span": "all spheres",
+      "margin": 8.580696821212769,
+      "source": "Islamism-0",
+      "citation": "Islamism-0#0"
+    },
+    {
+      "id": "572ff626947a6a140053ce90",
+      "span": "reordering",
+      "margin": 16.263372123241425,
+      "source": "Islamism-0",
+      "citation": "Islamism-0#0"
+    },
+    {
+      "id": "572ff626947a6a140053ce91",
+      "span": "two poles",
+      "margin": 14.28910744190216,
+      "source": "Islamism-0",
+      "citation": "Islamism-0#0"
+    },
+    {
+      "id": "5acfe40a77cf76001a686390",
+      "span": "Islamism",
+      "margin": -24.420764446258545,
+      "source": "Islamism-0",
+      "citation": "Islamism-0#0"
+    },
+    {
+      "id": "572ff760b2c2fd1400568677",
+      "span": "democratic",
+      "margin": 9.538460493087769,
+      "source": "Islamism-1",
+      "citation": "Islamism-1#0"
+    },
+    {
+      "id": "572ff760b2c2fd1400568678",
+      "span": "Palestine",
+      "margin": 13.730525135993958,
+      "source": "Islamism-1",
+      "citation": "Islamism-1#0"
+    },
+    {
+      "id": "572ff760b2c2fd1400568679",
+      "span": "to abolish the state of Israel",
+      "margin": 13.306191563606262,
+      "source": "Islamism-1",
+      "citation": "Islamism-1#0"
+    },
+    {
+      "id": "572ff760b2c2fd140056867a",
+      "span": "democracy",
+      "margin": 13.824674725532532,
+      "source": "Islamism-1",
+      "citation": "Islamism-1#0"
+    },
+    {
+      "id": "5acfe5ce77cf76001a6863ac",
+      "span": "democratic",
+      "margin": -19.42348086833954,
+      "source": "Islamism-1",
+      "citation": "Islamism-1#0"
+    },
+    {
+      "id": "573062662461fd1900a9cdf7",
+      "span": "influence",
+      "margin": 11.569149613380432,
+      "source": "Imperialism-1",
+      "citation": "Imperialism-1#0"
+    },
+    {
+      "id": "573062662461fd1900a9cdf8",
+      "span": "Formal",
+      "margin": 11.319373965263367,
+      "source": "Imperialism-1",
+      "citation": "Imperialism-1#0"
+    },
+    {
+      "id": "573062662461fd1900a9cdfa",
+      "span": "othering",
+      "margin": -4.861417531967163,
+      "source": "Imperialism-1",
+      "citation": "Imperialism-1#0"
+    },
+    {
+      "id": "573062662461fd1900a9cdfb",
+      "span": "direct",
+      "margin": 8.767228126525879,
+      "source": "Imperialism-1",
+      "citation": "Imperialism-1#0"
+    },
+    {
+      "id": "5acff3b377cf76001a6865f8",
+      "span": "influence",
+      "margin": -21.523211002349854,
+      "source": "Imperialism-1",
+      "citation": "Imperialism-1#0"
+    },
+    {
+      "id": "5732b6b5328d981900602021",
+      "span": "Warsaw",
+      "margin": 13.397317051887512,
+      "source": "Warsaw-0",
+      "citation": "Warsaw-0#0"
+    },
+    {
+      "id": "5732b6b5328d981900602022",
+      "span": "Vistula River",
+      "margin": 17.965447694063187,
+      "source": "Warsaw-0",
+      "citation": "Warsaw-0#0"
+    },
+    {
+      "id": "5732b6b5328d981900602023",
+      "span": "260 kilometres",
+      "margin": 15.803576529026031,
+      "source": "Warsaw-0",
+      "citation": "Warsaw-0#0"
+    },
+    {
+      "id": "5732b6b5328d981900602024",
+      "span": "2.666 million",
+      "margin": 14.8560471534729,
+      "source": "Warsaw-0",
+      "citation": "Warsaw-0#0"
+    },
+    {
+      "id": "5ad4bbbb5b96ef001a109e88",
+      "span": "Mountains",
+      "margin": -3.2288501262664795,
+      "source": "Warsaw-0",
+      "citation": "Warsaw-0#0"
+    },
+    {
+      "id": "5733cf61d058e614000b62e9",
+      "span": "1754\u20131763",
+      "margin": 13.957266688346863,
+      "source": "French_and_Indian_War-0",
+      "citation": "French_and_Indian_War-0#0"
+    },
+    {
+      "id": "5733cf61d058e614000b62ea",
+      "span": "British America and New France",
+      "margin": 10.767405986785889,
+      "source": "French_and_Indian_War-0",
+      "citation": "French_and_Indian_War-0#0"
+    },
+    {
+      "id": "5733cf61d058e614000b62eb",
+      "span": "60,000",
+      "margin": 11.628228545188904,
+      "source": "French_and_Indian_War-0",
+      "citation": "French_and_Indian_War-0#0"
+    },
+    {
+      "id": "5733cf61d058e614000b62ec",
+      "span": "2 million",
+      "margin": 15.399530291557312,
+      "source": "French_and_Indian_War-0",
+      "citation": "French_and_Indian_War-0#0"
+    },
+    {
+      "id": "5ad3a01a604f3c001a3fe971",
+      "span": "1754\u20131763",
+      "margin": -25.358724117279053,
+      "source": "French_and_Indian_War-0",
+      "citation": "French_and_Indian_War-0#0"
+    },
+    {
+      "id": "5733d13e4776f419006612c4",
+      "span": "1755",
+      "margin": 14.868839502334595,
+      "source": "French_and_Indian_War-2",
+      "citation": "French_and_Indian_War-2#0"
+    },
+    {
+      "id": "5733d13e4776f419006612c5",
+      "span": "a disaster",
+      "margin": 12.16326105594635,
+      "source": "French_and_Indian_War-2",
+      "citation": "French_and_Indian_War-2#0"
+    },
+    {
+      "id": "5733d13e4776f419006612c6",
+      "span": "poor management, internal divisions, and effective Canadian scouts, French regular forces, and Indian warrior allies",
+      "margin": 13.970821976661682,
+      "source": "French_and_Indian_War-2",
+      "citation": "French_and_Indian_War-2#0"
+    },
+    {
+      "id": "5733d13e4776f419006612c7",
+      "span": "Fort Beaus\u00e9jour",
+      "margin": 17.83826768398285,
+      "source": "French_and_Indian_War-2",
+      "citation": "French_and_Indian_War-2#0"
+    },
+    {
+      "id": "5ad3a16d604f3c001a3fe9e1",
+      "span": "1755",
+      "margin": -2.728754997253418,
+      "source": "French_and_Indian_War-2",
+      "citation": "French_and_Indian_War-2#0"
+    },
+    {
+      "id": "57373a9fc3c5551400e51e7b",
+      "span": "Standard Model",
+      "margin": -5.315025329589844,
+      "source": "Force-1",
+      "citation": "Force-1#0"
+    },
+    {
+      "id": "57373a9fc3c5551400e51e7c",
+      "span": "gauge bosons",
+      "margin": 14.277100443840027,
+      "source": "Force-1",
+      "citation": "Force-1#0"
+    },
+    {
+      "id": "57373a9fc3c5551400e51e7d",
+      "span": "electromagnetic",
+      "margin": -5.117822885513306,
+      "source": "Force-1",
+      "citation": "Force-1#0"
+    },
+    {
+      "id": "57373a9fc3c5551400e51e7e",
+      "span": "electromagnetic",
+      "margin": -6.866142511367798,
+      "source": "Force-1",
+      "citation": "Force-1#0"
+    },
+    {
+      "id": "5ad25f82d7d075001a428f84",
+      "span": "technology",
+      "margin": -23.917026042938232,
+      "source": "Force-1",
+      "citation": "Force-1#0"
+    }
+  ]
+}

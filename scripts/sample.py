@@ -14,7 +14,9 @@ for article in json.loads(raw)["data"]:
         if len(yes) < 4 or not no or len(p["context"].split()) > 230:
             continue
         key = f"{article['title']}-{i}"
-        docs.append({"id": key, "title": article["title"].replace("_", " "), "content": p["context"]})
+        docs.append(
+            {"id": key, "title": article["title"].replace("_", " "), "content": p["context"]}
+        )
         for q in yes[:4] + no[:1]:
             for a in q["answers"]:
                 start = a["answer_start"]

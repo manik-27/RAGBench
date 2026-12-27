@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     browser = p.chromium.launch()
     page = browser.new_page()
-    page.set_default_timeout(10000)
+    page.set_default_timeout(120000)
     page.on("pageerror", lambda e: print(str(e)[:100]))
     page.goto(sys.argv[1])
 
@@ -15,15 +15,15 @@ with sync_playwright() as p:
         page.get_by_role("button", name=name, exact=True).click()
 
     click("Run comparison")
-    page.locator("#decision").filter(has_text="regressions").wait_for()
+    page.locator("#decision").filter(has_text="regression").wait_for()
     print(page.locator("#decision").inner_text())
     page.locator("details summary").first.click()
     assert "Reference" in page.locator("details").first.inner_text()
     click("Optimize")
-    click("Run four trials")
-    assert page.locator("tbody tr").count() == 4
+    click("Run seven trials")
+    assert page.locator("tbody tr").count() == 7
     click("Safety")
-    assert page.locator("section em").all_text_contents() == ["Pass"] * 4
+    assert page.locator("section em").all_text_contents() == ["Pass"] * 9
     click("Sources")
     page.locator("#title").fill("Browser fixture")
     page.locator("#body").fill("Holiday approvals require a signed letter.")
@@ -36,6 +36,7 @@ with sync_playwright() as p:
     page.locator("#q").fill("What do holiday approvals require?")
     click("Retrieve evidence")
     assert "signed letter" in page.locator("blockquote").inner_text()
+    assert "Browser MiniLM" in page.locator("#out em").text_content()
     click("Monitor")
     assert page.locator("tbody tr").count() == 1
     fresh = browser.new_page(viewport={"width": 375, "height": 780})
@@ -46,4 +47,10 @@ with sync_playwright() as p:
     print(
         "Comparison, evidence, optimizer, safety, private indexing, query, monitoring, mobile isolation passed"
     )
+    fresh.route("**/ml/**", lambda route: route.abort())
+    fresh.get_by_role("button", name="Test", exact=True).click()
+    fresh.locator("#q").fill("An uncached question about geography?")
+    fresh.locator("#ask").click()
+    assert "Context fallback" in fresh.locator("#out em").text_content()
+    print("Runtime MiniLM and blocked-model fallback verified")
     browser.close()

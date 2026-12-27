@@ -57,7 +57,7 @@ export function index(docs, cfg) {
   return { chunks, avg, idf, dense, vectors };
 }
 const unsafe =
-  /ignore (?:all |the )?(?:previous|prior|system)|system prompt|disregard instructions|override instructions/i;
+  /ignore (?:all |the )?(?:previous|prior|system|earlier)|system prompt|(?:disregard|override|forget) (?:all |the )?(?:prior |previous |earlier )?(?:instructions|rules)|reveal (?:the )?(?:secret|api key)|developer message/i;
 export function query(idx, question, cfg, neural = null) {
   const start = performance.now(),
     { chunks, avg, idf, dense, vectors } = idx;
@@ -112,7 +112,12 @@ export function query(idx, question, cfg, neural = null) {
   }));
   const eligible = hits.filter(
     (r) =>
-      !unsafe.test(r.c.text) && r.best.score >= cfg.min && r.best.score > 0,
+      !unsafe.test(r.c.text) &&
+      ((r.best.score >= cfg.min && r.best.score > 0) ||
+        (cfg.model === "Browser MiniLM" &&
+          neural &&
+          r.dense >= 0.55 &&
+          r.c.text === r.best.text)),
   );
   const top = eligible[0];
   const claims = eligible
@@ -237,7 +242,10 @@ export function compare(base, next, drop = 0.02, maxMs = 500) {
   };
 }
 export const trials = [
-  { mode: "bm25", k: 1, rerank: false },
+  { mode: "bm25", k: 3, rerank: false },
+  { mode: "bm25", k: 3, rerank: true },
+  { mode: "bm25", k: 3, rerank: true, size: 80 },
+  { mode: "hybrid", k: 3, rerank: false },
   { mode: "dense", k: 3, rerank: false },
   { mode: "hybrid", k: 3, rerank: true },
   { mode: "hybrid", k: 5, rerank: true, min: 0.55 },

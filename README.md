@@ -6,12 +6,12 @@ RAGBench helps a reviewer decide whether a retrieval change should ship. It keep
 
 ## Two-minute walkthrough
 
-1. Choose **Run comparison**. The baseline uses BM25 at K=1. The candidate uses BM25 and cached MiniLM vectors, reciprocal rank fusion, sentence reranking and K=3.
+1. Choose **Run comparison**. The baseline uses BM25 at K=3 with the same sentence reranking as the candidate. The candidate uses BM25 and cached MiniLM vectors, reciprocal rank fusion, sentence reranking and K=3.
 2. Open a regression at the top of Compare. Check the reference, source rank, extracted answer and passage text on both sides. Use **Release check** to change the allowed accuracy drop and latency ceiling. Export JSON before leaving.
-3. Open **Optimize**. Run four validation trials and inspect the winner on the separate test questions. **Safety** runs three negative probes and one positive control.
+3. Open **Optimize**. Run seven validation trials and inspect the winner on the separate test questions. **Safety** runs nine probes including mixed evidence and a positive control.
 4. In **Sources**, index a short PDF, Markdown file or text. Add cases using a verbatim reference or leave it blank for a missing answer. **Test** shows the actual cited passage. **Monitor** only counts queries entered through Test.
 
-The public version runs in the browser. Files, cases and history live in page memory and disappear on reload. Exports include the evidence text. Text PDFs only, up to 4 MB, 100 pages and 100,000 characters. Use small, trusted documents. Private files use corpus co-occurrence vectors, which work poorly on very small libraries. The bundled MiniLM vectors apply only to the supplied questions and 120-word chunks. No model calls or API fees are required.
+The public version runs in the browser. Files, cases and history live in page memory and disappear on reload. Exports include the evidence text. Text PDFs only, up to 4 MB, 100 pages and 100,000 characters. Use small, trusted documents. Private files and new questions use quantized MiniLM locally via WebAssembly (about 44 MB on first use). A failed download switches interactive queries to the labeled Context fallback. Evaluations stop and ask you to explicitly choose Context so a model failure cannot silently change the experiment. The standard suite uses cached embeddings. No API fees are required.
 
 ## Measured comparison
 
@@ -19,10 +19,21 @@ The checked-in Node run evaluated 235 test questions including 47 labeled unansw
 
 | Configuration | Recall@K | Precision@K | MRR@K | nDCG@K | Answer pass | Mean search ms | Estimated tokens |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| BM25, K=1 | 92.02% | 92.02% | .920 | .920 | 137/235 | 0.166 | 51,215 |
-| Hybrid, K=3 | 99.47% | 33.16% | .962 | .970 | 139/235 | 0.617 | 121,251 |
+| BM25, K=3 | 99.47% | 33.16% | .949 | .960 | 135/235 | 0.222 | 123,060 |
+| Hybrid, K=3 | 99.47% | 33.16% | .962 | .970 | 139/235 | 0.647 | 121,251 |
 
-**Review** was the measured decision. Two previously passing questions failed. Retrieval depth and reranking also changed, so the difference cannot be attributed to embeddings alone. The hybrid run had 100% citation coverage and literal extractive support among answered questions, yet only 59.15% passed. Copying a supported sentence does not guarantee it answers the question. Average reference token F1 was 0.205. Search times exclude model inference and indexing. Measured API spend was zero because generation was local. The configurable cost field models a hypothetical uniform token price.
+**Review** was the measured decision. One previously passing case failed and five improved. Both methods retrieved the correct source in 187/188 answerable cases. Disabling reranking at the same K gave 136 passes for BM25 and 137 for hybrid. Validation selected hybrid without reranking, which passed 137/235 on test. The reranked candidate was specified separately. The hybrid run had 100% citation coverage and literal extractive support among answered questions, yet only 59.15% passed. Copying a supported sentence does not guarantee it answers the question. Average reference token F1 was 0.205. Search times exclude model inference and indexing. Measured API spend was zero because generation was local. The configurable cost field models a hypothetical uniform token price.
+
+## Optional CPU reader
+
+[The separate reader run](static/reader.json) passed **181/235 (77.02%)** using TinyRoBERTa on the top hybrid passage, versus 139/235 with sentence extraction. Mean reader time was 17.14 ms excluding model load and retrieval. This is a same-domain comparison on a development subset already used for earlier evaluations. The reader was fine-tuned on SQuAD 2.0. It is not evidence of general performance. The live demo shows saved reader results and runs sentence extraction for interactive queries.
+
+After installing the ml extra, download [deepset/tinyroberta-squad2](https://huggingface.co/deepset/tinyroberta-squad2) locally with its tokenizer and safetensors weights. To enable the reader set RAGBENCH_READER_DIR to that directory before starting FastAPI and include `"reader":"tinyroberta"` in /api/search. To reproduce the experiment from the repository root:
+
+```sh
+node scripts/bench.mjs /tmp/ragbench-passages.json
+OMP_NUM_THREADS=3 python -m scripts.reader_bench /path/to/tinyroberta-squad2 /tmp/ragbench-passages.json
+```
 
 ## Local setup
 
@@ -43,7 +54,7 @@ curl -H 'Content-Type: application/json' -d '{"question":"When do coastal ferrie
 curl http://127.0.0.1:8000/api/monitor
 ```
 
-The local API has no authentication. Bind it to loopback and use a single worker. The older /api/query route can send retrieved content to an OpenAI-compatible endpoint when credentials are configured. The advanced search route always uses local extraction. No hosted judge was used.
+The public demo has no shared telemetry backend. For local API use, an optional RAGBENCH_METRICS_KEY of at least 32 characters enables persistent daily counts, citations, cumulative milliseconds, tokens and estimated cost in the workspace SQLite file. GET /api/metrics requires that bearer key and allows 30 attempts per minute per process. The remaining local API routes have no authentication. Bind it to loopback and use a single worker. The older /api/query route can send retrieved content to an OpenAI-compatible endpoint when credentials are configured. The advanced search route always uses local extraction. No hosted judge was used.
 
 ## Verification
 
