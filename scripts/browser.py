@@ -2,13 +2,14 @@
 
 import sys
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 with sync_playwright() as p:
     browser = p.chromium.launch()
     page = browser.new_page()
     page.set_default_timeout(120000)
-    page.on("pageerror", lambda e: print(str(e)[:100]))
+    errors = []
+    page.on("pageerror", errors.append)
     page.goto(sys.argv[1])
 
     def click(name):
@@ -30,13 +31,14 @@ with sync_playwright() as p:
     print("GeoNames and recorded local API report passed")
     click("Optimize")
     click("Run seven trials")
-    assert page.locator("tbody tr").count() == 7
+    expect(page.locator("tbody tr")).to_have_count(7)
     click("Safety")
     assert page.locator("section em").all_text_contents() == ["Pass"] * 9
     click("Sources")
     page.locator("#title").fill("Browser fixture")
     page.locator("#body").fill("Holiday approvals require a signed letter.")
     click("Index privately")
+    page.get_by_text("Indexed Browser fixture", exact=True).wait_for()
     page.locator("#file").set_input_files("tests/guide.pdf")
     page.locator("#title").fill("Coastal fixture")
     click("Index privately")
@@ -44,6 +46,7 @@ with sync_playwright() as p:
     click("Test")
     page.locator("#q").fill("What do holiday approvals require?")
     click("Retrieve evidence")
+    page.locator("#out blockquote").wait_for()
     assert "signed letter" in page.locator("blockquote").inner_text()
     assert "Browser MiniLM" in page.locator("#out em").text_content()
     click("Monitor")
@@ -60,6 +63,8 @@ with sync_playwright() as p:
     fresh.get_by_role("button", name="Test", exact=True).click()
     fresh.locator("#q").fill("An uncached question about geography?")
     fresh.locator("#ask").click()
+    fresh.locator("#out em").wait_for()
     assert "Context fallback" in fresh.locator("#out em").text_content()
     print("Runtime MiniLM and blocked-model fallback verified")
+    assert not errors, f"{len(errors)} page errors"
     browser.close()

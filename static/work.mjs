@@ -1,3 +1,10 @@
+import {
+  summarize,
+  breakdown,
+  outcome,
+  changedIndex,
+  stages,
+} from "./insights.mjs";
 import { index, query, defaults, compare, monitor } from "./engine.mjs";
 import {
   experiment,
@@ -54,15 +61,60 @@ function on(id, fn) {
 }
 document.addEventListener("click", async (e) => {
   const b = e.target.closest("button");
-  if (!b || !actions[b.id]) return;
-  b.disabled = true;
-  $("msg").textContent = "";
+  if (b?.closest(".hint")) {
+    b.closest(".hint").classList.remove("closed");
+    b.focus();
+  }
+  if (!b || !actions[b.id] || b.hasAttribute("aria-busy")) return;
+  const action = actions[b.id];
+  const busy = [
+    "tour",
+    "both",
+    "single",
+    "opt",
+    "domain",
+    "ask",
+    "add",
+  ].includes(b.id);
+  if (busy) {
+    document.querySelector("nav").inert = true;
+    $("page").inert = true;
+    $("msg").textContent = "Working locally · " + b.textContent + "…";
+    await new Promise((resolve) => setTimeout(resolve, 30));
+  }
+  b.setAttribute("aria-busy", "true");
+  if (!busy) $("msg").textContent = "";
   try {
-    await actions[b.id]();
+    await action();
+    if ($("msg").textContent.startsWith("Working locally"))
+      $("msg").textContent = "";
+    if (
+      !busy &&
+      !b.isConnected &&
+      !document.activeElement.closest("main,nav")
+    ) {
+      const heading = document.querySelector("h1");
+      if (heading) {
+        heading.tabIndex = -1;
+        heading.focus({ preventScroll: true });
+        window.scrollTo(0, 0);
+      }
+    }
   } catch (err) {
     $("msg").textContent = err.message;
   } finally {
-    b.disabled = false;
+    b.removeAttribute("aria-busy");
+    if (busy) {
+      document.querySelector("nav").inert = false;
+      $("page").inert = false;
+      if ($("reveal")) focusAt($("reveal"));
+      else if (!b.isConnected) {
+        const head = document.querySelector("h1");
+        head.tabIndex = -1;
+        head.focus({ preventScroll: true });
+        window.scrollTo(0, 0);
+      } else b.focus({ preventScroll: true });
+    }
   }
 });
 const tabs = [
@@ -158,7 +210,10 @@ function detail(r) {
     r.evidence
       .map(
         (e, i) =>
-          "<details><summary>" +
+          "<details " +
+          (e.id === r.citation ? "data-cited" : "") +
+          "><summary>" +
+          (e.id === r.citation ? "Cited passage · " : "") +
           (i + 1) +
           " · " +
           esc(e.title) +
@@ -180,6 +235,7 @@ function save(...runs) {
   pair = [Math.max(0, history.length - 2), history.length - 1];
 }
 function render(n = tab) {
+  if (n !== 4 || tab === 4) guiding = false;
   tab = n;
   Object.keys(actions).forEach((k) => delete actions[k]);
   $("msg").textContent = "";
@@ -196,18 +252,22 @@ function render(n = tab) {
     )
     .join("");
   tabs.forEach((_, i) => on("t" + i, () => render(i)));
+  $("t" + n).scrollIntoView({ block: "nearest", inline: "nearest" });
   $("page").innerHTML =
     "<em>" +
-    (data === suite
-      ? suite === geo
-        ? "GeoNames · Geography"
-        : "SQuAD 2.0 · Stanford"
-      : "Private · This tab") +
-    " &nbsp; / &nbsp; " +
-    data.docs.length +
-    " passages · " +
-    data.cases.length +
-    " questions</em>" +
+    ([4, 8].includes(tab) && history.length
+      ? "Candidate · " + esc(desc(history[pair[1]]))
+      : (data === suite
+          ? suite === geo
+            ? "GeoNames · Geography"
+            : "SQuAD 2.0 · Stanford"
+          : "Private · This tab") +
+        " &nbsp; / &nbsp; " +
+        data.docs.length +
+        " passages · " +
+        data.cases.length +
+        " questions") +
+    "</em>" +
     [
       home,
       sources,
@@ -220,6 +280,294 @@ function render(n = tab) {
       comparison,
     ][tab]();
 }
+let guiding = false,
+  dismissed = false;
+try {
+  dismissed = localStorage.getItem("ragbench.guide.v1") === "done";
+} catch {}
+function dismiss() {
+  guiding = false;
+  dismissed = true;
+  try {
+    localStorage.setItem("ragbench.guide.v1", "done");
+  } catch {}
+}
+function focusAt(el) {
+  el.focus({ preventScroll: true });
+  el.scrollIntoView({ block: "start" });
+}
+function intro() {
+  on("skip", () => {
+    dismiss();
+    render();
+    ($("both") || $("upload")).focus();
+  });
+  on("tour", async () => {
+    const { base, next } = await regression(stanford, stanfordVectors);
+    save(base, next);
+    guiding = true;
+    render(4);
+  });
+  return dismissed
+    ? btn("tour", "Replay guide")
+    : '<aside class="guide"><div><em>Quick guide · 1 of 3 · Under 2 min</em>Compare SQuAD runs, inspect a changed answer and export the evidence.</div>' +
+        btn("tour", "Start guide") +
+        btn("skip", "Skip") +
+        "</aside>";
+}
+function walkthrough(a, b) {
+  if (!guiding) return "";
+  const i = changedIndex(a, b);
+  on("leave", () => {
+    dismiss();
+    render();
+    $("export").focus();
+  });
+  on("exitGuide", actions.leave);
+  if (i < 0)
+    return (
+      '<aside class="guide">No changed answers with two citations.' +
+      btn("leave", "Close guide") +
+      "</aside>"
+    );
+  on("reveal", () => {
+    showCases();
+    const entry = $("case" + i);
+    entry.open = true;
+    entry.querySelectorAll("[data-cited]").forEach((d) => (d.open = true));
+    $("guide").remove();
+    entry.querySelector(".finish").hidden = false;
+    focusAt(entry.querySelector("summary"));
+  });
+  on("finish", () => {
+    actions.export();
+    dismiss();
+    const done = $("finish").parentElement;
+    done.tabIndex = -1;
+    done.innerHTML =
+      '<span role="status">Guide complete · JSON export requested. Both runs include source passages.</span>';
+    done.focus({ preventScroll: true });
+  });
+  return (
+    '<aside class="guide" id="guide"><div><em>Quick guide · 2 of 3</em>BM25 and hybrid retrieval chose different sentences. Follow the citations.</div>' +
+    btn("reveal", "Inspect changed answer", true) +
+    btn("exitGuide", "Skip") +
+    "</aside>"
+  );
+}
+function pipeline(config, docs, count) {
+  const steps = stages(config, docs, count);
+  steps.forEach(([, , text], i) =>
+    on("stage" + i, () => {
+      document
+        .querySelectorAll(".flow button")
+        .forEach((b, j) => b.setAttribute("aria-pressed", i === j));
+      $("explain").textContent = text;
+      const sample = docs[0];
+      $("preview").textContent =
+        sample && i < 2
+          ? sample.title +
+            " · " +
+            sample.id +
+            (i ? "#0" : "") +
+            " — " +
+            (i
+              ? sample.content
+                  .trim()
+                  .split(/\s+/)
+                  .slice(0, config.size)
+                  .join(" ")
+              : sample.content.slice(0, 180) +
+                (sample.content.length > 180 ? "…" : ""))
+          : "";
+    }),
+  );
+  return (
+    '<article class="pipeline"><em>Current configuration · Select a stage</em><div class="flow">' +
+    steps
+      .map(
+        ([name, value], i) =>
+          '<button id="stage' +
+          i +
+          '" aria-pressed="' +
+          (i === 3) +
+          '"><small>0' +
+          (i + 1) +
+          " · " +
+          name +
+          "</small>" +
+          esc(value) +
+          "</button>",
+      )
+      .join("") +
+    '</div><p id="explain" aria-live="polite">' +
+    steps[3][2] +
+    '</p><blockquote id="preview"></blockquote>' +
+    btn("t2b", "Edit configuration") +
+    "</article>"
+  );
+}
+function showCases(group = "All") {
+  let visible = 0;
+  for (const el of document.querySelectorAll("[data-outcome]")) {
+    el.hidden =
+      group !== "All" &&
+      group !== el.dataset.outcome &&
+      !(group === "Failures" && el.dataset.pass === undefined);
+    if (!el.hidden) visible++;
+  }
+  $("subset").textContent =
+    group + " · " + visible + (visible === 1 ? " case" : " cases");
+  $("filter").setAttribute("aria-pressed", group === "Failures");
+  document
+    .querySelectorAll(".segment")
+    .forEach((b) => b.setAttribute("aria-pressed", b.dataset.group === group));
+}
+function hint(name, text) {
+  return (
+    '<span class="hint"><button aria-label="Explain ' +
+    name +
+    '" aria-describedby="tip' +
+    name +
+    '">?</button><span role="tooltip" id="tip' +
+    name +
+    '">' +
+    text +
+    "</span></span>"
+  );
+}
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && e.target.closest(".hint")) {
+    e.target.closest(".hint").classList.add("closed");
+  }
+});
+document.addEventListener("focusin", (e) =>
+  e.target.closest(".hint")?.classList.remove("closed"),
+);
+document.addEventListener("pointerover", (e) =>
+  e.target.closest(".hint")?.classList.remove("closed"),
+);
+function charts(a, b) {
+  const stats = [summarize(a), summarize(b)];
+  const groups = Object.entries(breakdown(a, b));
+  const views = ["Accuracy", "Search latency", "Regressions"];
+  function draw(n) {
+    if (n === 2)
+      return (
+        '<p>Pass → fail counts as a regression. Choose a group to inspect its cases.</p><div class="segments">' +
+        groups
+          .map(
+            ([name, num], i) =>
+              '<button aria-pressed="false" class="segment" data-group="' +
+              name +
+              '" id="group' +
+              i +
+              '">' +
+              name +
+              " · " +
+              num +
+              '<span class="bar"><i style="width:' +
+              (100 * num) / b.results.length +
+              '%"></i></span></button>',
+          )
+          .join("") +
+        "</div>"
+      );
+    const items =
+      n === 0
+        ? [
+            ["Answer pass", "passed", "total"],
+            ["Source recall", "found", "eligible"],
+          ]
+        : [
+            ["Mean", "mean"],
+            ["95th percentile", "p95"],
+          ];
+    const max =
+      n === 0
+        ? 1
+        : Math.max(
+            0.001,
+            ...stats.map((x) => x.p95),
+            ...stats.map((x) => x.mean),
+          );
+    return (
+      "<p>" +
+      (n === 0
+        ? "Answers include abstentions. Recall counts only questions with a reference answer."
+        : "Search only · scoring, ranking and optional reranking. Excludes indexing, query encoding and final extraction. Browser timer precision varies.") +
+      '</p><div class="grid">' +
+      items
+        .map(
+          ([title, key, den]) =>
+            "<div><h3>" +
+            title +
+            "</h3>" +
+            stats
+              .map((s, i) => {
+                const value = den ? (s[den] ? s[key] / s[den] : null) : s[key];
+                const label = den
+                  ? value === null
+                    ? "No answerable cases"
+                    : s[key] + "/" + s[den] + " · " + pct(value)
+                  : value.toFixed(3) + " ms";
+                return (
+                  '<div class="reading"><span>' +
+                  (i ? "Candidate" : "Baseline") +
+                  (key === "found" ? " @" + [a, b][i].cfg.k : "") +
+                  "</span><b>" +
+                  label +
+                  '</b></div><div class="bar ' +
+                  (i ? "" : "alt") +
+                  '"><i style="width:' +
+                  (100 * value) / max +
+                  '%"></i></div>'
+                );
+              })
+              .join("") +
+            "</div>",
+        )
+        .join("") +
+      "</div>"
+    );
+  }
+  groups.forEach(([name], i) =>
+    on("group" + i, () => {
+      showCases(
+        $("group" + i).getAttribute("aria-pressed") === "true" ? "All" : name,
+      );
+      focusAt($("subset"));
+    }),
+  );
+  views.forEach((_, i) =>
+    on("view" + i, () => {
+      $("plot").innerHTML = draw(i);
+      views.forEach((_, j) =>
+        $("view" + j).setAttribute("aria-pressed", i === j),
+      );
+      showCases();
+    }),
+  );
+  return (
+    '<section class="charts"><div class="row"><h2>Run comparison</h2><div class="choices">' +
+    views
+      .map(
+        (t, i) =>
+          '<button id="view' +
+          i +
+          '" aria-pressed="' +
+          (i === 0) +
+          '">' +
+          t +
+          "</button>",
+      )
+      .join("") +
+    '</div></div><div id="plot" aria-live="polite">' +
+    draw(0) +
+    "</div><small>These runs use your selected baseline. CI compares against frozen hybrid results.</small></section>"
+  );
+}
+
 function home() {
   on("both", async () => {
     const { base, next } = await regression(data, vectors, cfg);
@@ -252,6 +600,7 @@ function home() {
   const shown = geography ? geoReport : record,
     a = shown.baseline,
     b = shown.candidate;
+  const eligible = shown.cases.filter((c) => c.rank != null);
   const domains =
     "<details><summary>Compare domains · matched hybrid retrieval at K=3</summary>" +
     table(
@@ -277,7 +626,7 @@ function home() {
       .join("") +
     '<a href="https://www.geonames.org/">GeoNames</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="geo.json" download>Download geography set</a></details>';
   const endpoint =
-    "<details><summary>Evaluate an external API</summary><p>Recorded loopback test · a local Node HTTP endpoint answered GeoNames questions using BM25. This public page sends no questions to external services.</p>" +
+    "<details><summary><span>Evaluate an external API</span> · Recorded local fixture</summary><p>Recorded loopback test · a local Node HTTP endpoint answered GeoNames questions using BM25. This public page sends no questions to external services.</p>" +
     metrics({
       "HTTP requests": fixture.count,
       Errors: fixture.errors,
@@ -286,11 +635,16 @@ function home() {
     }) +
     '<a href="fixture.json" download>Download fixture results</a> · <a href="https://github.com/manik-27/RAGBench/blob/main/docs/endpoints.md">Connect your own API locally</a></details>';
   return (
-    '<h1>Evaluate retrieval quality</h1><p>Run a matched BM25 comparison, then open a regression to see what changed. Inspect each answer against its source.</p><div class="row">' +
-    btn("both", "Run comparison", true) +
-    btn("single", "Evaluate all cases") +
+    "<h1>Evaluate retrieval quality</h1>" +
+    (dismissed ? "" : intro()) +
+    '<p>Run a matched BM25 comparison, then open a regression to see what changed. Inspect each answer against its source.</p><div class="row">' +
+    (data.cases.some((c) => c.split === "test")
+      ? btn("both", "Run comparison", true)
+      : "<p>Add a test case in Sources to compare runs.</p>") +
+    (data.cases.length ? btn("single", "Evaluate all cases") : "") +
     btn("upload", "Add documents") +
     btn("domain", geography ? "Use SQuAD" : "Use GeoNames") +
+    (dismissed ? intro() : "") +
     '</div><div class="grid"><section><em>' +
     (geography ? "GeoNames" : "SQuAD") +
     " · " +
@@ -298,37 +652,31 @@ function home() {
     " test cases</em><h2>Did retrieval find the source?</h2>" +
     bar("BM25 · K 3", a.metrics.recall, true) +
     bar("Hybrid + MiniLM · K 3", b.metrics.recall) +
-    "<small>Recall across " +
-    (geography ? 120 : 188) +
-    " answerable questions. Both runs use the same depth and sentence reranker.</small></section><section><em>Published benchmark · Answer quality</em><h2>Did the answer pass?</h2>" +
+    "<small>" +
+    eligible.filter((c) => c.rank > 0).length +
+    "/" +
+    eligible.length +
+    " sources found by hybrid retrieval across answerable questions. Both runs use the same depth and sentence reranker.</small></section><section><em>Published benchmark · Answer quality</em><h2>Did the answer pass?</h2>" +
     metrics({
-      "Hybrid pass rate": pct(b.metrics.accuracy),
+      ["Hybrid · " +
+      shown.cases.filter((c) => c.failure === "pass").length +
+      "/" +
+      b.count]: pct(b.metrics.accuracy),
       Regressions: shown.regressions.length,
       Decision: shown.decision,
     }) +
     '<a href="' +
     (geography ? "geo-report" : "measured") +
     '.json" download>Download measured results</a></section></div>' +
+    pipeline(cfg, data.docs, data.cases.length) +
     domains +
     endpoint +
     "<details><summary>SQuAD local QA experiment · " +
     pct(reader.correct / reader.count) +
     " passed with TinyRoBERTa</summary><p>Separate CPU run using the first hybrid passage. The reader selects a short answer or abstains. It was trained on SQuAD 2.0. The interactive browser uses sentence extraction.</p>" +
-    bar("Sentence extraction", b.metrics.accuracy, true) +
+    bar("Sentence extraction", record.candidate.metrics.accuracy, true) +
     bar("Neural span reader", reader.correct / reader.count) +
-    '<a href="reader.json" download>Download reader predictions</a></details><article><h2>Current configuration</h2>' +
-    cfg.mode +
-    " · " +
-    cfg.model +
-    " · top " +
-    cfg.k +
-    " · " +
-    cfg.size +
-    " words · reranking " +
-    (cfg.rerank ? "on" : "off") +
-    "<p>Sentence extraction. Private MiniLM runs on device and downloads about 44 MB once. Reference spans checked by script. No independent judge.</p>" +
-    btn("t2b", "Edit configuration") +
-    "</article>"
+    '<a href="reader.json" download>Download reader predictions</a></details>'
   );
 }
 function sources() {
@@ -527,6 +875,7 @@ function comparison() {
   }
   const [a, b] = pair.map((i) => history[i]);
   on("inspect", () => {
+    guiding = false;
     pair = [+$("a").value, +$("b").value];
     render();
   });
@@ -546,7 +895,9 @@ function comparison() {
   let html =
     "<h1>" +
     tabs[tab] +
-    '</h1><section class="row">' +
+    "</h1>" +
+    walkthrough(a, b) +
+    '<section class="row">' +
     select("a", "Baseline", names, pair[0]) +
     select("b", "Candidate", names, pair[1]) +
     btn("inspect", "Inspect", true) +
@@ -557,12 +908,20 @@ function comparison() {
     metrics({
       "Pass rate": pct(m.accuracy),
       Recall: pct(m.recall),
-      MRR: m.mrr?.toFixed(3) ?? "—",
-      nDCG: pct(m.ndcg),
-      "Mean ms": m.ms.toFixed(2),
+      ["MRR " +
+      hint(
+        "MRR",
+        "Mean reciprocal rank of the expected source across answerable questions. A miss contributes zero.",
+      )]: m.mrr?.toFixed(3) ?? "—",
+      ["nDCG " +
+      hint(
+        "nDCG",
+        "Discounted gain for the first matching source. Lower ranks earn less credit.",
+      )]: pct(m.ndcg),
+      "Query ms": m.ms.toFixed(2),
       "Est. tokens": m.tokens,
     }) +
-    "<p>Reference F1 " +
+    "<p>Candidate · Query time includes extraction. Reference F1 " +
     pct(m.relevance) +
     " · Precision " +
     pct(m.precision) +
@@ -577,6 +936,7 @@ function comparison() {
   else
     try {
       compare(a, b);
+      html += charts(a, b);
       const gate = () => {
         const g = compare(a, b, +$("drop").value / 100, +$("limit").value);
         $("decision").textContent =
@@ -603,25 +963,40 @@ function comparison() {
       return html + "<p>" + e.message + "</p>";
     }
   const rows = b.results
-    .map((r, i) => ({ r, old: a.results[i] }))
+    .map((r, i) => ({ r, old: a.results[i], i }))
     .sort(
       (x, y) =>
         Number(y.old.correct && !y.r.correct) -
           Number(x.old.correct && !x.r.correct) || x.r.correct - y.r.correct,
     );
-  on("filter", () => {
-    for (const d of document.querySelectorAll("[data-pass]"))
-      d.hidden = !d.hidden;
+  on("filter", () =>
+    showCases(
+      $("filter").getAttribute("aria-pressed") === "true" ? "All" : "Failures",
+    ),
+  );
+  on("reset", () => {
+    showCases();
+    document
+      .querySelectorAll("[data-outcome] details, [data-outcome]")
+      .forEach((d) => (d.open = false));
   });
+  const tourIndex = guiding ? changedIndex(a, b) : -1;
   return (
     html +
     '<div class="row"><h2>Case evidence</h2>' +
-    btn("filter", "Toggle passing cases") +
+    '<span id="subset" tabindex="-1" role="status">All · ' +
+    rows.length +
+    ' cases</span><button id="filter" aria-pressed="false">Failures only</button>' +
+    btn("reset", "Reset cases") +
     "</div>" +
     rows
       .map(
-        ({ r, old }) =>
-          "<details " +
+        ({ r, old, i }) =>
+          '<details id="case' +
+          i +
+          '" data-outcome="' +
+          outcome(old, r) +
+          '" ' +
           (r.correct ? "data-pass" : "") +
           "><summary>" +
           (!r.correct && old.correct ? "Regression · " : "") +
@@ -645,7 +1020,14 @@ function comparison() {
                 "</div>",
             )
             .join("") +
-          "</div></details>",
+          "</div>" +
+          (i === tourIndex
+            ? '<aside class="guide finish" hidden><div><em>Quick guide · 3 of 3</em>Check both cited passages against the reference. Save both runs with their evidence.</div>' +
+              btn("finish", "Export evidence", true) +
+              btn("leave", "Skip") +
+              "</aside>"
+            : "") +
+          "</details>",
       )
       .join("")
   );
@@ -745,5 +1127,8 @@ try {
   data = suite;
   render();
 } catch (e) {
-  $("msg").textContent = e.message;
+  $("msg").textContent =
+    "Could not load the benchmark. Check your connection and retry.";
+  $("page").innerHTML = btn("retry", "Retry loading", true);
+  on("retry", () => location.reload());
 }

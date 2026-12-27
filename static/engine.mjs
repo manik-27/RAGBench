@@ -68,6 +68,7 @@ export function query(idx, question, cfg, neural = null) {
     const s = new Set(words(text));
     return sum(terms.map((t) => (s.has(t) ? idf(t) : 0))) / weight;
   };
+  const searchStart = performance.now();
   const rows = chunks.map((c, i) => {
     const bm25 = sum(
       terms.map((t) => {
@@ -101,6 +102,7 @@ export function query(idx, question, cfg, neural = null) {
     r.rank = r.fusion + (cfg.rerank ? 0.025 * r.best.score : 0);
   }
   const hits = pool.sort((a, b) => b.rank - a.rank).slice(0, cfg.k);
+  const searchMs = performance.now() - searchStart;
   const evidence = hits.map(({ c, bm25, dense, rank }) => ({
     id: c.id,
     source: c.source,
@@ -140,6 +142,7 @@ export function query(idx, question, cfg, neural = null) {
     conflict,
     tokens,
     cost: (tokens * cfg.rate) / 1e6,
+    searchMs,
     ms: performance.now() - start,
   };
 }

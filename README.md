@@ -6,10 +6,16 @@ RAGBench helps a reviewer decide whether a retrieval change should ship. It keep
 
 ## Two-minute walkthrough
 
+Choose **Start guide** to run the public SQuAD comparison, open a changed answer with both cited passages and export the paired JSON. **Skip** hides the invitation. **Replay guide** uses the same public defaults without changing your current settings. The browser remembers only the dismissal preference when local storage is available.
+
+For a manual review, select a pipeline stage on Evaluate to preview the source, chunk boundaries or retrieval settings. Then follow these steps.
+
 1. Choose **Run comparison**. The baseline uses BM25 at K=3 with the same sentence reranking as the candidate. The candidate uses BM25 and cached MiniLM vectors, reciprocal rank fusion, sentence reranking and K=3.
 2. Open a regression at the top of Compare. Check the reference, source rank, extracted answer and passage text on both sides. Use **Release check** to change the allowed accuracy drop and latency ceiling. Export JSON before leaving.
 3. Open **Optimize**. Run seven validation trials and inspect the winner on the separate test questions. **Safety** runs nine probes including mixed evidence and a positive control.
 4. In **Sources**, index a short PDF, Markdown file or text. Add cases using a verbatim reference or leave it blank for a missing answer. **Test** shows the actual cited passage. **Monitor** only counts queries entered through Test.
+
+In **Compare**, switch between accuracy, search latency and regressions with Tab and Enter. Each bar includes its numeric value. Choose an outcome to filter the evidence, then **Reset cases** to restore the list. Search-only timing measures chunk scoring through top-K selection, including sentence ranking. It excludes query preparation, indexing, model inference and final extraction. The chart reports the mean and nearest-rank p95 from this run. The broader query timer used for the gate includes sentence extraction. Sub-millisecond timings may round to zero in browsers.
 
 The public version runs in the browser. Files, cases and history live in page memory and disappear on reload. Exports include the evidence text. Text PDFs only, up to 4 MB, 100 pages and 100,000 characters. Use small, trusted documents. Private files and new questions use quantized MiniLM locally via WebAssembly (about 44 MB on first use). A failed download switches interactive queries to the labeled Context fallback. Evaluations stop and ask you to explicitly choose Context so a model failure cannot silently change the experiment. The standard suite uses cached embeddings. No API fees are required.
 
@@ -85,6 +91,7 @@ node scripts/bench.mjs
 python -m pip install playwright
 python -m playwright install chromium --only-shell
 python scripts/browser.py http://127.0.0.1:8000/
+python scripts/walkthrough.py http://127.0.0.1:8000/
 ```
 
 The benchmark command regenerates static/measured.json, including machine-specific timings. Run the browser script against a running server. It creates synthetic in-memory documents and checks isolation with a second browser context.

@@ -1,7 +1,13 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { compare, defaults, monitor } from "../static/engine.mjs";
+import {
+  summarize,
+  breakdown,
+  changedIndex,
+  stages,
+} from "../static/insights.mjs";
+import { compare, defaults, monitor, index } from "../static/engine.mjs";
 import { regression, safety, optimize } from "../static/experiments.mjs";
 const read = (name) => JSON.parse(readFileSync("static/" + name + ".json"));
 const data = read("suite"),
@@ -104,4 +110,51 @@ test("GeoNames holdout, labels and matched retrieval", async () => {
   const { base, next } = await regression(geo, vectors);
   assert.deepEqual({ ...base.cfg, mode: "hybrid" }, next.cfg);
   assert.equal(next.version, read("geo-report").candidate.version);
+});
+
+test("chart counts distinguish unanswerable cases and actual misses", () => {
+  const results = [
+    { correct: true, refs: [], rank: null, searchMs: 1 },
+    { correct: false, refs: ["x"], rank: 0, searchMs: 3 },
+  ];
+  assert.deepEqual(summarize({ results }), {
+    total: 2,
+    passed: 1,
+    eligible: 1,
+    found: 0,
+    mean: 2,
+    p95: 3,
+  });
+  assert.equal(summarize({ results: results.slice(0, 1) }).eligible, 0);
+});
+test("guided case requires distinct answers with evidence and prioritizes a regression", () => {
+  const hit = (answer, correct) => ({
+    answer,
+    correct,
+    citation: "x",
+    evidence: [{ id: "x" }],
+  });
+  const a = { results: [hit("old", false), hit("right", true)] };
+  const b = { results: [hit("new", true), hit("wrong", false)] };
+  assert.equal(changedIndex(a, b), 1);
+  assert.deepEqual(breakdown(a, b), {
+    Regressions: 1,
+    Recoveries: 1,
+    "Stable passes": 0,
+    "Still failing": 0,
+  });
+  b.results[1].citation = null;
+  assert.equal(changedIndex(a, b), 0);
+  assert.equal(changedIndex(a, a), -1);
+});
+test("pipeline chunk preview agrees with index at overlap boundaries", () => {
+  for (const size of [40, 81, 120, 400]) {
+    const cfg = { ...defaults, size, mode: "bm25" };
+    const docs = [size, size + 1, size * 3].map((n) => ({
+      content: "word ".repeat(n),
+    }));
+    const flow = stages(cfg, docs, 0);
+    assert.equal(flow[1][1], index(docs, cfg).chunks.length + " chunks");
+    assert.equal(flow[2][1], "Skipped");
+  }
 });
