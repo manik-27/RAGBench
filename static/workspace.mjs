@@ -195,7 +195,10 @@ export async function send(url, c, consent) {
     x?.version !== "1" ||
     x.case_id !== "0" ||
     typeof x.answer !== "string" ||
+    x.answer.length > 16000 ||
+    Object.keys(x).length !== 4 ||
     !Array.isArray(x.sources) ||
+    x.sources.length > 50 ||
     !x.sources.every((s) => typeof s === "string")
   )
     throw Error("Expected version 1, case_id 0, answer and sources.");

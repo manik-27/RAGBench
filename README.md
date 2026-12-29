@@ -115,3 +115,44 @@ python scripts/walkthrough.py http://127.0.0.1:8000/
 ```
 
 The benchmark command regenerates static/measured.json, including machine-specific timings. Run the browser script against a running server. It creates synthetic in-memory documents and checks isolation with a second browser context.
+
+## Returning to a review
+
+The RAGBench logo goes Home without reloading. Choose **Resume** to return to the paused screen, including unsaved form fields. API consent is deliberately cleared. The paused screen lasts only in this tab.
+
+After a private evaluation choose **Save run pair** or **Export pair JSON**. Home → Run history opens saved comparisons and imported pairs read-only. The pair contains both settings, questions, references, predictions and retrieved passages. It records SHA-256 identifiers for the original document set, questions and each configuration. The checksum detects accidental edits, it cannot authenticate a file's author. Only open trusted files. Opening a file does not save it or replace your active workspace.
+
+Device storage is unencrypted and shared with other visitors using this browser profile. Saving a sixth pair evicts the oldest. Combined history is limited to four million characters or the browser's lower storage quota. **Clear saved history** removes the saved copies. **Clear workspace** also clears active runs and saved history. Neither action removes downloads. Use the separate workspace export for full documents and editable cases.
+
+## Reading more than one passage
+
+For private documents open **Configure**, select **Use TinyRoBERTa on this device** and apply. The optional [quantized ONNX conversion](https://huggingface.co/onnx-community/tinyroberta-squad2-ONNX/tree/7c9f69b7e6228375169a4553bcfa6639152e3a69) of [deepset TinyRoBERTa](https://huggingface.co/deepset/tinyroberta-squad2) uses CC BY 4.0. The browser fetches about 86 MB from Hugging Face and its download infrastructure. Only fixed public asset paths are requested. Text stays in the browser. A blocked download requires switching back to the built-in reader. The local Python alternative uses RAGBENCH_READER_DIR=data/reader with reader set to tinyroberta on /api/search.
+
+The model proposes literal spans of up to 30 subword tokens from the first three ranked chunks. It requires a positive margin over abstention and declines close competing spans within one logit point. Browser inputs over 512 tokens are skipped. This is evidence selection, with no guarantee of multi-hop reasoning or reliable handling of negation. The built-in rules remain available for dates, prices, durations and quantities. A follow-up in Test can refer to the last cited title using “What about …”.
+
+### Separate passage holdout
+
+[Locked inputs](datasets/holdout.json) and [measured predictions](static/held-report.json) use 35 previously unused passages from Stanford SQuAD 2.0 dev under CC BY-SA 4.0. Selection was fixed before implementation in commit 083540d, one eligible passage per article with two answerable questions and one impossible question. The passage texts and question IDs are disjoint from the original suite. Topics overlap, and the reader was fine-tuned on SQuAD. No model training or threshold tuning used this split. It is a small held-out diagnostic, not an independent blind audit.
+
+| Reader | Exact / 105 | Mean token F1 | Failed with source check |
+|---|---:|---:|---:|
+| Previous private rules | 34 | 0.352 | 71 |
+| Updated rules | 34 | 0.341 | 71 |
+| Local CPU TinyRoBERTa | 69 | 0.705 | 36 |
+| Chromium TinyRoBERTa Q8 | 73 | 0.739 | 32 |
+
+The updated rules lost 0.011 F1 and did not improve exact matches here. All readers shared the same hybrid Context and BM25 ranking, sentence reranking and 120-word chunks. Source recall at three was 70/70 answerable questions. Exact means identical case-folded word tokens against any reference. F1 uses multiset overlap. Correct empty answers score one. The failure count also requires a citation to the labeled source for answerable cases. This is separate from the 395-case release gate.
+
+From the root, with the server running on port 8000, install the [lab dependencies and reader](docs/lab.md) plus Playwright in the main environment. To regenerate:
+
+```sh
+mkdir -p artifacts
+curl -fsSL https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json -o artifacts/dev.json
+python scripts/holdout.py
+node scripts/held.mjs short
+node scripts/held.mjs
+.venv/bin/python scripts/browser_reader.py http://127.0.0.1:8000
+.venv-lab/bin/python -m scripts.score_holdout
+.venv/bin/python scripts/browser_history.py http://127.0.0.1:8000
+.venv/bin/python scripts/browser_https.py http://127.0.0.1:8000
+```

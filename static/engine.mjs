@@ -1,4 +1,4 @@
-import { precise, normalize } from "./answers.mjs";
+import { precise, normalize, grounded } from "./answers.mjs";
 // Shared by the browser demo, API adapter and reproducible Node runner.
 const stop = new Set(
   "a an the to of for in is are what who was were does did on with when how where which as and it that from by do be why at has have had many this can".split(
@@ -126,8 +126,11 @@ export function query(idx, question, cfg, neural = null) {
   const claims = eligible
     .map((r) => r.best.text.match(/\b(?:is|was|equals)\s+(\d+)\b/i)?.[1])
     .filter(Boolean);
-  const short =
-    cfg.reader === "short" ? precise(question, evidence, unsafe) : null;
+  const short = ["grounded", "quantized"].includes(cfg.reader)
+    ? grounded(question, evidence, unsafe)
+    : cfg.reader === "short"
+      ? precise(question, evidence, unsafe)
+      : null;
   const conflict = short ? !!short.conflict : new Set(claims).size > 1;
   const answer = short
     ? short.answer || ""
@@ -153,20 +156,22 @@ export function query(idx, question, cfg, neural = null) {
     ms: performance.now() - start,
   };
 }
-export function evaluate(idx, cases, cfg, neural) {
+export function evaluate(idx, cases, cfg, neural, proposals) {
   const results = cases.map((c, i) => {
-    const out = query(
-      idx,
-      c.question,
-      cfg,
-      neural && { vectors: neural.vectors, question: neural.questions[i] },
-    );
+    const out =
+      proposals?.[i] ??
+      query(
+        idx,
+        c.question,
+        cfg,
+        neural && { vectors: neural.vectors, question: neural.questions[i] },
+      );
     const rank = out.evidence.findIndex((e) => e.source === c.source) + 1;
     const answerable = c.refs.length > 0;
     const correct = answerable
       ? !!out.answer &&
         c.refs.some((ref) =>
-          cfg.reader === "short" || cfg.exact
+          ["short", "grounded", "quantized"].includes(cfg.reader) || cfg.exact
             ? normalize(ref) === normalize(out.answer)
             : (" " + norm(out.answer) + " ").includes(" " + norm(ref) + " "),
         ) &&

@@ -53,7 +53,25 @@ export async function experiment(data, cfg, split, vectors) {
       );
     }
   }
-  const run = evaluate(idx, cases, cfg, neural);
+  let proposals;
+  if (cfg.reader === "quantized") {
+    const { readSpans } = await import("./neural.mjs");
+    proposals = [];
+    for (const [i, c] of cases.entries()) {
+      const start = performance.now();
+      const result = query(
+        idx,
+        c.question,
+        cfg,
+        neural && { vectors: neural.vectors, question: neural.questions[i] },
+      );
+      const answer = await readSpans(c.question, result);
+      answer.ms = performance.now() - start;
+      answer.cost = (answer.tokens * cfg.rate) / 1e6;
+      proposals.push(answer);
+    }
+  }
+  const run = evaluate(idx, cases, cfg, neural, proposals);
   return {
     ...run,
     split,

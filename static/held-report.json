@@ -1,0 +1,3389 @@
+{
+ "summary": {
+  "hits": 70,
+  "answerable": 70,
+  "n": 105,
+  "prior": {
+   "exact": 34,
+   "f1": 0.3517739514731996,
+   "failures": 71
+  },
+  "browser": {
+   "exact": 34,
+   "f1": 0.34128814098738913,
+   "failures": 71
+  },
+  "local": {
+   "exact": 69,
+   "f1": 0.7046031746031746,
+   "failures": 36
+  },
+  "quantized": {
+   "exact": 73,
+   "f1": 0.7391269841269841,
+   "failures": 32
+  }
+ },
+ "results": [
+  {
+   "id": "56dde0ba66d3e219004dad75",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "911",
+    "citation": "Normans-3#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "911",
+    "citation": "Normans-3#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "56dde0ba66d3e219004dad76",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5ad3ad61604f3c001a3fec0d",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "56e16182e3433e1400422e28",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "Computational complexity theory",
+    "citation": "Computational_complexity_theory-0#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "Computational complexity theory",
+    "citation": "Computational_complexity_theory-0#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "56e16182e3433e1400422e29",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "inherent difficulty",
+    "citation": "Computational_complexity_theory-0#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "inherent difficulty",
+    "citation": "Computational_complexity_theory-0#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5ad5316b5b96ef001a10ab72",
+   "hit": null,
+   "prior": {
+    "answer": "in principle amenable to being solved by a computer",
+    "citation": "Computational_complexity_theory-0#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "in principle amenable to being solved by a computer",
+    "citation": "Computational_complexity_theory-0#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "amenable to being solved by a computer",
+    "citation": "Computational_complexity_theory-0#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "5705e63175f01819005e7720",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "California",
+    "citation": "Southern_California-4#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "California",
+    "citation": "Southern_California-4#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5705e63175f01819005e7721",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "3,792,621",
+    "citation": "Southern_California-4#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "3,792,621",
+    "citation": "Southern_California-4#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5ad01e4677cf76001a686aa6",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "Los Angeles and San Diego",
+    "citation": "Southern_California-4#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "Los Angeles and San Diego",
+    "citation": "Southern_California-4#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "57094b4f9928a814004714f6",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "ONdigital",
+    "citation": "Sky_(United_Kingdom)-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "ONdigital",
+    "citation": "Sky_(United_Kingdom)-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "57094b4f9928a814004714f7",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "ITV Digital's free-to-air replacement, Freeview",
+    "citation": "Sky_(United_Kingdom)-2#0",
+    "exact": 0,
+    "f1": 0.4,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "ITV Digital's free-to-air replacement, Freeview",
+    "citation": "Sky_(United_Kingdom)-2#0",
+    "exact": 0,
+    "f1": 0.4,
+    "passed": false
+   }
+  },
+  {
+   "id": "5a2c14b4bfd06b001a5ae9d3",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "570d26efb3d812140066d48f",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "multi-member proportional representation system",
+    "citation": "Victoria_(Australia)-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "multi-member proportional representation system",
+    "citation": "Victoria_(Australia)-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "570d26efb3d812140066d490",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "eight",
+    "citation": "Victoria_(Australia)-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "eight",
+    "citation": "Victoria_(Australia)-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5a637f8768151a001a922318",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "22",
+    "citation": "Victoria_(Australia)-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "44",
+    "citation": "Victoria_(Australia)-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "57106644b654c5140001f8e5",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "The availability of the Bible in vernacular languages",
+    "citation": "Huguenot-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "The availability of the Bible in vernacular languages",
+    "citation": "Huguenot-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "57106644b654c5140001f8e6",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "1294",
+    "citation": "Huguenot-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "1294",
+    "citation": "Huguenot-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5ad243abd7d075001a428a10",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "571127a5a58dae1900cd6cc4",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "United Kingdom",
+    "citation": "Steam_engine-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "United Kingdom",
+    "citation": "Steam_engine-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "571127a5a58dae1900cd6cc5",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "21 February 1804",
+    "citation": "Steam_engine-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "21 February 1804",
+    "citation": "Steam_engine-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5ad3cd43604f3c001a3ff183",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "571a4b0f10f8ca1400304fd5",
+   "hit": true,
+   "prior": {
+    "answer": "necessary for combustion",
+    "citation": "Oxygen-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "necessary for combustion",
+    "citation": "Oxygen-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "Robert Boyle",
+    "citation": "Oxygen-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "Robert Boyle",
+    "citation": "Oxygen-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "571a4b0f10f8ca1400304fd6",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5ad22a95d7d075001a4285da",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "5725b76389a1e219009abd4a",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "August 15, 1971",
+    "citation": "1973_oil_crisis-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "August 15, 1971",
+    "citation": "1973_oil_crisis-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5725b76389a1e219009abd4b",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "rise and fall according to market demand",
+    "citation": "1973_oil_crisis-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "rise and fall according to market demand",
+    "citation": "1973_oil_crisis-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5a38ab9fa4b263001a8c1889",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "57264865dd62a815002e8062",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "Following the Nice Treaty",
+    "citation": "European_Union_law-5#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "Following the Nice Treaty",
+    "citation": "European_Union_law-5#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "57264865dd62a815002e8063",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "France and the referendum in the Netherlands",
+    "citation": "European_Union_law-5#0",
+    "exact": 0,
+    "f1": 0.875,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "France and the referendum in the Netherlands",
+    "citation": "European_Union_law-5#0",
+    "exact": 0,
+    "f1": 0.875,
+    "passed": false
+   }
+  },
+  {
+   "id": "5ad11186645df0001a2d0bfe",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "5725c071271a42140099d127",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "along the middle of the continent",
+    "citation": "Amazon_rainforest-2#0",
+    "exact": 0,
+    "f1": 0.375,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "mid-Eocene",
+    "citation": "Amazon_rainforest-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5725c071271a42140099d128",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "toward the Atlantic",
+    "citation": "Amazon_rainforest-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "toward the Atlantic",
+    "citation": "Amazon_rainforest-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5a0c6a7ef5590b0018dab3f8",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "5725c69738643c19005accb9",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5725c69738643c19005accba",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5a834dbde60761001a2eb555",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "5725d183271a42140099d23d",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "2.7%",
+    "citation": "Fresno,_California-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "2.7%",
+    "citation": "Fresno,_California-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5725d183271a42140099d23e",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "Chinatown",
+    "citation": "Fresno,_California-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "Chinatown",
+    "citation": "Fresno,_California-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5a7b064b21c2de001afe9ce2",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "94.0%",
+    "citation": "Fresno,_California-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "94.0%",
+    "citation": "Fresno,_California-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5726219489a1e219009ac2d0",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "according to a multiple access scheme",
+    "citation": "Packet_switching-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "the packets may be delivered according to a multiple access scheme",
+    "citation": "Packet_switching-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5726356938643c19005ad2ff",
+   "hit": true,
+   "prior": {
+    "answer": "Packet mode communication may be implemented with or without intermediate forwarding nodes (packet switches or routers)",
+    "citation": "Packet_switching-2#0",
+    "exact": 0,
+    "f1": 0.5454545454545454,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "Packet mode communication may be implemented with or without intermediate forwarding nodes",
+    "citation": "Packet_switching-2#0",
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "Packet mode communication may be implemented with or without intermediate forwarding nodes",
+    "citation": "Packet_switching-2#0",
+    "exact": 0,
+    "f1": 0.6666666666666666,
+    "passed": false
+   }
+  },
+  {
+   "id": "5a5507df134fea001a0e181e",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "Packet mode",
+    "citation": "Packet_switching-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "Packet mode",
+    "citation": "Packet_switching-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "57264845f1498d1400e8db0a",
+   "hit": true,
+   "prior": {
+    "answer": "reportedly first introduced to Europe via Genoese traders at the port city of Kaffa in the Crimea in 1347",
+    "citation": "Black_Death-2#0",
+    "exact": 0,
+    "f1": 0.19047619047619047,
+    "passed": false
+   },
+   "browser": {
+    "answer": "reportedly first introduced to Europe via Genoese traders at the port city of Kaffa in the Crimea in 1347",
+    "citation": "Black_Death-2#0",
+    "exact": 0,
+    "f1": 0.19047619047619047,
+    "passed": false
+   },
+   "local": {
+    "answer": "Genoese traders",
+    "citation": "Black_Death-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "Genoese traders",
+    "citation": "Black_Death-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "57264845f1498d1400e8db0b",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "Mongol army",
+    "citation": "Black_Death-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "Mongol army",
+    "citation": "Black_Death-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5a2eba17a83784001a7d2433",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "57265f605951b619008f70db",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "divergent boundaries",
+    "citation": "Geology-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "divergent boundaries",
+    "citation": "Geology-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "57265f605951b619008f70dc",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "convergent boundaries",
+    "citation": "Geology-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "convergent boundaries",
+    "citation": "Geology-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5a57cc97770dc0001aeefd84",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "resulted in widespread powerful earthquakes",
+    "citation": "Geology-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "resulted in widespread powerful earthquakes",
+    "citation": "Geology-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5726da89dd62a815002e92b2",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "other senior pharmacy technicians",
+    "citation": "Pharmacy-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "other senior pharmacy technicians",
+    "citation": "Pharmacy-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5726da89dd62a815002e92b3",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "General Pharmaceutical Council",
+    "citation": "Pharmacy-2#0",
+    "exact": 0,
+    "f1": 0.8571428571428571,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "General Pharmaceutical Council",
+    "citation": "Pharmacy-2#0",
+    "exact": 0,
+    "f1": 0.8571428571428571,
+    "passed": false
+   }
+  },
+  {
+   "id": "5a6cb7ce4eec6b001a80a638",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "5727213c708984140094da35",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5727213c708984140094da36",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "nonviolent",
+    "citation": "Civil_disobedience-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "nonviolent",
+    "citation": "Civil_disobedience-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5a664447c2b11c001a425eeb",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "57273d8bf1498d1400e8f4fe",
+   "hit": true,
+   "prior": {
+    "answer": "buildings",
+    "citation": "Construction-2#0",
+    "exact": 0,
+    "f1": 0.4,
+    "passed": false
+   },
+   "browser": {
+    "answer": "buildings",
+    "citation": "Construction-2#0",
+    "exact": 0,
+    "f1": 0.4,
+    "passed": false
+   },
+   "local": {
+    "answer": "buildings, infrastructure and industrial",
+    "citation": "Construction-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "buildings, infrastructure and industrial",
+    "citation": "Construction-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "57273d8bf1498d1400e8f4ff",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "residential and non-residential",
+    "citation": "Construction-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "residential and non-residential",
+    "citation": "Construction-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5a2352f782b03a001a4aa77b",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "infrastructure",
+    "citation": "Construction-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "infrastructure",
+    "citation": "Construction-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5727478cf1498d1400e8f59a",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "lower sixth",
+    "citation": "Private_school-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "lower sixth",
+    "citation": "Private_school-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5727478cf1498d1400e8f59b",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "upper sixth",
+    "citation": "Private_school-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "upper sixth",
+    "citation": "Private_school-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5a678aa6f038b7001ab0c2a0",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "5727aec03acd2414000de991",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "Warsaw",
+    "citation": "Warsaw-3#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "Boston",
+    "citation": "Harvard_University-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5727aec03acd2414000de992",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "$37.6 billion",
+    "citation": "Harvard_University-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "$37.6 billion",
+    "citation": "Harvard_University-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5a81f0f031013a001a334fa7",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "5727cd7dff5b5019007d958e",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "third largest",
+    "citation": "Jacksonville,_Florida-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "third largest",
+    "citation": "Jacksonville,_Florida-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5727cd7dff5b5019007d958f",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "golf",
+    "citation": "Jacksonville,_Florida-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "golf",
+    "citation": "Jacksonville,_Florida-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5a1c60f0b4fb5d001871460e",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "5727ea45ff5b5019007d986e",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5727ea45ff5b5019007d986f",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5ad2442bd7d075001a428a3c",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "57283f014b864d19001647e8",
+   "hit": true,
+   "prior": {
+    "answer": "Founded by the American Baptist Education Society with a donation from oil magnate",
+    "citation": "University_of_Chicago-2#0",
+    "exact": 0,
+    "f1": 0.5555555555555556,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "American Baptist Education Society",
+    "citation": "University_of_Chicago-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "American Baptist Education Society",
+    "citation": "University_of_Chicago-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "57283f014b864d19001647e9",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "John D. Rockefeller",
+    "citation": "University_of_Chicago-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "John D. Rockefeller",
+    "citation": "University_of_Chicago-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5acf7dcf77cf76001a684f7a",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "572863c72ca10214002da2d4",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "Mongol and Turkic",
+    "citation": "Yuan_dynasty-3#0",
+    "exact": 0,
+    "f1": 0.8571428571428571,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "Mongol and Turkic",
+    "citation": "Yuan_dynasty-3#0",
+    "exact": 0,
+    "f1": 0.8571428571428571,
+    "passed": false
+   }
+  },
+  {
+   "id": "572863c72ca10214002da2d5",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "1206",
+    "citation": "Yuan_dynasty-3#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "1206",
+    "citation": "Yuan_dynasty-3#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5ad400f0604f3c001a3ffcef",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "Mongol and Turkic",
+    "citation": "Yuan_dynasty-3#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "Mongol and Turkic",
+    "citation": "Yuan_dynasty-3#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5728f6446aef0514001548e4",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "Innate",
+    "citation": "Immune_system-3#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "Innate",
+    "citation": "Immune_system-3#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5728f6446aef0514001548e5",
+   "hit": true,
+   "prior": {
+    "answer": "activated by the innate response",
+    "citation": "Immune_system-3#0",
+    "exact": 0,
+    "f1": 0.2222222222222222,
+    "passed": false
+   },
+   "browser": {
+    "answer": "activated by the innate response",
+    "citation": "Immune_system-3#0",
+    "exact": 0,
+    "f1": 0.2222222222222222,
+    "passed": false
+   },
+   "local": {
+    "answer": "adaptive immune system",
+    "citation": "Immune_system-3#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "adaptive immune system",
+    "citation": "Immune_system-3#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5ad4a110ba00c4001a268e60",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "57293c246aef051400154bb8",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "57293c246aef051400154bb9",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "322",
+    "citation": "Intergovernmental_Panel_on_Climate_Change-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "322",
+    "citation": "Intergovernmental_Panel_on_Climate_Change-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5a3e2dc0378766001a0024c3",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "Non Governmental and Intergovernmental Organizations",
+    "citation": "Intergovernmental_Panel_on_Climate_Change-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "572970c11d04691400779463",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "572970c11d04691400779464",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5a8913713b2508001a72a49e",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "572f567cb2c2fd140056803f",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "Rhine-kilometers",
+    "citation": "Rhine-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "Rhine-kilometers",
+    "citation": "Rhine-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "572f567cb2c2fd1400568040",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "1939",
+    "citation": "Rhine-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "1939",
+    "citation": "Rhine-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5ad2649ad7d075001a429160",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "0 km)",
+    "citation": "Rhine-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "0 km)",
+    "citation": "Rhine-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "572fad30a23a5019007fc86d",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "North Sea",
+    "citation": "Scottish_Parliament-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "North Sea",
+    "citation": "Scottish_Parliament-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "572fad30a23a5019007fc86e",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5ad0247477cf76001a686b90",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "572ff86004bcaa1900d76f65",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "572ff86004bcaa1900d76f66",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "Sunni pan-Islamism",
+    "citation": "Islamism-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "Sunni pan-Islamism",
+    "citation": "Islamism-2#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5acfe69177cf76001a6863be",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "57306797396df919000960ee",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "uneven trade agreements",
+    "citation": "Imperialism-2#96",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "uneven trade agreements",
+    "citation": "Imperialism-2#96",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "57306797396df919000960ef",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "informal",
+    "citation": "Imperialism-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "informal",
+    "citation": "Imperialism-2#0",
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5acff4b177cf76001a686614",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "573314e3d058e614000b56f0",
+   "hit": true,
+   "prior": {
+    "answer": "the seat of a Roman Catholic archdiocese (left bank of the Vistula)",
+    "citation": "Warsaw-3#0",
+    "exact": 0,
+    "f1": 0.2857142857142857,
+    "passed": false
+   },
+   "browser": {
+    "answer": "the seat of a Roman Catholic archdiocese (left bank of the Vistula)",
+    "citation": "Warsaw-3#0",
+    "exact": 0,
+    "f1": 0.2857142857142857,
+    "passed": false
+   },
+   "local": {
+    "answer": "Roman Catholic",
+    "citation": "Warsaw-3#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "Roman Catholic",
+    "citation": "Warsaw-3#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "573314e3d058e614000b56f1",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "Polish Academy of Sciences",
+    "citation": "Warsaw-3#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "Polish Academy of Sciences",
+    "citation": "Warsaw-3#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5ad510be5b96ef001a10ab56",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "5733cff84776f419006612b4",
+   "hit": true,
+   "prior": {
+    "answer": "fought primarily along the frontiers between New France",
+    "citation": "French_and_Indian_War-1#0",
+    "exact": 0,
+    "f1": 0.7368421052631579,
+    "passed": false
+   },
+   "browser": {
+    "answer": "fought primarily along the frontiers between New France",
+    "citation": "French_and_Indian_War-1#0",
+    "exact": 0,
+    "f1": 0.7368421052631579,
+    "passed": false
+   },
+   "local": {
+    "answer": "along the frontiers between New France and the British colonies",
+    "citation": "French_and_Indian_War-1#0",
+    "exact": 0,
+    "f1": 0.9523809523809523,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "along the frontiers between New France and the British colonies",
+    "citation": "French_and_Indian_War-1#0",
+    "exact": 0,
+    "f1": 0.9523809523809523,
+    "passed": false
+   }
+  },
+  {
+   "id": "5733cff84776f419006612b5",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "a dispute over control of the confluence of the Allegheny and Monongahela rivers",
+    "citation": "French_and_Indian_War-1#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "a dispute over control of the confluence of the Allegheny and Monongahela rivers",
+    "citation": "French_and_Indian_War-1#0",
+    "exact": 1,
+    "f1": 1.0,
+    "passed": true
+   }
+  },
+  {
+   "id": "5ad3a076604f3c001a3fe9a7",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  },
+  {
+   "id": "57373f80c3c5551400e51e8f",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "57373f80c3c5551400e51e90",
+   "hit": true,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 0,
+    "f1": 0.0,
+    "passed": false
+   }
+  },
+  {
+   "id": "5ad26103d7d075001a428fec",
+   "hit": null,
+   "prior": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "browser": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "local": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   },
+   "quantized": {
+    "answer": "",
+    "citation": null,
+    "exact": 1,
+    "f1": 1,
+    "passed": true
+   }
+  }
+ ]
+}

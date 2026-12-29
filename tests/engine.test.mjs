@@ -279,3 +279,113 @@ test("separate challenge report replays", () => {
     );
   });
 });
+
+import { snapshotPair, validate, keep, stored } from "../static/archive.mjs";
+import { experiment } from "../static/experiments.mjs";
+test("grounded reader distinguishes units, dates, paraphrases and competing sources", () => {
+  const cfg = { ...defaults, reader: "grounded" };
+  function probe(q, ...docs) {
+    const corpus = docs.map((content, i) => ({
+      id: String(i),
+      title: "Notes",
+      content,
+    }));
+    return ask(index(corpus, cfg), q, cfg);
+  }
+  assert.equal(
+    probe("How long do refunds take?", "Refunds take fourteen working days.")
+      .answer,
+    "fourteen working days",
+  );
+  assert.equal(
+    probe(
+      "What is the membership cost?",
+      "Parking costs $20.",
+      "Membership fees are $35.",
+    ).citation,
+    "1#0",
+  );
+  assert.equal(
+    probe("When is the renewal cutoff?", "Renewal deadline is May 3rd.").answer,
+    "May 3rd",
+  );
+  assert.equal(
+    probe("What is the package weight?", "The package weighs 3.5 kg.").answer,
+    "3.5 kg",
+  );
+  assert.equal(
+    probe("What is the permit fee?", "The permit fee is not $45.").answer,
+    "",
+  );
+  assert(
+    probe("What is the permit fee?", "Permit fee is $55.", "Permit fee is $65.")
+      .conflict,
+  );
+});
+test("archive validates hash, refuses mutation, and retains five distinct pairs", async () => {
+  const docs = [admission],
+    cases = batch(
+      [
+        {
+          question: "Admission fee?",
+          source: admission.id,
+          type: "answer",
+          expected: "50k",
+        },
+      ],
+      docs,
+    );
+  const a = await experiment(
+    { docs, cases },
+    { ...defaults, mode: "bm25" },
+    "all",
+  );
+  const b = await experiment(
+    { docs, cases },
+    { ...defaults, reader: "grounded" },
+    "all",
+  );
+  const pair = await snapshotPair(docs, cases, a, b);
+  await validate(JSON.parse(JSON.stringify(pair)));
+  const corrupt = structuredClone(pair);
+  corrupt.body.candidate.results[0].answer = "edited";
+  await assert.rejects(validate(corrupt));
+  let cache;
+  const original = Object.getOwnPropertyDescriptor(globalThis, "localStorage");
+  Object.defineProperty(globalThis, "localStorage", {
+    value: { getItem: () => cache, setItem: (_, v) => (cache = v) },
+    configurable: true,
+  });
+  try {
+    for (let i = 0; i < 7; i++)
+      keep(
+        await snapshotPair(docs, cases, a, {
+          ...b,
+          created: new Date(1e6 + i).toISOString(),
+        }),
+      );
+    assert.equal(stored().length, 5);
+    await validate(stored()[0]);
+  } finally {
+    if (original) Object.defineProperty(globalThis, "localStorage", original);
+    else delete globalThis.localStorage;
+  }
+});
+test("held-out reports use disjoint passages and questions", () => {
+  const locked = JSON.parse(readFileSync("datasets/holdout.json"));
+  assert(
+    !locked.docs.some((d) => data.docs.some((s) => s.content === d.content)),
+  );
+  const report = read("held-report");
+  assert.deepEqual(
+    report.results.map((r) => r.id),
+    locked.cases.map((c) => c.id),
+  );
+  assert(!locked.cases.some((c) => data.cases.some((s) => s.id === c.id)));
+  for (const k of ["prior", "browser", "local", "quantized"]) {
+    assert.equal(
+      report.results.filter((r) => !r[k].passed).length,
+      report.summary[k].failures,
+    );
+  }
+});

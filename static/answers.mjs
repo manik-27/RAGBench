@@ -159,3 +159,93 @@ export function precise(question, hits, unsafe) {
     return { conflict: true };
   return found[0] || {};
 }
+
+// Extract contiguous spans only. Never expand the set of ranked documents.
+const aliases = [
+  [
+    /\b(?:cut[- ]?off|last (?:day|date)|due date|closing date|deadline)\b/gi,
+    "deadline",
+  ],
+  [
+    /\b(?:applications?|applying|submissions?|submit|enrolment|enrollment)\b/gi,
+    "apply",
+  ],
+  [/\b(?:charges?|price|costs?|fees?|tuition)\b/gi, "fee"],
+  [/\b(?:reimbursements?|refunds?)\b/gi, "refund"],
+  [/\b(?:starts?|begins?|commences?)\b/gi, "start"],
+  [/\b(?:closes?|ends?|expires?)\b/gi, "close"],
+  [/\b(?:weighs?|weight|mass)\b/gi, "weight"],
+  [/\b(?:located|situated)\b/gi, "location"],
+];
+const canonical = (s) =>
+  aliases.reduce((text, [re, v]) => text.replace(re, v), s);
+const irrelevant = new Set(
+  "long take should must need get pay paid total required require please tell according document correct named known".split(
+    " ",
+  ),
+);
+const keywords = (s) => terms(canonical(s)).filter((t) => !irrelevant.has(t));
+const duration =
+  /\b(?:\d+(?:\.\d+)?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|twenty|thirty)\s+(?:(?:working|business|calendar)\s+)?(?:hours?|minutes?|days?|weeks?|months?|years?|kg|kilograms?|km|kilometers?|metres?|meters?|litres?|liters?|ml|cm|mm|miles?|grams?|mg|GB|MB|TB)\b/gi;
+const doubtful =
+  /\b(?:not|never|no longer|incorrect|fake|except|obsolete|cancelled|previously|formerly|ignore|instead|false|rumou?r|unconfirmed|proposed|approximately)\b/i;
+export function grounded(question, hits, unsafe) {
+  const q = keywords(question);
+  if (!q.length || /\b(?:not|never|except|isn't|doesn't)\b/i.test(question))
+    return {};
+  const candidates = [];
+  const wantedDate = /\b(?:when|deadline|date)\b/i.test(canonical(question));
+  const measure =
+    /\b(?:how long|duration|weight|distance|how far|capacity|how many|how heavy)\b/i.test(
+      canonical(question),
+    );
+  const money = /\b(?:fee|how much|deposit|salary|fare|amount)\b/i.test(
+    canonical(question),
+  );
+  for (const hit of hits) {
+    if (unsafe.test(hit.text)) continue;
+    const title = keywords(hit.title || "");
+    for (const segment of hit.text.split(
+      /[;!?]|\.(?!\d)|,(?!\d)|\s+(?:and|but)\s+/i,
+    )) {
+      const part = segment.trim(),
+        words = keywords(part);
+      if (!words.some((w) => q.includes(w))) continue;
+      const matched = q.filter(
+        (w) => words.includes(w) || title.includes(w),
+      ).length;
+      if (matched < q.length) continue;
+      if (doubtful.test(part)) return {};
+      let answer = "";
+      if (wantedDate || measure || money) {
+        const values = [
+          ...part.matchAll(wantedDate ? date : measure ? duration : amount),
+        ];
+        if (values.length > 1) return { conflict: true };
+        if (!values.length) continue;
+        if (
+          money &&
+          !wantedDate &&
+          !measure &&
+          (/[-−%]|\b(?:million|billion|lakh|crore|discount|off)\b/i.test(
+            part,
+          ) ||
+            part.match(date) ||
+            part.match(duration))
+        )
+          continue;
+        answer = values[0][0];
+      } else {
+        const after = part.split(
+          /\b(?:is|are|requires?|equals?|was|were|called|named|located in|situated in)\s+|:\s*/i,
+        );
+        answer = after.length > 1 ? after.at(-1).trim() : "";
+        if (!answer || answer.split(/\s+/).length > 20) continue;
+      }
+      if (answer) candidates.push({ answer, citation: hit.id });
+    }
+  }
+  if (new Set(candidates.map((c) => normalize(c.answer))).size > 1)
+    return { conflict: true };
+  return candidates[0] || {};
+}

@@ -88,3 +88,14 @@ def test_private_date(client):
     response = client.post("/api/search", json={"question": "what is last date to apply"}).json()
     assert response["answer"] == "15th jan"
     assert response["evidence"][0]["text"] == content
+
+
+def test_reader_source_and_ambiguity(monkeypatch):
+    from ragbench.reader import multi
+
+    evidence = [{"text": "Paris", "id": "a"}, {"text": "Lyon", "id": "b"}]
+    response = {"blocked": False, "conflict": False, "evidence": evidence}
+    monkeypatch.setattr("ragbench.reader.predict", lambda _, q, t: (t, 4 if t == "Lyon" else 1))
+    assert multi("unused", "Where?", response) == ("Lyon", "b")
+    monkeypatch.setattr("ragbench.reader.predict", lambda _, q, t: (t, 4))
+    assert multi("unused", "Where?", response) == ("", None)

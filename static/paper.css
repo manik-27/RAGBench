@@ -679,3 +679,24 @@ details button + button {
     font-size: 1rem;
   }
 }
+#brand {
+  background: none;
+  border: 0;
+  padding: 4px 0;
+  color: inherit;
+}
+#brand:hover {
+  color: var(--rust);
+}
+#past pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+}
+#savedRuns {
+  margin: 14px 0;
+}
+#backToTask,
+#pastLink {
+  margin: 6px;
+}

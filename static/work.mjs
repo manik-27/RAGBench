@@ -1,3 +1,4 @@
+import { archive, historyKey, snapshotPair } from "./archive.mjs";
 import {
   label,
   storageKey,
@@ -67,6 +68,52 @@ const table = (heads, rows) =>
     .join("") +
   "</tbody></table></div>";
 const actions = {};
+let paused = null,
+  lastPair = null;
+function goHome() {
+  if (tab === 10) {
+    window.scrollTo(0, 0);
+    return;
+  }
+  const nav = document.querySelector("nav");
+  if ($("consent")) $("consent").checked = false;
+  const dirty = [...$("page").querySelectorAll("textarea,input")].some((el) =>
+    el.type === "checkbox"
+      ? el.checked !== el.defaultChecked
+      : el.value !== el.defaultValue,
+  );
+  paused = {
+    dirty,
+    tab,
+    editing,
+    guiding,
+    actions: { ...actions },
+    page: [...$("page").childNodes],
+    nav: [...nav.childNodes],
+    scroll: scrollY,
+  };
+  render(10);
+  const title = document.querySelector("h1");
+  title.tabIndex = -1;
+  title.focus({ preventScroll: true });
+  window.scrollTo(0, 0);
+}
+function unpause() {
+  const state = paused;
+  paused = null;
+  tab = state.tab;
+  editing = state.editing;
+  guiding = state.guiding;
+  for (const k of Object.keys(actions)) delete actions[k];
+  Object.assign(actions, state.actions);
+  document.querySelector("nav").replaceChildren(...state.nav);
+  $("page").replaceChildren(...state.page);
+  $("t" + tab).focus({ preventScroll: true });
+  window.scrollTo(0, state.scroll);
+}
+$("brand").onclick = goHome;
+const archiveUI = () => archive({ $, on, btn, esc }, lastPair);
+
 function on(id, fn) {
   actions[id] = fn;
 }
@@ -77,6 +124,25 @@ document.addEventListener("click", async (e) => {
     b.focus();
   }
   if (!b || !actions[b.id] || b.hasAttribute("aria-busy")) return;
+  if (b.id === "t10") {
+    goHome();
+    return;
+  }
+  if (
+    paused &&
+    (b.id === "backToTask" ||
+      { own: 1, api: 11, t9: 9, t0: 0 }[b.id] === paused.tab)
+  ) {
+    unpause();
+    return;
+  }
+  if (
+    paused?.dirty &&
+    !confirm(
+      "Leave the paused form and discard its unsaved edits? Choose Cancel to keep it, then Resume.",
+    )
+  )
+    return;
   const action = actions[b.id];
   const busy = [
     "tour",
@@ -96,6 +162,7 @@ document.addEventListener("click", async (e) => {
   ].includes(b.id);
   if (busy) {
     document.querySelector("nav").inert = true;
+    $("brand").disabled = true;
     $("page").inert = true;
     $("msg").textContent =
       (b.id === "transmit"
@@ -136,6 +203,7 @@ document.addEventListener("click", async (e) => {
     b.removeAttribute("aria-busy");
     if (busy) {
       document.querySelector("nav").inert = false;
+      $("brand").disabled = false;
       $("page").inert = false;
       if ($("reveal")) focusAt($("reveal"));
       else if (!b.isConnected) {
@@ -161,6 +229,7 @@ const tabs = [
   "Home",
   "API",
   "Results",
+  "History",
 ];
 let tab = 10,
   cfg = { ...defaults, model: "MiniLM" },
@@ -270,6 +339,7 @@ function save(...runs) {
   pair = [Math.max(0, history.length - 2), history.length - 1];
 }
 function render(n = tab) {
+  if (n !== 10) paused = null;
   if (n !== 1) editing = -1;
   if (n !== 4 || tab === 4) guiding = false;
   if (n === 1) activate(true);
@@ -280,7 +350,7 @@ function render(n = tab) {
   const ids =
     n === 10
       ? [10, 0, 9]
-      : [10, 1, 11, 0, 2, 3, 4, 5, 6, 7, 8, 9, ...(n === 12 ? [12] : [])];
+      : [10, 1, 11, 0, 2, 3, 4, 5, 6, 7, 8, 9, 13, ...(n === 12 ? [12] : [])];
   document.querySelector("nav").innerHTML = ids
     .map(
       (i) =>
@@ -296,7 +366,7 @@ function render(n = tab) {
   tabs.forEach((_, i) => on("t" + i, () => render(i)));
   $("t" + n).scrollIntoView({ block: "nearest", inline: "nearest" });
   $("page").innerHTML =
-    ([10, 11, 1, 12, 9].includes(n)
+    ([10, 11, 1, 12, 9, 13].includes(n)
       ? ""
       : "<em>" +
         ([4, 8].includes(tab) && history.length
@@ -326,6 +396,7 @@ function render(n = tab) {
       welcome,
       endpoint,
       results,
+      () => "<h1>Saved evaluations</h1>" + archiveUI(),
     ][tab]() +
     ([2, 3, 4, 5, 6, 7, 8].includes(n) && data === personal ? nextSteps() : "");
 }
@@ -723,6 +794,17 @@ function home() {
     (geography ? "geo-report" : "measured") +
     '.json" download>Download measured results</a></section></div>' +
     pipeline(cfg, data.docs, data.cases.length) +
+    "<details><summary>New passage study · 105 held-out questions</summary><p>All four readers used the same three ranked chunks. The expected source appeared for 70 of 70 answerable cases. Failures include wrong answers, missing citations and answering when no answer exists.</p>" +
+    table(
+      ["Reader", "Exact", "Token F1", "Failures"],
+      [
+        ["Previous rules", "34/105", "0.352", 71],
+        ["Current rules", "34/105", "0.341", 71],
+        ["Local CPU", "69/105", "0.705", 36],
+        ["Browser Q8", "73/105", "0.739", 32],
+      ],
+    ) +
+    '<p>One passage per article with topic overlap. TinyRoBERTa was trained on SQuAD. For your own files, enable the optional on-device reader in Configure.</p><a href="held-report.json">Inspect measured predictions</a></details>' +
     '<details><summary>Short-answer challenge · 12 authored cases</summary><p>Exact short-answer scoring including abstention. The sentence reader passed 2 of 12, the short reader 11 of 12. These targeted examples are separate from the frozen suites.</p><a href="short-report.json">Inspect answers and failures</a></details>' +
     domains +
     endpoint +
@@ -736,7 +818,7 @@ function home() {
 }
 let editing = -1,
   remember = false,
-  privateCfg = { ...defaults, model: "Browser MiniLM", reader: "short" },
+  privateCfg = { ...defaults, model: "Browser MiniLM", reader: "grounded" },
   publicCfg = cfg;
 function activate(privateMode) {
   if (privateMode && data !== personal) {
@@ -752,6 +834,8 @@ function activate(privateMode) {
 }
 function welcome() {
   intro();
+  on("backToTask", unpause);
+  on("pastLink", () => render(13));
   on("own", () => render(1));
   on("api", () => render(11));
   on("proof", () => render(0));
@@ -792,7 +876,9 @@ function welcome() {
       )
       .join("") +
     "</div>" +
+    (paused ? btn("backToTask", "Resume " + tabs[paused.tab], true) : "") +
     btn("proof", "Explore benchmarks and research") +
+    btn("pastLink", "Run history") +
     "</div>"
   );
 }
@@ -860,9 +946,11 @@ function endpoint() {
         r.sources.slice(0, 3).join(", ");
     } catch (e) {
       throw Error(
-        e instanceof TypeError
-          ? "Could not reach that URL. Check HTTPS and CORS or use the local runner."
-          : e.message,
+        e.name === "TimeoutError"
+          ? "Request timed out after 12 seconds."
+          : e instanceof TypeError
+            ? "Could not reach that URL. Check HTTPS and CORS or use the local runner."
+            : e.message,
       );
     }
   });
@@ -971,7 +1059,8 @@ function sources() {
       { ...cfg, mode: "bm25", reader: "sentence", exact: true },
       "all",
     );
-    const next = await experiment(personal, { ...cfg, reader: "short" }, "all");
+    const next = await experiment(personal, cfg, "all");
+    lastPair = await snapshotPair(personal.docs, personal.cases, base, next);
     save(base, next);
     render(12);
   });
@@ -1035,10 +1124,12 @@ function sources() {
     )
       return;
     localStorage.removeItem(storageKey);
+    localStorage.removeItem(historyKey);
     (await import("./runtime.mjs")).clearCache();
     remember = false;
     editing = -1;
     personal = data = { docs: [], cases: [] };
+    lastPair = null;
     history = [];
     pair = [];
     events = [];
@@ -1051,6 +1142,7 @@ function sources() {
     personal = data = valid;
     editing = -1;
     remember = local;
+    lastPair = null;
     history = [];
     pair = [];
     events = [];
@@ -1111,7 +1203,7 @@ function sources() {
         "> No answer in the documents</label>" +
         btn("case", current ? "Save changes" : "Save question", true) +
         (cases.length ? " " + btn("runPrivate", "Run evaluation", true) : "") +
-        "<p>Use a phrase from the source. Equivalent dates and amounts are accepted. The second question and every third after it are used for optimizer validation. First use may download 44 MB. Choose Context in Configure for a lighter run.</p></section>" +
+        "<p>Use a phrase from the source. Equivalent dates and amounts are accepted. The second question and every third after it are used for optimizer validation. First use may download 44 MB. Choose Context in Configure for a lighter run, or enable TinyRoBERTa there for complex questions.</p></section>" +
         cases
           .map(
             (c, i) =>
@@ -1147,7 +1239,7 @@ function sources() {
           )
           .join("")
       : "") +
-    "<details><summary>Save, restore or clear workspace</summary><p>Copies contain full documents and questions in plain text. Avoid shared computers. History is temporary.</p>" +
+    "<details><summary>Save, restore or clear workspace</summary><p>Copies contain full documents and questions in plain text. Avoid shared computers. Run history is saved separately, only on request.</p>" +
     (docs.length
       ? btn("backup", "Export workspace") +
         btn("keep", remember ? "Remove saved copy" : "Save on device")
@@ -1252,6 +1344,7 @@ function results() {
           "</p></section>",
       )
       .join("") +
+    archiveUI() +
     nextSteps()
   );
 }
@@ -1269,7 +1362,8 @@ function configure() {
       min: +$("min").value,
       rate: +$("rate").value,
     };
-    if (data === personal) cfg.reader = "short";
+    if (data === personal)
+      cfg.reader = $("neural").checked ? "quantized" : "grounded";
     if ((cfg.size !== 120 || data !== suite) && cfg.model === "MiniLM")
       cfg.model = "Browser MiniLM";
     render(data === personal ? 1 : 0);
@@ -1283,6 +1377,11 @@ function configure() {
     select("rr", "Sentence reranking", ["Off", "On"], +cfg.rerank) +
     field("min", "Minimum term coverage", cfg.min, 0, 1, 0.01) +
     field("rate", "Scenario USD per million tokens", cfg.rate, 0, 1000, 0.01) +
+    (data === personal
+      ? '<label><input type="checkbox" id="neural" ' +
+        (cfg.reader === "quantized" ? "checked" : "") +
+        "> Use TinyRoBERTa on this device. Downloads about 86 MB of pinned model files from Hugging Face on first use. The host sees your network address, never your questions or documents.</label>"
+      : "") +
     "</form><p>MiniLM uses cached vectors for the original 120-word suite. Browser MiniLM runs on your device for new questions, files and custom sizes. First use downloads about 44 MB. Context is a lightweight fallback. Local extraction incurs no API charge.</p>" +
     btn("apply", "Apply settings", true) +
     "</section>"
@@ -1292,6 +1391,7 @@ function test() {
   let prior = "";
   on("ask", async () => {
     let q = $("q").value.trim();
+    const original = q;
     if (data === personal && prior && /^(and |what about |how about )/i.test(q))
       q = q.replace(/^(and |what about |how about )/i, "") + " " + prior;
     if (!q || !data.docs.length)
@@ -1323,12 +1423,16 @@ function test() {
       }
     }
     if (tab !== 3) return;
-    const r = query(
+    let r = query(
       idx,
       q,
       label.startsWith("Browser") ? { ...cfg, model: "Browser MiniLM" } : cfg,
       neural,
     );
+    if (cfg.reader === "quantized") {
+      r = await (await import("./neural.mjs")).readSpans(q, r);
+      label += " · TinyRoBERTa Q8";
+    }
     if (data === personal)
       prior = r.citation
         ? r.evidence.find((e) => e.id === r.citation).title
@@ -1342,7 +1446,12 @@ function test() {
       tokens: r.tokens,
     });
     $("out").innerHTML =
-      "<section><em>" + label + "</em>" + detail(r) + "</section>";
+      "<section><em>" +
+      label +
+      "</em>" +
+      (q !== original ? "<p>Resolved question · " + esc(q) + "</p>" : "") +
+      detail(r) +
+      "</section>";
   });
   return (
     '<h1>Inspect a query</h1><section><label>Question<input id="q" value="' +

@@ -26,7 +26,7 @@ class Search(BaseModel):
     k: int = Field(default=3, ge=1, le=12)
     rerank: bool = True
     min: float = Field(default=0.36, ge=0, le=1)
-    reader: Literal["short", "sentence", "tinyroberta"] = "short"
+    reader: Literal["grounded", "short", "sentence", "tinyroberta"] = "grounded"
     rate: float = Field(default=0, ge=0, le=1000)
 
 
@@ -140,7 +140,12 @@ def mount(app):
                 input=json.dumps(
                     {
                         "docs": [d.model_dump(mode="json") for d in docs],
-                        "cfg": payload.model_dump(),
+                        "cfg": {
+                            **payload.model_dump(),
+                            "reader": "grounded"
+                            if payload.reader == "tinyroberta"
+                            else payload.reader,
+                        },
                         "question": payload.question,
                         "neural": neural,
                     }
@@ -154,24 +159,22 @@ def mount(app):
             raise HTTPException(503, "Search requires Node 22+ and a bounded corpus") from exc
         response = json.loads(result.stdout)
         if payload.reader == "tinyroberta":
-            from .reader import predict
+            from .reader import multi
 
             path = os.getenv("RAGBENCH_READER_DIR")
             if not path:
                 raise HTTPException(503, "Configure a local reader directory")
-            answer = ""
-            hit = response["evidence"][0]
-            if not response["blocked"] and not response["conflict"]:
-                try:
-                    span, margin = predict(path, payload.question, hit["text"])
-                except (ImportError, OSError, ValueError, RuntimeError) as exc:
-                    raise HTTPException(503, "Local reader unavailable") from exc
-                if margin > 0:
-                    answer = span
-            response.update(
-                answer=answer, citation=hit["id"] if answer else None, reader="tinyroberta"
-            )
-            response["tokens"] = (len(payload.question) + len(hit["text"]) + len(answer) + 3) // 4
+            try:
+                answer, citation = multi(path, payload.question, response)
+            except (ImportError, OSError, ValueError, RuntimeError) as exc:
+                raise HTTPException(503, "Local reader unavailable") from exc
+            response.update(answer=answer, citation=citation, reader="tinyroberta")
+            response["tokens"] = (
+                len(payload.question)
+                + sum(len(h["text"]) for h in response["evidence"][:3])
+                + len(answer)
+                + 3
+            ) // 4
             response["cost"] = response["tokens"] * payload.rate / 1e6
         response["elapsed_ms"] = (time.perf_counter() - start) * 1000
         with lock:
