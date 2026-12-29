@@ -80,3 +80,11 @@ def test_reader_abstention(client, monkeypatch):
         "/api/search", json={"question": "When do ferries run?", "reader": "tinyroberta"}
     )
     assert not response.json()["answer"] and response.json()["citation"] is None
+
+
+def test_private_date(client):
+    content = "the admission fees is 50k , last date to apply is 15th jan"
+    client.post("/api/upload", files={"file": ("admissions.txt", content.encode())})
+    response = client.post("/api/search", json={"question": "what is last date to apply"}).json()
+    assert response["answer"] == "15th jan"
+    assert response["evidence"][0]["text"] == content

@@ -1,3 +1,4 @@
+import { precise, normalize } from "./answers.mjs";
 // Shared by the browser demo, API adapter and reproducible Node runner.
 const stop = new Set(
   "a an the to of for in is are what who was were does did on with when how where which as and it that from by do be why at has have had many this can".split(
@@ -125,9 +126,15 @@ export function query(idx, question, cfg, neural = null) {
   const claims = eligible
     .map((r) => r.best.text.match(/\b(?:is|was|equals)\s+(\d+)\b/i)?.[1])
     .filter(Boolean);
-  const conflict = new Set(claims).size > 1;
-  const answer = top && !conflict ? top.best.text : "";
-  const citation = answer ? top.c.id : null;
+  const short =
+    cfg.reader === "short" ? precise(question, evidence, unsafe) : null;
+  const conflict = short ? !!short.conflict : new Set(claims).size > 1;
+  const answer = short
+    ? short.answer || ""
+    : top && !conflict
+      ? top.best.text
+      : "";
+  const citation = answer ? (short?.citation ?? top.c.id) : null;
   const tokens = Math.ceil(
     (question.length +
       sum(evidence.map((e) => e.text.length)) +
@@ -159,7 +166,9 @@ export function evaluate(idx, cases, cfg, neural) {
     const correct = answerable
       ? !!out.answer &&
         c.refs.some((ref) =>
-          (" " + norm(out.answer) + " ").includes(" " + norm(ref) + " "),
+          cfg.reader === "short" || cfg.exact
+            ? normalize(ref) === normalize(out.answer)
+            : (" " + norm(out.answer) + " ").includes(" " + norm(ref) + " "),
         ) &&
         out.evidence.some((e) => e.id === out.citation && e.source === c.source)
       : !out.answer;

@@ -37,3 +37,6 @@ export async function encode(chunks, questions) {
     questions: questions.map((s) => result.get(s)),
   };
 }
+export function clearCache() {
+  cache.clear();
+}

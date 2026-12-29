@@ -11,7 +11,7 @@ with sync_playwright() as p:
         page.on("pageerror", errors.append)
         page.goto(sys.argv[1])
         loc = page.locator
-        loc("#openLab").click()
+        loc("#t9").click()
         expect(loc("#scenario")).to_have_value("0")
         loc("#scenario").select_option("11")
         expect(loc("#trace")).to_contain_text("12.5*4")

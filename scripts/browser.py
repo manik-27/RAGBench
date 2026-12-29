@@ -15,12 +15,13 @@ with sync_playwright() as p:
     def click(name):
         page.get_by_role("button", name=name, exact=True).click()
 
+    click("Benchmarks")
     click("Run comparison")
     page.locator("#decision").filter(has_text="regression").wait_for()
     print(page.locator("#decision").inner_text())
     page.locator("details summary").first.click()
     assert "Reference" in page.locator("details").first.inner_text()
-    click("Evaluate")
+    click("Benchmarks")
     page.get_by_text("Evaluate an external API", exact=True).click()
     assert "Recorded loopback" in page.locator("body").inner_text()
     click("Use GeoNames")
@@ -53,12 +54,13 @@ with sync_playwright() as p:
     assert page.locator("tbody tr").count() == 1
     fresh = browser.new_page(viewport={"width": 375, "height": 780})
     fresh.goto(sys.argv[1])
-    fresh.get_by_role("button", name="Sources", exact=True).click()
+    fresh.locator("#own").click()
     assert "Browser fixture" not in fresh.locator("body").inner_text()
     assert fresh.evaluate("document.documentElement.scrollWidth<=innerWidth")
     print(
         "Comparison, evidence, optimizer, safety, private indexing, query, monitoring, mobile isolation passed"
     )
+    fresh.locator("#t0").click()
     fresh.route("**/ml/**", lambda route: route.abort())
     fresh.get_by_role("button", name="Test", exact=True).click()
     fresh.locator("#q").fill("An uncached question about geography?")

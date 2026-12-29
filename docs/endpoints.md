@@ -1,6 +1,12 @@
 # Evaluating another RAG service
 
-The public workbench displays a [recorded HTTP run](../static/fixture.json). No visitor can configure a destination or transmit a query through the shared site. External evaluation is a local CLI operation. It only accepts the two checked-in public suites.
+## Direct browser test
+
+Choose **Connect API** on Home. Enter a compatible public HTTPS route on port 443 with no credentials, query or fragment. Use only an endpoint you control. The service must already index the relevant documents. Preview the question, enter the expected short answer and the service's own source ID, and approve one transmission. Editing the form clears permission. The browser POST contains only the schema below with case_id 0 and top_k 3. No files or references are sent. The destination can see your IP, origin and question. Do not include secrets. Credentials and redirects are disabled. Requests time out after 12 seconds, with a 128 KiB response limit and no automatic retry.
+
+Allow the exact origin https://ragbench-manik-27.coypersimmon2048.chatgpt.site (or your local origin), OPTIONS and POST, and the Content-Type header in your endpoint's CORS policy. If browser or hosting restrictions block access, use the local runner below. There is no public proxy. HTTP loopback is permitted only when both the page and destination use 127.0.0.1. Run `python scripts/browser_endpoint.py http://127.0.0.1:8000/` against a running local workbench to exercise a real disposable cross-origin HTTP endpoint and verify consent and request contents.
+
+The browser scores normalized equality and top-three source inclusion. The authenticated CLI below scores containment on public benchmark questions only. The [recorded loopback benchmark](../static/fixture.json) remains separate.
 
 ## Run a real endpoint locally
 

@@ -26,7 +26,7 @@ class Search(BaseModel):
     k: int = Field(default=3, ge=1, le=12)
     rerank: bool = True
     min: float = Field(default=0.36, ge=0, le=1)
-    reader: Literal["sentence", "tinyroberta"] = "sentence"
+    reader: Literal["short", "sentence", "tinyroberta"] = "short"
     rate: float = Field(default=0, ge=0, le=1000)
 
 

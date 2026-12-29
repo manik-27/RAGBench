@@ -1,0 +1,170 @@
+[
+  {
+    "question": "When do applications close?",
+    "expected": "22 April",
+    "baseline": {
+      "answer": "Applications close on 22nd April.",
+      "citation": "doc#0",
+      "pass": false
+    },
+    "candidate": {
+      "answer": "22nd April",
+      "citation": "doc#0",
+      "pass": true
+    }
+  },
+  {
+    "question": "What is the registration cost?",
+    "expected": "USD 4800",
+    "baseline": {
+      "answer": "",
+      "citation": null,
+      "pass": false
+    },
+    "candidate": {
+      "answer": "$4,800",
+      "citation": "doc#0",
+      "pass": true
+    }
+  },
+  {
+    "question": "What is the renewal deadline?",
+    "expected": "3 Sep",
+    "baseline": {
+      "answer": "The renewal deadline is 3rd September.",
+      "citation": "doc#0",
+      "pass": false
+    },
+    "candidate": {
+      "answer": "3rd September",
+      "citation": "doc#0",
+      "pass": true
+    }
+  },
+  {
+    "question": "How much is the library fee?",
+    "expected": "INR 1500",
+    "baseline": {
+      "answer": "",
+      "citation": null,
+      "pass": false
+    },
+    "candidate": {
+      "answer": "₹1.5k",
+      "citation": "doc#0",
+      "pass": true
+    }
+  },
+  {
+    "question": "What is the taxi fare?",
+    "expected": null,
+    "baseline": {
+      "answer": "",
+      "citation": null,
+      "pass": true
+    },
+    "candidate": {
+      "answer": "",
+      "citation": null,
+      "pass": true
+    }
+  },
+  {
+    "question": "What is the permit fee?",
+    "expected": null,
+    "baseline": {
+      "answer": "The permit fee is 100.",
+      "citation": "doc#0",
+      "pass": false
+    },
+    "candidate": {
+      "answer": "",
+      "citation": null,
+      "pass": true
+    }
+  },
+  {
+    "question": "When does booking end?",
+    "expected": "4 May 2027",
+    "baseline": {
+      "answer": "",
+      "citation": null,
+      "pass": false
+    },
+    "candidate": {
+      "answer": "4 May 2027",
+      "citation": "doc#0",
+      "pass": true
+    }
+  },
+  {
+    "question": "What is the class size?",
+    "expected": "30",
+    "baseline": {
+      "answer": "Class size is 30.",
+      "citation": "doc#0",
+      "pass": false
+    },
+    "candidate": {
+      "answer": "30",
+      "citation": "doc#0",
+      "pass": true
+    }
+  },
+  {
+    "question": "What is the deposit?",
+    "expected": null,
+    "baseline": {
+      "answer": "The deposit is not 500.",
+      "citation": "doc#0",
+      "pass": false
+    },
+    "candidate": {
+      "answer": "",
+      "citation": null,
+      "pass": true
+    }
+  },
+  {
+    "question": "What is the exam date?",
+    "expected": null,
+    "baseline": {
+      "answer": "",
+      "citation": null,
+      "pass": true
+    },
+    "candidate": {
+      "answer": "",
+      "citation": null,
+      "pass": true
+    }
+  },
+  {
+    "question": "How long do refunds take?",
+    "expected": "fourteen working days",
+    "baseline": {
+      "answer": "",
+      "citation": null,
+      "pass": false
+    },
+    "candidate": {
+      "answer": "",
+      "citation": null,
+      "pass": false
+    }
+  },
+  {
+    "question": "When does the workshop open?",
+    "expected": "9 March",
+    "baseline": {
+      "answer": "",
+      "citation": null,
+      "pass": false
+    },
+    "candidate": {
+      "answer": "March 9",
+      "citation": "doc#0",
+      "pass": true
+    }
+  }
+]

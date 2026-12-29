@@ -1,3 +1,13 @@
+import {
+  label,
+  storageKey,
+  restore,
+  download,
+  batch,
+  rows,
+  parseCSV,
+  send,
+} from "./workspace.mjs";
 import { lab } from "./lab.mjs";
 import {
   summarize,
@@ -70,24 +80,40 @@ document.addEventListener("click", async (e) => {
   const action = actions[b.id];
   const busy = [
     "tour",
+    "t0",
+    "proof",
     "both",
     "single",
     "opt",
     "domain",
     "ask",
     "add",
+    "runPrivate",
+    "transmit",
+    "bulk",
+    "restore",
+    "clear",
   ].includes(b.id);
   if (busy) {
     document.querySelector("nav").inert = true;
     $("page").inert = true;
-    $("msg").textContent = "Working locally · " + b.textContent + "…";
+    $("msg").textContent =
+      (b.id === "transmit"
+        ? "Sending approved question · "
+        : "Working locally · ") +
+      b.textContent +
+      "…";
     await new Promise((resolve) => setTimeout(resolve, 30));
   }
   b.setAttribute("aria-busy", "true");
   if (!busy) $("msg").textContent = "";
   try {
+    if (["tour", "t0", "proof"].includes(b.id)) await loadResearch();
     await action();
-    if ($("msg").textContent.startsWith("Working locally"))
+    if (
+      $("msg").textContent.startsWith("Working locally") ||
+      $("msg").textContent.startsWith("Sending approved")
+    )
       $("msg").textContent = "";
     if (
       !busy &&
@@ -102,7 +128,10 @@ document.addEventListener("click", async (e) => {
       }
     }
   } catch (err) {
-    $("msg").textContent = err.message;
+    $("msg").textContent =
+      err instanceof SyntaxError
+        ? "Invalid JSON file. Check its format."
+        : err.message;
   } finally {
     b.removeAttribute("aria-busy");
     if (busy) {
@@ -119,7 +148,7 @@ document.addEventListener("click", async (e) => {
   }
 });
 const tabs = [
-  "Evaluate",
+  "Benchmarks",
   "Sources",
   "Configure",
   "Test",
@@ -129,8 +158,11 @@ const tabs = [
   "Monitor",
   "Release check",
   "Agent Lab",
+  "Home",
+  "API",
+  "Results",
 ];
-let tab = 0,
+let tab = 10,
   cfg = { ...defaults, model: "MiniLM" },
   personal = { docs: [], cases: [] },
   history = [],
@@ -155,6 +187,7 @@ const desc = (r) =>
       : "SQuAD") +
   " · " +
   r.cfg.mode.toUpperCase() +
+  (r.cfg.reader ? " · " + r.cfg.reader : "") +
   " · K " +
   r.cfg.k +
   " · " +
@@ -237,39 +270,48 @@ function save(...runs) {
   pair = [Math.max(0, history.length - 2), history.length - 1];
 }
 function render(n = tab) {
+  if (n !== 1) editing = -1;
   if (n !== 4 || tab === 4) guiding = false;
+  if (n === 1) activate(true);
+  if (n === 0) activate(false);
   tab = n;
   Object.keys(actions).forEach((k) => delete actions[k]);
   $("msg").textContent = "";
-  document.querySelector("nav").innerHTML = tabs
+  const ids =
+    n === 10
+      ? [10, 0, 9]
+      : [10, 1, 11, 0, 2, 3, 4, 5, 6, 7, 8, 9, ...(n === 12 ? [12] : [])];
+  document.querySelector("nav").innerHTML = ids
     .map(
-      (t, i) =>
+      (i) =>
         '<button id="t' +
         i +
         '" ' +
         (tab === i ? 'aria-current="page"' : "") +
         ">" +
-        t +
+        tabs[i] +
         "</button>",
     )
     .join("");
   tabs.forEach((_, i) => on("t" + i, () => render(i)));
   $("t" + n).scrollIntoView({ block: "nearest", inline: "nearest" });
   $("page").innerHTML =
-    "<em>" +
-    ([4, 8].includes(tab) && history.length
-      ? "Candidate · " + esc(desc(history[pair[1]]))
-      : (data === suite
-          ? suite === geo
-            ? "GeoNames · Geography"
-            : "SQuAD 2.0 · Stanford"
-          : "Private · This tab") +
-        " &nbsp; / &nbsp; " +
-        data.docs.length +
-        " passages · " +
-        data.cases.length +
-        " questions") +
-    "</em>" +
+    ([10, 11, 1, 12, 9].includes(n)
+      ? ""
+      : "<em>" +
+        ([4, 8].includes(tab) && history.length
+          ? "Candidate · " + esc(desc(history[pair[1]]))
+          : (data === suite
+              ? suite === geo
+                ? "GeoNames · Geography"
+                : "SQuAD 2.0 · Stanford"
+              : "Private · This tab") +
+            " &nbsp; / &nbsp; " +
+            data.docs.length +
+            " passages · " +
+            data.cases.length +
+            " questions") +
+        "</em>") +
     [
       home,
       sources,
@@ -281,7 +323,11 @@ function render(n = tab) {
       monitoring,
       comparison,
       () => lab({ $, esc, table, metrics, select, btn, on }),
-    ][tab]();
+      welcome,
+      endpoint,
+      results,
+    ][tab]() +
+    ([2, 3, 4, 5, 6, 7, 8].includes(n) && data === personal ? nextSteps() : "");
 }
 let guiding = false,
   dismissed = false;
@@ -306,6 +352,7 @@ function intro() {
     ($("both") || $("upload")).focus();
   });
   on("tour", async () => {
+    activate(false);
     const { base, next } = await regression(stanford, stanfordVectors);
     save(base, next);
     guiding = true;
@@ -578,7 +625,9 @@ function home() {
     render(4);
   });
   on("single", async () => {
-    save(await experiment(data, cfg, "all", vectors));
+    const result = await experiment(data, cfg, "all", vectors);
+    save(result);
+    pair = [history.length - 1, history.length - 1];
     render(4);
   });
   on("openLab", () => render(9));
@@ -630,7 +679,7 @@ function home() {
       .join("") +
     '<a href="https://www.geonames.org/">GeoNames</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="geo.json" download>Download geography set</a></details>';
   const endpoint =
-    "<details><summary><span>Evaluate an external API</span> · Recorded local fixture</summary><p>Recorded loopback test · a local Node HTTP endpoint answered GeoNames questions using BM25. This public page sends no questions to external services.</p>" +
+    "<details><summary><span>Evaluate an external API</span> · Recorded local fixture</summary><p>Recorded loopback test · a local Node HTTP endpoint answered GeoNames questions using BM25. This recorded report makes no requests. Use the API tab for a direct, consented browser test.</p>" +
     metrics({
       "HTTP requests": fixture.count,
       Errors: fixture.errors,
@@ -639,7 +688,7 @@ function home() {
     }) +
     '<a href="fixture.json" download>Download fixture results</a> · <a href="https://github.com/manik-27/RAGBench/blob/main/docs/endpoints.md">Connect your own API locally</a></details>';
   return (
-    "<h1>Evaluate retrieval quality</h1>" +
+    '<h1>Benchmarks and research</h1><p>Published results use fixed settings. Run your own comparison below or open Agent Lab for the separate reader study. <a href="https://github.com/manik-27/RAGBench/blob/main/docs/architecture.md">Architecture and limitations</a></p>' +
     (dismissed ? "" : intro()) +
     '<p>Run a matched BM25 comparison, then open a regression to see what changed. Inspect each answer against its source.</p><div class="row">' +
     (data.cases.some((c) => c.split === "test")
@@ -674,6 +723,7 @@ function home() {
     (geography ? "geo-report" : "measured") +
     '.json" download>Download measured results</a></section></div>' +
     pipeline(cfg, data.docs, data.cases.length) +
+    '<details><summary>Short-answer challenge · 12 authored cases</summary><p>Exact short-answer scoring including abstention. The sentence reader passed 2 of 12, the short reader 11 of 12. These targeted examples are separate from the frozen suites.</p><a href="short-report.json">Inspect answers and failures</a></details>' +
     domains +
     endpoint +
     "<details><summary>SQuAD local QA experiment · " +
@@ -684,17 +734,179 @@ function home() {
     '<a href="reader.json" download>Download reader predictions</a></details>'
   );
 }
-function sources() {
-  on("switch", () => {
-    data = data === suite ? personal : suite;
-    cfg.model =
-      data === suite && cfg.size === 120 ? "MiniLM" : "Browser MiniLM";
-    render();
+let editing = -1,
+  remember = false,
+  privateCfg = { ...defaults, model: "Browser MiniLM", reader: "short" },
+  publicCfg = cfg;
+function activate(privateMode) {
+  if (privateMode && data !== personal) {
+    publicCfg = cfg;
+    cfg = privateCfg;
+    data = personal;
+  }
+  if (!privateMode && data === personal) {
+    privateCfg = cfg;
+    cfg = publicCfg;
+    data = suite;
+  }
+}
+function welcome() {
+  intro();
+  on("own", () => render(1));
+  on("api", () => render(11));
+  on("proof", () => render(0));
+  return (
+    '<div class="welcome"><em>For developers and QA teams</em><h1>Does your AI answer from the right source?</h1><p>RAGBench checks answers against your documents. See what the system found, where it went wrong and whether a change helped.</p><div class="grid">' +
+    [
+      [
+        "own",
+        "Test your documents",
+        "Add a file and a question. Check the answer privately in this browser.",
+      ],
+      [
+        "api",
+        "Test existing RAG API",
+        "Send one approved question to your own compatible endpoint.",
+      ],
+      [
+        "tour",
+        "Try guided sample",
+        "Run a two-minute comparison, inspect a changed answer and export evidence.",
+      ],
+    ]
+      .map(
+        ([id, title, body], i) =>
+          "<section><em>0" +
+          (i + 1) +
+          "</em><h2>" +
+          title +
+          "</h2><p>" +
+          body +
+          '</p><button id="' +
+          id +
+          '" class="' +
+          (i ? "" : "primary") +
+          '">' +
+          ["Add document", "Connect API", "Start guide"][i] +
+          "</button></section>",
+      )
+      .join("") +
+    "</div>" +
+    btn("proof", "Explore benchmarks and research") +
+    "</div>"
+  );
+}
+function endpoint() {
+  const available = personal.cases.length
+    ? personal.cases
+    : [
+        {
+          question: "What is the capital of Romania?",
+          source: "geo-798549",
+          refs: ["Bucharest"],
+        },
+      ];
+
+  function preview() {
+    const c = available[+$("apiCase").value];
+    $("apiQuestion").value = c.question;
+    $("apiExpected").value = c.refs[0] || "";
+    $("apiSource").value = c.source;
+    $("apiNone").checked = !c.refs.length;
+    $("consent").checked = false;
+  }
+  setTimeout(() => {
+    if ($("apiCase")) {
+      $("apiCase").onchange = preview;
+      preview();
+      $("apiForm").oninput = (e) => {
+        if (e.target.id !== "consent") {
+          $("consent").checked = false;
+          $("response").textContent = "";
+        }
+      };
+    }
+  }, 0);
+  on("transmit", async () => {
+    const question = $("apiQuestion").value.trim(),
+      expected = $("apiExpected").value.trim(),
+      source = $("apiSource").value.trim();
+    if (question.length > 1000)
+      throw Error("Question limit is 1,000 characters.");
+    if (
+      !question ||
+      (!$("apiNone").checked && (!expected || !source)) ||
+      ($("apiNone").checked && expected)
+    )
+      throw Error(
+        "Provide the question, reference and source ID. For no answer, remove the reference and check No answer.",
+      );
+    $("response").textContent = "";
+    const consent = $("consent").checked;
+    $("consent").checked = false;
+    try {
+      const r = await send(
+        $("url").value,
+        { question, refs: expected ? [expected] : [], source },
+        consent,
+      );
+      $("response").textContent =
+        (r.pass ? "Pass" : "Mismatch") +
+        " · Expected " +
+        (expected || "no answer") +
+        " · Received " +
+        (r.answer || "no answer") +
+        " · Sources " +
+        r.sources.slice(0, 3).join(", ");
+    } catch (e) {
+      throw Error(
+        e instanceof TypeError
+          ? "Could not reach that URL. Check HTTPS and CORS or use the local runner."
+          : e.message,
+      );
+    }
   });
+  return (
+    '<h1>Test an existing RAG API</h1><p>Use an endpoint you control with its own indexed documents. Only the question, protocol version, case ID and result limit leave this tab. No files, expected answers or credentials are sent.</p><section id="apiForm"><h2>Direct browser request</h2><p>Public HTTPS with CORS required. Never enter a key or a private URL.</p><label>Answer route<input id="url" type="url" autocomplete="off" placeholder="https://example.org/v1/answer"></label>' +
+    select(
+      "apiCase",
+      "Start with a question",
+      available.map((c) => c.question),
+      0,
+    ) +
+    '<label>Question to send<input id="apiQuestion"></label><label>Expected short answer<input id="apiExpected"></label><label>Expected source ID in your API<input id="apiSource"></label><label><input type="checkbox" id="apiNone"> No answer</label><label><input type="checkbox" id="consent"> I authorize sending this question once to the endpoint above.</label>' +
+    btn("transmit", "Send and evaluate", true) +
+    '<p role="status" id="response"></p></section><p>Pass requires an equivalent short answer and the source in the first three results, or an empty answer when explicitly requested.</p><a href="https://github.com/manik-27/RAGBench/blob/main/docs/endpoints.md">Request format and local runner for authenticated APIs</a>'
+  );
+}
+function snapshot() {
+  return { version: 1, docs: personal.docs, questions: rows(personal) };
+}
+function persist() {
+  if (remember) {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(snapshot()));
+    } catch {
+      remember = false;
+      throw Error(
+        "Storage full. Changes are in this tab only. Export the workspace.",
+      );
+    }
+  }
+}
+function refresh(message, target) {
+  render(1);
+  $("msg").textContent = message;
+  requestAnimationFrame(() => {
+    if ($(target)) focusAt($(target));
+  });
+}
+function sources() {
   on("add", async () => {
     const f = $("file").files[0];
+    if (personal.docs.length >= 30) throw Error("Limit 30 documents.");
     let content = $("body").value,
-      title = $("title").value || f?.name || "Notes";
+      title = $("title").value.trim() || f?.name || "Notes";
     if (f) {
       if (f.size > 4000000) throw Error("Limit 4 MB");
       if (/\.pdf$/i.test(f.name)) {
@@ -724,61 +936,323 @@ function sources() {
     const id = (await digest([title, content])).slice(0, 12);
     if (personal.docs.some((d) => d.id === id)) throw Error("Already indexed.");
     personal.docs.push({ title, content, id });
-    data = personal;
-    cfg.model = "Browser MiniLM";
-    render();
-    $("msg").textContent = "Indexed " + title;
+    editing = -1;
+    persist();
+    refresh("Indexed " + title, "question");
   });
+  const docs = personal.docs,
+    cases = personal.cases,
+    current = cases[editing];
   on("case", () => {
-    const q = $("question").value.trim(),
-      ref = $("ref").value.trim();
-    if (!q || !personal.docs.length || data !== personal)
-      throw Error("Add a source and question first.");
-    if (ref && !personal.docs[+$("src").value].content.includes(ref))
-      throw Error("Reference must appear in the selected source.");
-    personal.cases.push({
-      id: String(personal.cases.length),
-      question: q,
-      refs: ref ? [ref] : [],
-      source: personal.docs[+$("src").value].id,
-      split: personal.cases.length % 3 === 0 ? "validation" : "test",
-    });
+    if (editing < 0 && cases.length >= 200) throw Error("Limit 200 cases.");
+    const i = editing < 0 ? cases.length : editing;
+    cases[i] = label(
+      {
+        source: docs[+$("src").value]?.id,
+        type: $("none").checked ? "none" : "answer",
+        question: $("question").value,
+        expected: $("ref").value,
+      },
+      docs,
+      i,
+    );
+    editing = -1;
+    persist();
+    refresh(
+      "Question saved. Run evaluation or add another question.",
+      "runPrivate",
+    );
+  });
+  on("runPrivate", async () => {
+    if (editing >= 0 || $("question").value.trim() || $("ref").value.trim())
+      throw Error("Save the current question before running.");
+    const base = await experiment(
+      personal,
+      { ...cfg, mode: "bm25", reader: "sentence", exact: true },
+      "all",
+    );
+    const next = await experiment(personal, { ...cfg, reader: "short" }, "all");
+    save(base, next);
+    render(12);
+  });
+  on("backup", () =>
+    download("workspace.json", JSON.stringify(snapshot(), null, 2)),
+  );
+  on("template", () =>
+    download(
+      "template.csv",
+      "question,type,expected,source\n" +
+        '"Your question",answer,"Exact answer",' +
+        docs[0].id +
+        '\n"Missing information?",none,,' +
+        docs[0].id,
+    ),
+  );
+  on("questions", () =>
+    download("questions.json", JSON.stringify(rows(personal), null, 2)),
+  );
+  on("bulk", async () => {
+    const f = $("list").files[0];
+    if (!f || f.size > 500000)
+      throw Error("Choose a CSV or JSON file under 500 KB.");
+    const raw = await f.text();
+    const imported = batch(
+      /\.csv$/i.test(f.name) ? parseCSV(raw) : JSON.parse(raw),
+      docs,
+      cases.length,
+    );
+    cases.push(...imported);
+    editing = -1;
+    persist();
+    refresh(
+      imported.length === 1
+        ? "1 question added."
+        : imported.length + " questions added.",
+      "runPrivate",
+    );
+  });
+  on("keep", () => {
+    if (remember) {
+      localStorage.removeItem(storageKey);
+      remember = false;
+    } else {
+      if (
+        !confirm(
+          "Save all sources and questions unencrypted in this browser? This replaces the previous saved copy. Avoid shared devices.",
+        )
+      )
+        return;
+      remember = true;
+      persist();
+    }
     render();
   });
-  return (
-    "<h1>Source library</h1>" +
-    btn(
-      "switch",
-      data === suite
-        ? "Open private workspace"
-        : suite === geo
-          ? "Use geography suite"
-          : "Use Stanford suite",
-    ) +
-    '<div class="grid"><section><h2>Index a document</h2><label>PDF, Markdown or text<input id="file" type="file" accept=".pdf,.txt,.md"></label><label>Title<input id="title"></label><label>Or paste text<textarea id="body"></textarea></label>' +
-    btn("add", "Index privately", true) +
-    "</section><section><h2>Add an evaluation case</h2>" +
-    select(
-      "src",
-      "Private source",
-      personal.docs.map((d) => d.title),
-      0,
-    ) +
-    '<label>Question<input id="question"></label><label>Reference span · leave blank for no answer<input id="ref"></label>' +
-    btn("case", "Save case") +
-    "<p>Every third case goes to validation, starting with the first.</p></section></div>" +
-    data.docs
-      .map(
-        (d) =>
-          "<details><summary>" +
-          esc(d.title) +
-          " · " +
-          esc(d.id) +
-          "</summary>" +
-          esc(d.content) +
-          "</details>",
+  on("clear", async () => {
+    if (
+      !confirm(
+        "Clear this workspace, all run history, queries and any saved browser copy?",
       )
-      .join("")
+    )
+      return;
+    localStorage.removeItem(storageKey);
+    (await import("./runtime.mjs")).clearCache();
+    remember = false;
+    editing = -1;
+    personal = data = { docs: [], cases: [] };
+    history = [];
+    pair = [];
+    events = [];
+    render();
+  });
+  function resume(raw, local) {
+    const valid = restore(JSON.parse(raw));
+    if (docs.length && !confirm("Replace the current documents and questions?"))
+      return;
+    personal = data = valid;
+    editing = -1;
+    remember = local;
+    history = [];
+    pair = [];
+    events = [];
+    render();
+  }
+  on("resume", () => resume(localStorage.getItem(storageKey), true));
+  on("restore", async () => {
+    const f = $("saved").files[0];
+    if (!f || f.size > 15000000)
+      throw Error("Choose a workspace JSON under 15 MB.");
+    resume(await f.text(), false);
+  });
+  let stored = false;
+  try {
+    stored = !!localStorage.getItem(storageKey);
+  } catch {}
+  cases.forEach((c, i) =>
+    on("edit" + i, () => {
+      editing = i;
+      refresh("Editing question " + (i + 1), "question");
+    }),
+  );
+  setTimeout(() => {
+    if ($("none")) {
+      const sync = () => {
+        $("ref").disabled = $("none").checked;
+        if ($("none").checked) $("ref").value = "";
+      };
+      $("none").onchange = sync;
+      sync();
+    }
+  }, 0);
+  return (
+    "<h1>Test your documents</h1>" +
+    steps(cases.length ? 2 : docs.length ? 1 : 0) +
+    (stored && !remember ? btn("resume", "Resume saved workspace") : "") +
+    '<section><h2>Add a document</h2><p>Processed on this device. Use readable text, Markdown or a text PDF up to 4 MB.</p><label>File<input type="file" id="file" accept=".pdf,.md,.txt"></label><label>Title<input id="title"></label><label>Or paste text<textarea id="body"></textarea></label>' +
+    btn("add", "Index privately", true) +
+    "</section>" +
+    (docs.length
+      ? "<section><h2>" +
+        (current ? "Edit" : "Add") +
+        " a question</h2>" +
+        select(
+          "src",
+          "Expected source",
+          docs.map((d) => d.title + " · " + d.id),
+          current
+            ? docs.findIndex((d) => d.id === current.source)
+            : docs.length - 1,
+        ) +
+        '<label>Question<input id="question" value="' +
+        esc(current?.question || "") +
+        '"></label><label>Expected short answer<input id="ref" value="' +
+        esc(current?.refs[0] || "") +
+        '"></label><label><input type="checkbox" id="none" ' +
+        (current && !current.refs.length ? "checked" : "") +
+        "> No answer in the documents</label>" +
+        btn("case", current ? "Save changes" : "Save question", true) +
+        (cases.length ? " " + btn("runPrivate", "Run evaluation", true) : "") +
+        "<p>Use a phrase from the source. Equivalent dates and amounts are accepted. The second question and every third after it are used for optimizer validation. First use may download 44 MB. Choose Context in Configure for a lighter run.</p></section>" +
+        cases
+          .map(
+            (c, i) =>
+              "<article><em>" +
+              c.split +
+              "</em><h3>" +
+              esc(c.question) +
+              "</h3><p>Expected · " +
+              esc(c.refs[0] || "No answer") +
+              " · " +
+              esc(docs.find((d) => d.id === c.source).title) +
+              "</p>" +
+              btn("edit" + i, "Edit question " + (i + 1)) +
+              "</article>",
+          )
+          .join("") +
+        "<details><summary>Import or export questions</summary><p>CSV headers or JSON array fields: question, type (answer or none), expected, source (ID shown above).</p>" +
+        btn("template", "CSV template") +
+        btn("questions", "Export questions JSON") +
+        '<label>CSV or JSON<input type="file" id="list"></label>' +
+        btn("bulk", "Import questions") +
+        "</details>" +
+        docs
+          .map(
+            (d) =>
+              "<details><summary>" +
+              esc(d.title) +
+              " · " +
+              d.id +
+              "</summary>" +
+              esc(d.content) +
+              "</details>",
+          )
+          .join("")
+      : "") +
+    "<details><summary>Save, restore or clear workspace</summary><p>Copies contain full documents and questions in plain text. Avoid shared computers. History is temporary.</p>" +
+    (docs.length
+      ? btn("backup", "Export workspace") +
+        btn("keep", remember ? "Remove saved copy" : "Save on device")
+      : "") +
+    '<label>Workspace JSON<input id="saved" type="file"></label>' +
+    btn("restore", "Restore workspace") +
+    btn("clear", "Clear workspace") +
+    "</details>"
+  );
+}
+function steps(position) {
+  return (
+    '<ol class="steps">' +
+    ["Document", "Questions", "Run", "Results"]
+      .map(
+        (s, i) =>
+          "<li " +
+          (position === i ? 'aria-current="step"' : "") +
+          ">" +
+          (i + 1) +
+          " · " +
+          s +
+          "</li>",
+      )
+      .join("") +
+    "</ol>"
+  );
+}
+function nextSteps() {
+  const items = [
+    [1, "Edit questions", "Change a reference or add another case."],
+    [4, "Compare runs", "Inspect BM25 sentence vs configured short answers."],
+    [
+      5,
+      "Optimize",
+      "Requires a labeled validation question and a test question.",
+    ],
+    [
+      6,
+      "Safety checks",
+      "Run nine built-in examples, separate from your files.",
+    ],
+    [3, "Inspect single question", "Try new wording and read the evidence."],
+    [7, "Query monitor", "See individual Test queries from this tab."],
+    [8, "Check release", "Set limits on quality loss and query latency."],
+  ];
+  return (
+    '<section><h2>Next steps</h2><div class="grid">' +
+    items
+      .filter(([n]) => n !== tab)
+      .map(([n, t, help]) => {
+        on("next" + n, () => render(n));
+        return "<div>" + btn("next" + n, t) + "<p>" + help + "</p></div>";
+      })
+      .join("") +
+    "</div></section>"
+  );
+}
+function results() {
+  const r = history[pair[1]];
+  if (!r) return "";
+  const failed = r.results.filter((c) => !c.correct);
+  const breakdown = [...new Set(failed.map((c) => c.failure))]
+    .map(
+      (reason) =>
+        esc(reason) + " · " + failed.filter((c) => c.failure === reason).length,
+    )
+    .join(" / ");
+  const advice = {
+    "false answer":
+      "An answer was given for a no-answer question. Review its label.",
+    "source missed":
+      "The selected source was outside the retrieved set. Try a larger K.",
+    "wrong span": "Check the wording and cited source against your reference.",
+    abstained:
+      "No clear supporting answer was found. Check for conflicts or missing terms.",
+  };
+  return (
+    "<h1>Evaluation results</h1>" +
+    steps(3) +
+    "<h2>" +
+    r.results.filter((c) => c.correct).length +
+    " of " +
+    r.results.length +
+    " passed</h2><p>Passing requires a matching short answer and the expected source, or correctly declining a no-answer question.</p>" +
+    (failed.length ? "<p>" + breakdown + "</p>" : "") +
+    r.results
+      .map(
+        (c) =>
+          "<section><em>" +
+          esc(c.failure) +
+          "</em><h2>" +
+          esc(c.question) +
+          "</h2><p>Expected · " +
+          esc(c.refs[0] || "No answer") +
+          " · " +
+          esc(personal.docs.find((d) => d.id === c.source)?.title) +
+          "</p><h3>Actual answer</h3>" +
+          detail(c) +
+          "<p>" +
+          esc(advice[c.failure] || "") +
+          "</p></section>",
+      )
+      .join("") +
+    nextSteps()
   );
 }
 function configure() {
@@ -795,9 +1269,10 @@ function configure() {
       min: +$("min").value,
       rate: +$("rate").value,
     };
+    if (data === personal) cfg.reader = "short";
     if ((cfg.size !== 120 || data !== suite) && cfg.model === "MiniLM")
       cfg.model = "Browser MiniLM";
-    render(0);
+    render(data === personal ? 1 : 0);
   });
   return (
     '<h1>Retrieval settings</h1><section><form id="settings" class="grid">' +
@@ -814,8 +1289,11 @@ function configure() {
   );
 }
 function test() {
+  let prior = "";
   on("ask", async () => {
-    const q = $("q").value.trim();
+    let q = $("q").value.trim();
+    if (data === personal && prior && /^(and |what about |how about )/i.test(q))
+      q = q.replace(/^(and |what about |how about )/i, "") + " " + prior;
     if (!q || !data.docs.length)
       throw Error("A question and source are required.");
     const idx = index(data.docs, cfg),
@@ -851,6 +1329,10 @@ function test() {
       label.startsWith("Browser") ? { ...cfg, model: "Browser MiniLM" } : cfg,
       neural,
     );
+    if (data === personal)
+      prior = r.citation
+        ? r.evidence.find((e) => e.id === r.citation).title
+        : "";
     r.ms = performance.now() - started;
     events.push({
       at: new Date().toISOString(),
@@ -872,7 +1354,7 @@ function test() {
 }
 function comparison() {
   if (!history.length) {
-    on("start", () => render(0));
+    on("start", () => render(data === personal ? 1 : 0));
     return (
       "<h1>Run history</h1><p>Run an evaluation to inspect results here.</p>" +
       btn("start", "Choose evaluation")
@@ -881,6 +1363,11 @@ function comparison() {
   const [a, b] = pair.map((i) => history[i]);
   on("inspect", () => {
     guiding = false;
+    const x = history[+$("a").value],
+      y = history[+$("b").value];
+    if (x.config === y.config)
+      throw Error("Choose different baseline and candidate settings.");
+    compare(x, y);
     pair = [+$("a").value, +$("b").value];
     render();
   });
@@ -937,7 +1424,8 @@ function comparison() {
     " · Scenario $" +
     m.cost.toFixed(4) +
     "</p>";
-  if (a === b) html += "<p>Select distinct runs to check a release.</p>";
+  if (a === b || a.config === b.config)
+    html += "<p>Select distinct runs to check a release.</p>";
   else
     try {
       compare(a, b);
@@ -1013,11 +1501,11 @@ function comparison() {
           " · " +
           esc(r.source) +
           '<div class="grid">' +
-          [old, r]
+          (a === b ? [r] : [old, r])
             .map(
               (x, i) =>
                 "<div><h3>" +
-                (i ? "Candidate" : "Baseline") +
+                (a === b ? "Result" : i ? "Candidate" : "Baseline") +
                 " · rank " +
                 (x.rank || "—") +
                 "</h3>" +
@@ -1040,7 +1528,10 @@ function comparison() {
 function optimizer() {
   on("opt", async () => {
     const { runs, held } = await optimize(data, cfg, vectors);
+    const previous = pair;
     save(...runs, held);
+    if (previous.length) pair = previous;
+    else pair = [history.length - 3, history.length - 2];
     $("out").innerHTML =
       "<section><h2>Selected " +
       desc(held) +
@@ -1061,12 +1552,15 @@ function optimizer() {
       "</section>";
     on("use", () => {
       cfg = held.cfg;
-      render(0);
+      render(data === personal ? 1 : 0);
     });
   });
   return (
     "<h1>Auto optimizer</h1><p>Seven configurations compete on validation cases. Score = pass rate + 0.2 × MRR − 0.001 × mean milliseconds. Only the winner runs on the test split.</p>" +
-    btn("opt", "Run seven trials", true) +
+    (data.cases.some((c) => c.split === "validation" && c.refs.length) &&
+    data.cases.some((c) => c.split === "test")
+      ? btn("opt", "Run seven trials", true)
+      : "<section>Add a second question with an expected answer in Sources. It will be used for validation. Keep a separate test question.</section>") +
     '<div id="out"></div>'
   );
 }
@@ -1121,19 +1615,34 @@ function monitoring() {
       : "<section>No queries yet. Open Test to inspect a question.</section>")
   );
 }
-try {
-  [suite, vectors, record, reader, geoReport, fixture] = await Promise.all(
-    ["suite", "vectors", "measured", "reader", "geo-report", "fixture"].map(
-      async (name) => (await fetch(name + ".json")).json(),
-    ),
-  );
-  stanford = suite;
-  stanfordVectors = vectors;
-  data = suite;
-  render();
-} catch (e) {
-  $("msg").textContent =
-    "Could not load the benchmark. Check your connection and retry.";
-  $("page").innerHTML = btn("retry", "Retry loading", true);
-  on("retry", () => location.reload());
+async function loadResearch() {
+  if (stanford) return;
+  try {
+    const reports = await Promise.all(
+      ["suite", "vectors", "measured", "reader", "geo-report", "fixture"].map(
+        async (n) => {
+          const r = await fetch(n + ".json");
+          if (!r.ok) throw Error();
+          return r.json();
+        },
+      ),
+    );
+    [suite, vectors, record, reader, geoReport, fixture] = reports;
+    stanford = suite;
+    stanfordVectors = vectors;
+    if (data !== personal) data = suite;
+  } catch {
+    if (!$("retry"))
+      $("page").insertAdjacentHTML(
+        "afterbegin",
+        btn("retry", "Retry loading", true),
+      );
+    on("retry", () => location.reload());
+    throw Error(
+      "Could not load the benchmark. Check your connection and retry.",
+    );
+  }
 }
+data = personal;
+cfg = privateCfg;
+render();
