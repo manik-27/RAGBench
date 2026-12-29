@@ -1,0 +1,3825 @@
+{
+ "threshold": 0,
+ "eligible": 120,
+ "ranking": {
+  "bm25": [
+   120,
+   1.0
+  ],
+  "dense": [
+   119,
+   0.9917
+  ],
+  "hybrid": [
+   120,
+   1.0
+  ],
+  "cross": [
+   120,
+   1.0
+  ]
+ },
+ "cases": [
+  {
+   "answer": "Vientiane",
+   "margin": 16.2019,
+   "citations": [
+    "geo-1655842#0"
+   ],
+   "search_ms": 0.9512499999999591,
+   "retrieve_ms": 1.4076249935897067,
+   "total_ms": 64.26050000300165,
+   "ids": [
+    "geo-1655842#0",
+    "geo-7626836#0",
+    "geo-3658394#0"
+   ],
+   "rerank_ms": 8.291250007459894,
+   "reader_ms": 54.56162500195205,
+   "id": "geo-1655842-direct",
+   "question": "What is the capital of Laos?",
+   "refs": [
+    "Vientiane"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-1655842"
+  },
+  {
+   "answer": "LAK",
+   "margin": 12.5674,
+   "citations": [
+    "geo-1655842#0"
+   ],
+   "search_ms": 0.9993749999999864,
+   "retrieve_ms": 1.3808750081807375,
+   "total_ms": 71.811792004155,
+   "ids": [
+    "geo-1655842#0",
+    "geo-7626836#0",
+    "geo-2363686#0"
+   ],
+   "rerank_ms": 8.497999995597638,
+   "reader_ms": 61.93291700037662,
+   "id": "geo-1655842-paraphrase",
+   "question": "Which currency code should a payment form use for Laos?",
+   "refs": [
+    "LAK"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-1655842"
+  },
+  {
+   "answer": "LAO",
+   "margin": 8.9331,
+   "citations": [
+    "geo-1655842#0"
+   ],
+   "search_ms": 0.9044170000000236,
+   "retrieve_ms": 1.3331250083865598,
+   "total_ms": 67.26412499847356,
+   "ids": [
+    "geo-1655842#0",
+    "geo-2264397#0",
+    "geo-6251999#0"
+   ],
+   "rerank_ms": 9.635540991439484,
+   "reader_ms": 56.29545899864752,
+   "id": "geo-1655842-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Vientiane?",
+   "refs": [
+    "LAO"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-1655842"
+  },
+  {
+   "answer": "",
+   "margin": -9.6694,
+   "citations": [],
+   "search_ms": 0.8102499999999964,
+   "retrieve_ms": 1.1529999901540577,
+   "total_ms": 63.191957990056835,
+   "ids": [
+    "geo-1655842#0",
+    "geo-1605651#0",
+    "geo-3658394#0"
+   ],
+   "rerank_ms": 8.71249999909196,
+   "reader_ms": 53.32645800081082,
+   "id": "geo-1655842-missing",
+   "question": "How many airports are there in Laos?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-1655842"
+  },
+  {
+   "answer": "Honiara",
+   "margin": 16.1885,
+   "citations": [
+    "geo-2103350#0"
+   ],
+   "search_ms": 0.8608329999999569,
+   "retrieve_ms": 1.3106669939588755,
+   "total_ms": 69.79341700207442,
+   "ids": [
+    "geo-2103350#0",
+    "geo-2080185#0",
+    "geo-4041468#0"
+   ],
+   "rerank_ms": 10.293458006344736,
+   "reader_ms": 58.18929200177081,
+   "id": "geo-2103350-direct",
+   "question": "What is the capital of Solomon Islands?",
+   "refs": [
+    "Honiara"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-2103350"
+  },
+  {
+   "answer": "USD",
+   "margin": 11.1715,
+   "citations": [
+    "geo-2080185#0",
+    "geo-4041468#0"
+   ],
+   "search_ms": 0.9650830000000497,
+   "retrieve_ms": 1.3215419894549996,
+   "total_ms": 64.81212499784306,
+   "ids": [
+    "geo-2103350#0",
+    "geo-2080185#0",
+    "geo-4041468#0"
+   ],
+   "rerank_ms": 8.518167000147514,
+   "reader_ms": 54.97241600824054,
+   "id": "geo-2103350-paraphrase",
+   "question": "Which currency code should a payment form use for Solomon Islands?",
+   "refs": [
+    "SBD"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-2103350"
+  },
+  {
+   "answer": "SLB",
+   "margin": 7.6278,
+   "citations": [
+    "geo-2103350#0"
+   ],
+   "search_ms": 0.7404999999999973,
+   "retrieve_ms": 1.018959010252729,
+   "total_ms": 72.45837499795016,
+   "ids": [
+    "geo-2103350#0",
+    "geo-3573511#0",
+    "geo-3202326#0"
+   ],
+   "rerank_ms": 8.296540996525437,
+   "reader_ms": 63.14287499117199,
+   "id": "geo-2103350-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Honiara?",
+   "refs": [
+    "SLB"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-2103350"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7524580000000469,
+   "retrieve_ms": 1.0584160045254976,
+   "total_ms": 66.32924999576062,
+   "ids": [
+    "geo-2103350#0",
+    "geo-4041468#0",
+    "geo-2080185#0"
+   ],
+   "rerank_ms": 10.626584000419825,
+   "reader_ms": 54.6442499908153,
+   "id": "geo-2103350-missing",
+   "question": "How many airports are there in Solomon Islands?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-2103350"
+  },
+  {
+   "answer": "Willemstad",
+   "margin": 16.1446,
+   "citations": [
+    "geo-7626836#0"
+   ],
+   "search_ms": 0.6982080000000224,
+   "retrieve_ms": 0.9747919975779951,
+   "total_ms": 61.74950000422541,
+   "ids": [
+    "geo-7626836#0",
+    "geo-2264397#0",
+    "geo-3573511#0"
+   ],
+   "rerank_ms": 8.005625000805594,
+   "reader_ms": 52.76908300584182,
+   "id": "geo-7626836-direct",
+   "question": "What is the capital of Curacao?",
+   "refs": [
+    " Willemstad"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-7626836"
+  },
+  {
+   "answer": "",
+   "margin": -0.5122,
+   "citations": [],
+   "search_ms": 0.7605839999998807,
+   "retrieve_ms": 1.057249988662079,
+   "total_ms": 62.24812500295229,
+   "ids": [
+    "geo-7626836#0",
+    "geo-2264397#0",
+    "geo-798549#0"
+   ],
+   "rerank_ms": 7.9283330123871565,
+   "reader_ms": 53.26254200190306,
+   "id": "geo-7626836-paraphrase",
+   "question": "Which currency code should a payment form use for Curacao?",
+   "refs": [
+    "XCG"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-7626836"
+  },
+  {
+   "answer": "PRT",
+   "margin": 0.9768,
+   "citations": [
+    "geo-2264397#0"
+   ],
+   "search_ms": 0.7395420000000286,
+   "retrieve_ms": 1.0002909984905273,
+   "total_ms": 68.72783300059382,
+   "ids": [
+    "geo-7626836#0",
+    "geo-2264397#0",
+    "geo-3202326#0"
+   ],
+   "rerank_ms": 8.236834008130245,
+   "reader_ms": 59.49070799397305,
+   "id": "geo-7626836-join",
+   "question": "What is the three-letter ISO code of the country whose capital is  Willemstad?",
+   "refs": [
+    "CUW"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-7626836"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7679579999999078,
+   "retrieve_ms": 1.0281669965479523,
+   "total_ms": 71.400957996957,
+   "ids": [
+    "geo-7626836#0",
+    "geo-3355338#0",
+    "geo-3374766#0"
+   ],
+   "rerank_ms": 9.235250006895512,
+   "reader_ms": 61.13754099351354,
+   "id": "geo-7626836-missing",
+   "question": "How many airports are there in Curacao?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-7626836"
+  },
+  {
+   "answer": "Monrovia",
+   "margin": 13.0039,
+   "citations": [
+    "geo-2275384#0"
+   ],
+   "search_ms": 0.7127920000000358,
+   "retrieve_ms": 0.9689169964985922,
+   "total_ms": 63.03879201004747,
+   "ids": [
+    "geo-2275384#0",
+    "geo-2363686#0",
+    "geo-2400553#0"
+   ],
+   "rerank_ms": 7.52633300726302,
+   "reader_ms": 54.54354200628586,
+   "id": "geo-2275384-direct",
+   "question": "What is the capital of Liberia?",
+   "refs": [
+    "Monrovia"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-2275384"
+  },
+  {
+   "answer": "LRD",
+   "margin": 8.6561,
+   "citations": [
+    "geo-2275384#0"
+   ],
+   "search_ms": 0.7941249999998945,
+   "retrieve_ms": 1.092040998628363,
+   "total_ms": 63.42058299924247,
+   "ids": [
+    "geo-2275384#0",
+    "geo-2363686#0",
+    "geo-2245662#0"
+   ],
+   "rerank_ms": 7.958083995617926,
+   "reader_ms": 54.37045800499618,
+   "id": "geo-2275384-paraphrase",
+   "question": "Which currency code should a payment form use for Liberia?",
+   "refs": [
+    "LRD"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-2275384"
+  },
+  {
+   "answer": "LBR",
+   "margin": 2.057,
+   "citations": [
+    "geo-2275384#0"
+   ],
+   "search_ms": 0.7371669999999995,
+   "retrieve_ms": 1.0665000008884817,
+   "total_ms": 74.58304200554267,
+   "ids": [
+    "geo-2275384#0",
+    "geo-3202326#0",
+    "geo-7626836#0"
+   ],
+   "rerank_ms": 8.676541998283938,
+   "reader_ms": 64.84000000637025,
+   "id": "geo-2275384-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Monrovia?",
+   "refs": [
+    "LBR"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-2275384"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7177499999997963,
+   "retrieve_ms": 0.9676250047050416,
+   "total_ms": 62.251166003989056,
+   "ids": [
+    "geo-2275384#0",
+    "geo-2103350#0",
+    "geo-3625428#0"
+   ],
+   "rerank_ms": 7.554791009170003,
+   "reader_ms": 53.72874999011401,
+   "id": "geo-2275384-missing",
+   "question": "How many airports are there in Liberia?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-2275384"
+  },
+  {
+   "answer": "Lome",
+   "margin": 16.0409,
+   "citations": [
+    "geo-2363686#0"
+   ],
+   "search_ms": 0.7047499999998763,
+   "retrieve_ms": 0.9366250014863908,
+   "total_ms": 60.51504099741578,
+   "ids": [
+    "geo-2363686#0",
+    "geo-2400553#0",
+    "geo-2275384#0"
+   ],
+   "rerank_ms": 7.237249999889173,
+   "reader_ms": 52.34116599604022,
+   "id": "geo-2363686-direct",
+   "question": "What is the capital of Togo?",
+   "refs": [
+    "Lome"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-2363686"
+  },
+  {
+   "answer": "XOF",
+   "margin": 8.9819,
+   "citations": [
+    "geo-2363686#0"
+   ],
+   "search_ms": 0.757959000000028,
+   "retrieve_ms": 0.9802909917198122,
+   "total_ms": 97.86916599841788,
+   "ids": [
+    "geo-2363686#0",
+    "geo-2245662#0",
+    "geo-2275384#0"
+   ],
+   "rerank_ms": 8.14508400799241,
+   "reader_ms": 88.74379099870566,
+   "id": "geo-2363686-paraphrase",
+   "question": "Which currency code should a payment form use for Togo?",
+   "refs": [
+    "XOF"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-2363686"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7523750000000291,
+   "retrieve_ms": 1.1692919943016022,
+   "total_ms": 82.68262499768753,
+   "ids": [
+    "geo-2363686#0",
+    "geo-2629691#0",
+    "geo-3437598#0"
+   ],
+   "rerank_ms": 8.895000006305054,
+   "reader_ms": 72.61833299708087,
+   "id": "geo-2363686-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Lome?",
+   "refs": [
+    "TGO"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-2363686"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.9111249999996289,
+   "retrieve_ms": 1.1865419946843758,
+   "total_ms": 63.24795899854507,
+   "ids": [
+    "geo-2363686#0",
+    "geo-2245662#0",
+    "geo-2400553#0"
+   ],
+   "rerank_ms": 8.175583003321663,
+   "reader_ms": 53.885834000539035,
+   "id": "geo-2363686-missing",
+   "question": "How many airports are there in Togo?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-2363686"
+  },
+  {
+   "answer": "Reykjavik",
+   "margin": 16.4273,
+   "citations": [
+    "geo-2629691#0"
+   ],
+   "search_ms": 0.733791999999994,
+   "retrieve_ms": 1.0376669961260632,
+   "total_ms": 62.34208299429156,
+   "ids": [
+    "geo-2629691#0",
+    "geo-3573511#0",
+    "geo-1655842#0"
+   ],
+   "rerank_ms": 7.389708000118844,
+   "reader_ms": 53.91470799804665,
+   "id": "geo-2629691-direct",
+   "question": "What is the capital of Iceland?",
+   "refs": [
+    "Reykjavik"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-2629691"
+  },
+  {
+   "answer": "ISK",
+   "margin": 10.1706,
+   "citations": [
+    "geo-2629691#0"
+   ],
+   "search_ms": 0.8040000000000873,
+   "retrieve_ms": 1.1210829979972914,
+   "total_ms": 64.6691669971915,
+   "ids": [
+    "geo-2629691#0",
+    "geo-3144096#0",
+    "geo-798549#0"
+   ],
+   "rerank_ms": 7.767083996441215,
+   "reader_ms": 55.78100000275299,
+   "id": "geo-2629691-paraphrase",
+   "question": "Which currency code should a payment form use for Iceland?",
+   "refs": [
+    "ISK"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-2629691"
+  },
+  {
+   "answer": "ISL",
+   "margin": 14.9321,
+   "citations": [
+    "geo-2629691#0"
+   ],
+   "search_ms": 0.8003750000002583,
+   "retrieve_ms": 1.0999160003848374,
+   "total_ms": 75.0594999990426,
+   "ids": [
+    "geo-2629691#0",
+    "geo-3202326#0",
+    "geo-2264397#0"
+   ],
+   "rerank_ms": 9.296333999373019,
+   "reader_ms": 64.66324999928474,
+   "id": "geo-2629691-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Reykjavik?",
+   "refs": [
+    "ISL"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-2629691"
+  },
+  {
+   "answer": "",
+   "margin": -8.5624,
+   "citations": [],
+   "search_ms": 0.7387499999999818,
+   "retrieve_ms": 1.0981669911416247,
+   "total_ms": 67.32308299979195,
+   "ids": [
+    "geo-2629691#0",
+    "geo-2103350#0",
+    "geo-3144096#0"
+   ],
+   "rerank_ms": 8.942333006416447,
+   "reader_ms": 57.28258300223388,
+   "id": "geo-2629691-missing",
+   "question": "How many airports are there in Iceland?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-2629691"
+  },
+  {
+   "answer": "Praia",
+   "margin": 15.5104,
+   "citations": [
+    "geo-3374766#0"
+   ],
+   "search_ms": 0.7249170000000049,
+   "retrieve_ms": 1.0263340082019567,
+   "total_ms": 74.28158400580287,
+   "ids": [
+    "geo-3374766#0",
+    "geo-3573511#0",
+    "geo-2264397#0"
+   ],
+   "rerank_ms": 8.573540995712392,
+   "reader_ms": 64.68170900188852,
+   "id": "geo-3374766-direct",
+   "question": "What is the capital of Cabo Verde?",
+   "refs": [
+    "Praia"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3374766"
+  },
+  {
+   "answer": "CVE",
+   "margin": 8.2773,
+   "citations": [
+    "geo-3374766#0"
+   ],
+   "search_ms": 0.7803750000002765,
+   "retrieve_ms": 1.1236249993089586,
+   "total_ms": 68.72424999892246,
+   "ids": [
+    "geo-3374766#0",
+    "geo-2264397#0",
+    "geo-798549#0"
+   ],
+   "rerank_ms": 8.716041993466206,
+   "reader_ms": 58.884583006147295,
+   "id": "geo-3374766-paraphrase",
+   "question": "Which currency code should a payment form use for Cabo Verde?",
+   "refs": [
+    "CVE"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3374766"
+  },
+  {
+   "answer": "PRT",
+   "margin": 0.8778,
+   "citations": [
+    "geo-2264397#0"
+   ],
+   "search_ms": 0.765625,
+   "retrieve_ms": 1.0616250074235722,
+   "total_ms": 68.46200001018587,
+   "ids": [
+    "geo-3374766#0",
+    "geo-2264397#0",
+    "geo-798549#0"
+   ],
+   "rerank_ms": 9.174624996376224,
+   "reader_ms": 58.22575000638608,
+   "id": "geo-3374766-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Praia?",
+   "refs": [
+    "CPV"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-3374766"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7362090000001444,
+   "retrieve_ms": 1.0217090020887554,
+   "total_ms": 67.57549999747425,
+   "ids": [
+    "geo-3374766#0",
+    "geo-3355338#0",
+    "geo-2245662#0"
+   ],
+   "rerank_ms": 7.803290995070711,
+   "reader_ms": 58.75050000031479,
+   "id": "geo-3374766-missing",
+   "question": "How many airports are there in Cabo Verde?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3374766"
+  },
+  {
+   "answer": "Libreville",
+   "margin": 16.111,
+   "citations": [
+    "geo-2400553#0"
+   ],
+   "search_ms": 0.778374999999869,
+   "retrieve_ms": 1.0699169943109155,
+   "total_ms": 67.33762500516605,
+   "ids": [
+    "geo-2400553#0",
+    "geo-2363686#0",
+    "geo-3577279#0"
+   ],
+   "rerank_ms": 8.101667001028545,
+   "reader_ms": 58.166041009826586,
+   "id": "geo-2400553-direct",
+   "question": "What is the capital of Gabon?",
+   "refs": [
+    "Libreville"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-2400553"
+  },
+  {
+   "answer": "XAF",
+   "margin": 10.9856,
+   "citations": [
+    "geo-2400553#0"
+   ],
+   "search_ms": 0.8495830000001661,
+   "retrieve_ms": 1.1227080103708431,
+   "total_ms": 65.14145800611004,
+   "ids": [
+    "geo-2400553#0",
+    "geo-2245662#0",
+    "geo-2363686#0"
+   ],
+   "rerank_ms": 9.183166999719106,
+   "reader_ms": 54.835582996020094,
+   "id": "geo-2400553-paraphrase",
+   "question": "Which currency code should a payment form use for Gabon?",
+   "refs": [
+    "XAF"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-2400553"
+  },
+  {
+   "answer": "",
+   "margin": -7.8589,
+   "citations": [],
+   "search_ms": 0.7624580000001515,
+   "retrieve_ms": 1.0855419968720526,
+   "total_ms": 75.15133399283513,
+   "ids": [
+    "geo-2400553#0",
+    "geo-3573511#0",
+    "geo-1655842#0"
+   ],
+   "rerank_ms": 9.208667004713789,
+   "reader_ms": 64.8571249912493,
+   "id": "geo-2400553-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Libreville?",
+   "refs": [
+    "GAB"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-2400553"
+  },
+  {
+   "answer": "",
+   "margin": -6.7716,
+   "citations": [],
+   "search_ms": 0.7310410000000047,
+   "retrieve_ms": 0.9926250058924779,
+   "total_ms": 62.75616699713282,
+   "ids": [
+    "geo-2400553#0",
+    "geo-3577279#0",
+    "geo-2363686#0"
+   ],
+   "rerank_ms": 8.317374988109805,
+   "reader_ms": 53.44616700313054,
+   "id": "geo-2400553-missing",
+   "question": "How many airports are there in Gabon?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-2400553"
+  },
+  {
+   "answer": "Diego Garcia",
+   "margin": 15.6862,
+   "citations": [
+    "geo-1282588#0"
+   ],
+   "search_ms": 0.7826249999998254,
+   "retrieve_ms": 1.0857909946935251,
+   "total_ms": 73.88733299740124,
+   "ids": [
+    "geo-1282588#0",
+    "geo-3572887#0",
+    "geo-241170#0"
+   ],
+   "rerank_ms": 9.192042009090073,
+   "reader_ms": 63.609499993617646,
+   "id": "geo-1282588-direct",
+   "question": "What is the capital of British Indian Ocean Territory?",
+   "refs": [
+    "Diego Garcia"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-1282588"
+  },
+  {
+   "answer": "USD",
+   "margin": 12.3366,
+   "citations": [
+    "geo-1282588#0"
+   ],
+   "search_ms": 0.8229160000000775,
+   "retrieve_ms": 1.1745829979190603,
+   "total_ms": 74.88895799906459,
+   "ids": [
+    "geo-1282588#0",
+    "geo-3572887#0",
+    "geo-6251999#0"
+   ],
+   "rerank_ms": 9.855041993432678,
+   "reader_ms": 63.85933300771285,
+   "id": "geo-1282588-paraphrase",
+   "question": "Which currency code should a payment form use for British Indian Ocean Territory?",
+   "refs": [
+    "USD"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-1282588"
+  },
+  {
+   "answer": "",
+   "margin": -5.2826,
+   "citations": [],
+   "search_ms": 0.7680000000000291,
+   "retrieve_ms": 1.127709008869715,
+   "total_ms": 82.16016700316686,
+   "ids": [
+    "geo-1282588#0",
+    "geo-3573511#0",
+    "geo-3437598#0"
+   ],
+   "rerank_ms": 9.386082994751632,
+   "reader_ms": 71.64637499954551,
+   "id": "geo-1282588-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Diego Garcia?",
+   "refs": [
+    "IOT"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-1282588"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7631249999999454,
+   "retrieve_ms": 1.0859589965548366,
+   "total_ms": 78.2082090008771,
+   "ids": [
+    "geo-1282588#0",
+    "geo-3576468#0",
+    "geo-241170#0"
+   ],
+   "rerank_ms": 8.20650000241585,
+   "reader_ms": 68.91575000190642,
+   "id": "geo-1282588-missing",
+   "question": "How many airports are there in British Indian Ocean Territory?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-1282588"
+  },
+  {
+   "answer": "Zagreb",
+   "margin": 14.6768,
+   "citations": [
+    "geo-3202326#0"
+   ],
+   "search_ms": 0.8588749999998981,
+   "retrieve_ms": 1.223041006596759,
+   "total_ms": 75.54870800231583,
+   "ids": [
+    "geo-3202326#0",
+    "geo-3190538#0",
+    "geo-3057568#0"
+   ],
+   "rerank_ms": 10.883416995056905,
+   "reader_ms": 63.44225000066217,
+   "id": "geo-3202326-direct",
+   "question": "What is the capital of Croatia?",
+   "refs": [
+    "Zagreb"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3202326"
+  },
+  {
+   "answer": "EUR",
+   "margin": 10.1606,
+   "citations": [
+    "geo-3202326#0"
+   ],
+   "search_ms": 0.7448749999998654,
+   "retrieve_ms": 0.9995000000344589,
+   "total_ms": 60.11824999586679,
+   "ids": [
+    "geo-3202326#0",
+    "geo-798549#0",
+    "geo-3190538#0"
+   ],
+   "rerank_ms": 8.79887500195764,
+   "reader_ms": 50.31987499387469,
+   "id": "geo-3202326-paraphrase",
+   "question": "Which currency code should a payment form use for Croatia?",
+   "refs": [
+    "EUR"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3202326"
+  },
+  {
+   "answer": "",
+   "margin": -6.1033,
+   "citations": [],
+   "search_ms": 0.7265419999998812,
+   "retrieve_ms": 1.0384170018369332,
+   "total_ms": 68.90591699630022,
+   "ids": [
+    "geo-3202326#0",
+    "geo-798549#0",
+    "geo-3190538#0"
+   ],
+   "rerank_ms": 7.008165994193405,
+   "reader_ms": 60.85933400026988,
+   "id": "geo-3202326-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Zagreb?",
+   "refs": [
+    "HRV"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-3202326"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7022080000001552,
+   "retrieve_ms": 0.9527910005999729,
+   "total_ms": 62.9378750018077,
+   "ids": [
+    "geo-3202326#0",
+    "geo-8505033#0",
+    "geo-3190538#0"
+   ],
+   "rerank_ms": 8.283292001578957,
+   "reader_ms": 53.70179199962877,
+   "id": "geo-3202326-missing",
+   "question": "How many airports are there in Croatia?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3202326"
+  },
+  {
+   "answer": "Majuro",
+   "margin": 16.0453,
+   "citations": [
+    "geo-2080185#0"
+   ],
+   "search_ms": 0.7261669999998048,
+   "retrieve_ms": 0.992832996416837,
+   "total_ms": 75.05887499428354,
+   "ids": [
+    "geo-2080185#0",
+    "geo-2103350#0",
+    "geo-4041468#0"
+   ],
+   "rerank_ms": 9.886957996059209,
+   "reader_ms": 64.1790840018075,
+   "id": "geo-2080185-direct",
+   "question": "What is the capital of Marshall Islands?",
+   "refs": [
+    "Majuro"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-2080185"
+  },
+  {
+   "answer": "USD",
+   "margin": 13.6047,
+   "citations": [
+    "geo-2080185#0",
+    "geo-4041468#0"
+   ],
+   "search_ms": 1.1233750000001237,
+   "retrieve_ms": 1.523667000583373,
+   "total_ms": 92.05783400102518,
+   "ids": [
+    "geo-2080185#0",
+    "geo-4041468#0",
+    "geo-2103350#0"
+   ],
+   "rerank_ms": 15.105792001122609,
+   "reader_ms": 75.4283749993192,
+   "id": "geo-2080185-paraphrase",
+   "question": "Which currency code should a payment form use for Marshall Islands?",
+   "refs": [
+    "USD"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-2080185"
+  },
+  {
+   "answer": "MHL",
+   "margin": 16.5696,
+   "citations": [
+    "geo-2080185#0"
+   ],
+   "search_ms": 0.7862079999995331,
+   "retrieve_ms": 1.1262080079177395,
+   "total_ms": 85.32383300189395,
+   "ids": [
+    "geo-2080185#0",
+    "geo-3437598#0",
+    "geo-7626836#0"
+   ],
+   "rerank_ms": 11.512458993820474,
+   "reader_ms": 72.68516600015573,
+   "id": "geo-2080185-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Majuro?",
+   "refs": [
+    "MHL"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-2080185"
+  },
+  {
+   "answer": "",
+   "margin": -7.6909,
+   "citations": [],
+   "search_ms": 0.7563329999993584,
+   "retrieve_ms": 1.0857909946935251,
+   "total_ms": 71.188957997947,
+   "ids": [
+    "geo-2080185#0",
+    "geo-4041468#0",
+    "geo-3474415#0"
+   ],
+   "rerank_ms": 10.332709003705531,
+   "reader_ms": 59.77045799954794,
+   "id": "geo-2080185-missing",
+   "question": "How many airports are there in Marshall Islands?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-2080185"
+  },
+  {
+   "answer": "Nassau",
+   "margin": 13.1045,
+   "citations": [
+    "geo-3572887#0"
+   ],
+   "search_ms": 0.7537499999998545,
+   "retrieve_ms": 1.0539169888943434,
+   "total_ms": 58.55962498753797,
+   "ids": [
+    "geo-3572887#0",
+    "geo-2275384#0",
+    "geo-2363686#0"
+   ],
+   "rerank_ms": 7.584167004097253,
+   "reader_ms": 49.921540994546376,
+   "id": "geo-3572887-direct",
+   "question": "What is the capital of Bahamas?",
+   "refs": [
+    "Nassau"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3572887"
+  },
+  {
+   "answer": "BSD",
+   "margin": 12.8822,
+   "citations": [
+    "geo-3572887#0"
+   ],
+   "search_ms": 0.7475420000000668,
+   "retrieve_ms": 1.000832999125123,
+   "total_ms": 62.19883300946094,
+   "ids": [
+    "geo-3572887#0",
+    "geo-2363686#0",
+    "geo-7626836#0"
+   ],
+   "rerank_ms": 7.875374998548068,
+   "reader_ms": 53.32262501178775,
+   "id": "geo-3572887-paraphrase",
+   "question": "Which currency code should a payment form use for Bahamas?",
+   "refs": [
+    "BSD"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3572887"
+  },
+  {
+   "answer": "",
+   "margin": -2.9892,
+   "citations": [],
+   "search_ms": 0.7551249999996799,
+   "retrieve_ms": 1.1491670011309907,
+   "total_ms": 66.02825000300072,
+   "ids": [
+    "geo-3572887#0",
+    "geo-2629691#0",
+    "geo-6251999#0"
+   ],
+   "rerank_ms": 8.472250003251247,
+   "reader_ms": 56.40683299861848,
+   "id": "geo-3572887-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Nassau?",
+   "refs": [
+    "BHS"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-3572887"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.8440419999997175,
+   "retrieve_ms": 1.1186670017195866,
+   "total_ms": 66.36504200287163,
+   "ids": [
+    "geo-3572887#0",
+    "geo-298795#0",
+    "geo-2080185#0"
+   ],
+   "rerank_ms": 7.435374995111488,
+   "reader_ms": 57.81100000604056,
+   "id": "geo-3572887-missing",
+   "question": "How many airports are there in Bahamas?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3572887"
+  },
+  {
+   "answer": "Bratislava",
+   "margin": 14.5439,
+   "citations": [
+    "geo-3057568#0"
+   ],
+   "search_ms": 0.710624999999709,
+   "retrieve_ms": 0.9817499958444387,
+   "total_ms": 58.88599999889266,
+   "ids": [
+    "geo-3057568#0",
+    "geo-3190538#0",
+    "geo-719819#0"
+   ],
+   "rerank_ms": 6.912583005032502,
+   "reader_ms": 50.99166699801572,
+   "id": "geo-3057568-direct",
+   "question": "What is the capital of Slovakia?",
+   "refs": [
+    "Bratislava"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3057568"
+  },
+  {
+   "answer": "EUR",
+   "margin": 9.7377,
+   "citations": [
+    "geo-3057568#0"
+   ],
+   "search_ms": 0.9184590000004391,
+   "retrieve_ms": 1.2003749870928004,
+   "total_ms": 65.96520799212158,
+   "ids": [
+    "geo-3057568#0",
+    "geo-719819#0",
+    "geo-3190538#0"
+   ],
+   "rerank_ms": 7.423583010677248,
+   "reader_ms": 57.34124999435153,
+   "id": "geo-3057568-paraphrase",
+   "question": "Which currency code should a payment form use for Slovakia?",
+   "refs": [
+    "EUR"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3057568"
+  },
+  {
+   "answer": "SVK",
+   "margin": 2.7583,
+   "citations": [
+    "geo-3057568#0"
+   ],
+   "search_ms": 0.7627910000001066,
+   "retrieve_ms": 1.0868749959627166,
+   "total_ms": 74.47166700148955,
+   "ids": [
+    "geo-3057568#0",
+    "geo-3190538#0",
+    "geo-798549#0"
+   ],
+   "rerank_ms": 7.713583996519446,
+   "reader_ms": 65.67120800900739,
+   "id": "geo-3057568-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Bratislava?",
+   "refs": [
+    "SVK"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3057568"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7251249999999345,
+   "retrieve_ms": 0.9896660048980266,
+   "total_ms": 65.66012500843499,
+   "ids": [
+    "geo-3057568#0",
+    "geo-8505033#0",
+    "geo-3190538#0"
+   ],
+   "rerank_ms": 7.85604199336376,
+   "reader_ms": 56.8144170101732,
+   "id": "geo-3057568-missing",
+   "question": "How many airports are there in Slovakia?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3057568"
+  },
+  {
+   "answer": "Ljubljana",
+   "margin": 14.9291,
+   "citations": [
+    "geo-3190538#0"
+   ],
+   "search_ms": 0.7427080000006754,
+   "retrieve_ms": 1.0211250046268106,
+   "total_ms": 59.35816699638963,
+   "ids": [
+    "geo-3190538#0",
+    "geo-3202326#0",
+    "geo-3057568#0"
+   ],
+   "rerank_ms": 6.467874991358258,
+   "reader_ms": 51.86916700040456,
+   "id": "geo-3190538-direct",
+   "question": "What is the capital of Slovenia?",
+   "refs": [
+    "Ljubljana"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3190538"
+  },
+  {
+   "answer": "EUR",
+   "margin": 10.3096,
+   "citations": [
+    "geo-3190538#0"
+   ],
+   "search_ms": 0.783292000000074,
+   "retrieve_ms": 1.0804589983308688,
+   "total_ms": 61.0374590032734,
+   "ids": [
+    "geo-3190538#0",
+    "geo-798549#0",
+    "geo-3202326#0"
+   ],
+   "rerank_ms": 7.139458000892773,
+   "reader_ms": 52.817542004049756,
+   "id": "geo-3190538-paraphrase",
+   "question": "Which currency code should a payment form use for Slovenia?",
+   "refs": [
+    "EUR"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3190538"
+  },
+  {
+   "answer": "SVN",
+   "margin": 9.2713,
+   "citations": [
+    "geo-3190538#0"
+   ],
+   "search_ms": 0.7504170000001977,
+   "retrieve_ms": 1.0745000035967678,
+   "total_ms": 79.57620899833273,
+   "ids": [
+    "geo-3190538#0",
+    "geo-3202326#0",
+    "geo-798549#0"
+   ],
+   "rerank_ms": 7.4650000024121255,
+   "reader_ms": 71.03670899232384,
+   "id": "geo-3190538-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Ljubljana?",
+   "refs": [
+    "SVN"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3190538"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7285409999994954,
+   "retrieve_ms": 1.0158329969272017,
+   "total_ms": 83.04958300141152,
+   "ids": [
+    "geo-3190538#0",
+    "geo-8505033#0",
+    "geo-3202326#0"
+   ],
+   "rerank_ms": 8.489833999192342,
+   "reader_ms": 73.54391600529198,
+   "id": "geo-3190538-missing",
+   "question": "How many airports are there in Slovenia?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3190538"
+  },
+  {
+   "answer": "Kyiv",
+   "margin": 13.7867,
+   "citations": [
+    "geo-690791#0"
+   ],
+   "search_ms": 0.714999999999236,
+   "retrieve_ms": 0.9548329981043935,
+   "total_ms": 57.53545799234416,
+   "ids": [
+    "geo-690791#0",
+    "geo-3057568#0",
+    "geo-3190538#0"
+   ],
+   "rerank_ms": 6.136916999821551,
+   "reader_ms": 50.44370799441822,
+   "id": "geo-690791-direct",
+   "question": "What is the capital of Ukraine?",
+   "refs": [
+    "Kyiv"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-690791"
+  },
+  {
+   "answer": "UAH",
+   "margin": 10.2271,
+   "citations": [
+    "geo-690791#0"
+   ],
+   "search_ms": 0.7730410000003758,
+   "retrieve_ms": 1.0367500071879476,
+   "total_ms": 59.121625003172085,
+   "ids": [
+    "geo-690791#0",
+    "geo-3057568#0",
+    "geo-798549#0"
+   ],
+   "rerank_ms": 6.8161669914843515,
+   "reader_ms": 51.268708004499786,
+   "id": "geo-690791-paraphrase",
+   "question": "Which currency code should a payment form use for Ukraine?",
+   "refs": [
+    "UAH"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-690791"
+  },
+  {
+   "answer": "UKR",
+   "margin": 11.131,
+   "citations": [
+    "geo-690791#0"
+   ],
+   "search_ms": 0.765625,
+   "retrieve_ms": 1.0284580057486892,
+   "total_ms": 63.07158300478477,
+   "ids": [
+    "geo-690791#0",
+    "geo-798549#0",
+    "geo-3057568#0"
+   ],
+   "rerank_ms": 7.194250007160008,
+   "reader_ms": 54.84887499187607,
+   "id": "geo-690791-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Kyiv?",
+   "refs": [
+    "UKR"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-690791"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7160000000003492,
+   "retrieve_ms": 0.9477919957134873,
+   "total_ms": 66.60125000053085,
+   "ids": [
+    "geo-690791#0",
+    "geo-8505033#0",
+    "geo-2629691#0"
+   ],
+   "rerank_ms": 10.852042003534734,
+   "reader_ms": 54.80141600128263,
+   "id": "geo-690791-missing",
+   "question": "How many airports are there in Ukraine?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-690791"
+  },
+  {
+   "answer": "Budapest",
+   "margin": 14.066,
+   "citations": [
+    "geo-719819#0"
+   ],
+   "search_ms": 0.7132089999995515,
+   "retrieve_ms": 0.9652500011725351,
+   "total_ms": 57.67170801118482,
+   "ids": [
+    "geo-719819#0",
+    "geo-3057568#0",
+    "geo-3202326#0"
+   ],
+   "rerank_ms": 6.271375008509494,
+   "reader_ms": 50.43508300150279,
+   "id": "geo-719819-direct",
+   "question": "What is the capital of Hungary?",
+   "refs": [
+    "Budapest"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-719819"
+  },
+  {
+   "answer": "HUF",
+   "margin": 12.1529,
+   "citations": [
+    "geo-719819#0"
+   ],
+   "search_ms": 0.7386669999996229,
+   "retrieve_ms": 0.9571249975124374,
+   "total_ms": 59.67416599742137,
+   "ids": [
+    "geo-719819#0",
+    "geo-3057568#0",
+    "geo-798549#0"
+   ],
+   "rerank_ms": 7.578958000522107,
+   "reader_ms": 51.138082999386825,
+   "id": "geo-719819-paraphrase",
+   "question": "Which currency code should a payment form use for Hungary?",
+   "refs": [
+    "HUF"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-719819"
+  },
+  {
+   "answer": "HUN",
+   "margin": 11.4802,
+   "citations": [
+    "geo-719819#0"
+   ],
+   "search_ms": 0.7537499999998545,
+   "retrieve_ms": 0.9920419979607686,
+   "total_ms": 59.947250003460795,
+   "ids": [
+    "geo-719819#0",
+    "geo-3057568#0",
+    "geo-3202326#0"
+   ],
+   "rerank_ms": 7.05283299612347,
+   "reader_ms": 51.902375009376556,
+   "id": "geo-719819-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Budapest?",
+   "refs": [
+    "HUN"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-719819"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7182499999998981,
+   "retrieve_ms": 0.9397910034749657,
+   "total_ms": 60.114874999271706,
+   "ids": [
+    "geo-719819#0",
+    "geo-3057568#0",
+    "geo-798544#0"
+   ],
+   "rerank_ms": 6.635625002672896,
+   "reader_ms": 52.539458993123844,
+   "id": "geo-719819-missing",
+   "question": "How many airports are there in Hungary?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-719819"
+  },
+  {
+   "answer": "Saipan",
+   "margin": 15.7715,
+   "citations": [
+    "geo-4041468#0"
+   ],
+   "search_ms": 0.7345829999994749,
+   "retrieve_ms": 1.0214579961029813,
+   "total_ms": 68.681499993545,
+   "ids": [
+    "geo-4041468#0",
+    "geo-2103350#0",
+    "geo-2080185#0"
+   ],
+   "rerank_ms": 9.939833005773835,
+   "reader_ms": 57.72020899166819,
+   "id": "geo-4041468-direct",
+   "question": "What is the capital of Northern Mariana Islands?",
+   "refs": [
+    "Saipan"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-4041468"
+  },
+  {
+   "answer": "USD",
+   "margin": 13.8406,
+   "citations": [
+    "geo-4041468#0",
+    "geo-2080185#0"
+   ],
+   "search_ms": 0.7897089999996751,
+   "retrieve_ms": 1.0725000029196963,
+   "total_ms": 72.06208400020842,
+   "ids": [
+    "geo-4041468#0",
+    "geo-2103350#0",
+    "geo-2080185#0"
+   ],
+   "rerank_ms": 8.079249993897974,
+   "reader_ms": 62.910334003390744,
+   "id": "geo-4041468-paraphrase",
+   "question": "Which currency code should a payment form use for Northern Mariana Islands?",
+   "refs": [
+    "USD"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-4041468"
+  },
+  {
+   "answer": "",
+   "margin": -3.4869,
+   "citations": [],
+   "search_ms": 0.7645840000004682,
+   "retrieve_ms": 1.053083993610926,
+   "total_ms": 68.68208399100695,
+   "ids": [
+    "geo-4041468#0",
+    "geo-7626836#0",
+    "geo-2245662#0"
+   ],
+   "rerank_ms": 8.863875002134591,
+   "reader_ms": 58.76512499526143,
+   "id": "geo-4041468-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Saipan?",
+   "refs": [
+    "MNP"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-4041468"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7282499999992069,
+   "retrieve_ms": 0.977624993538484,
+   "total_ms": 65.58708299417049,
+   "ids": [
+    "geo-4041468#0",
+    "geo-2080185#0",
+    "geo-2103350#0"
+   ],
+   "rerank_ms": 9.657791000790894,
+   "reader_ms": 54.95166699984111,
+   "id": "geo-4041468-missing",
+   "question": "How many airports are there in Northern Mariana Islands?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-4041468"
+  },
+  {
+   "answer": "Windhoek",
+   "margin": 12.9092,
+   "citations": [
+    "geo-3355338#0"
+   ],
+   "search_ms": 0.7126250000001164,
+   "retrieve_ms": 0.9836249955696985,
+   "total_ms": 65.14024999341927,
+   "ids": [
+    "geo-3355338#0",
+    "geo-2400553#0",
+    "geo-2245662#0"
+   ],
+   "rerank_ms": 7.915207999758422,
+   "reader_ms": 56.241416998091154,
+   "id": "geo-3355338-direct",
+   "question": "What is the capital of Namibia?",
+   "refs": [
+    "Windhoek"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3355338"
+  },
+  {
+   "answer": "",
+   "margin": -4.6493,
+   "citations": [],
+   "search_ms": 0.7653749999999491,
+   "retrieve_ms": 1.056874985806644,
+   "total_ms": 67.35795798886102,
+   "ids": [
+    "geo-3355338#0",
+    "geo-878675#0",
+    "geo-2363686#0"
+   ],
+   "rerank_ms": 9.869375004200265,
+   "reader_ms": 56.43170799885411,
+   "id": "geo-3355338-paraphrase",
+   "question": "Which currency code should a payment form use for Namibia?",
+   "refs": [
+    "NAD"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-3355338"
+  },
+  {
+   "answer": "",
+   "margin": -5.4581,
+   "citations": [],
+   "search_ms": 0.7473339999996824,
+   "retrieve_ms": 1.0622080008033663,
+   "total_ms": 74.12254100199789,
+   "ids": [
+    "geo-3355338#0",
+    "geo-1655842#0",
+    "geo-2629691#0"
+   ],
+   "rerank_ms": 8.130166999762878,
+   "reader_ms": 64.93016600143164,
+   "id": "geo-3355338-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Windhoek?",
+   "refs": [
+    "NAM"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-3355338"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7414579999995112,
+   "retrieve_ms": 1.0097500053234398,
+   "total_ms": 63.29350000305567,
+   "ids": [
+    "geo-3355338#0",
+    "geo-7626836#0",
+    "geo-3577279#0"
+   ],
+   "rerank_ms": 7.446249990607612,
+   "reader_ms": 54.83750000712462,
+   "id": "geo-3355338-missing",
+   "question": "How many airports are there in Namibia?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3355338"
+  },
+  {
+   "answer": "Harare",
+   "margin": 14.4481,
+   "citations": [
+    "geo-878675#0"
+   ],
+   "search_ms": 0.7171669999997903,
+   "retrieve_ms": 0.9790839976631105,
+   "total_ms": 60.27854199055582,
+   "ids": [
+    "geo-878675#0",
+    "geo-2275384#0",
+    "geo-2400553#0"
+   ],
+   "rerank_ms": 7.266625005286187,
+   "reader_ms": 52.032832987606525,
+   "id": "geo-878675-direct",
+   "question": "What is the capital of Zimbabwe?",
+   "refs": [
+    "Harare"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-878675"
+  },
+  {
+   "answer": "ZWG",
+   "margin": 8.1534,
+   "citations": [
+    "geo-878675#0"
+   ],
+   "search_ms": 0.7560409999996409,
+   "retrieve_ms": 1.04750000173226,
+   "total_ms": 64.47054201271385,
+   "ids": [
+    "geo-878675#0",
+    "geo-2275384#0",
+    "geo-3437598#0"
+   ],
+   "rerank_ms": 8.219834009651095,
+   "reader_ms": 55.203208001330495,
+   "id": "geo-878675-paraphrase",
+   "question": "Which currency code should a payment form use for Zimbabwe?",
+   "refs": [
+    "ZWG"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-878675"
+  },
+  {
+   "answer": "",
+   "margin": -8.0842,
+   "citations": [],
+   "search_ms": 0.7433750000000146,
+   "retrieve_ms": 1.0275829990860075,
+   "total_ms": 63.745125007699244,
+   "ids": [
+    "geo-878675#0",
+    "geo-3202326#0",
+    "geo-2264397#0"
+   ],
+   "rerank_ms": 8.280292007839307,
+   "reader_ms": 54.43725000077393,
+   "id": "geo-878675-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Harare?",
+   "refs": [
+    "ZWE"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-878675"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7063749999997526,
+   "retrieve_ms": 0.9436670079594478,
+   "total_ms": 64.27504200837575,
+   "ids": [
+    "geo-878675#0",
+    "geo-366755#0",
+    "geo-3355338#0"
+   ],
+   "rerank_ms": 7.299666001927108,
+   "reader_ms": 56.031708998489194,
+   "id": "geo-878675-missing",
+   "question": "How many airports are there in Zimbabwe?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-878675"
+  },
+  {
+   "answer": "Oslo",
+   "margin": 13.0768,
+   "citations": [
+    "geo-3144096#0"
+   ],
+   "search_ms": 0.714708999999857,
+   "retrieve_ms": 1.0078749910462648,
+   "total_ms": 62.712374987313524,
+   "ids": [
+    "geo-3144096#0",
+    "geo-1655842#0",
+    "geo-2629691#0"
+   ],
+   "rerank_ms": 6.9869160070084035,
+   "reader_ms": 54.717583989258856,
+   "id": "geo-3144096-direct",
+   "question": "What is the capital of Norway?",
+   "refs": [
+    "Oslo"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3144096"
+  },
+  {
+   "answer": "NOK",
+   "margin": 9.9493,
+   "citations": [
+    "geo-3144096#0"
+   ],
+   "search_ms": 0.8345829999998386,
+   "retrieve_ms": 1.1253749980824068,
+   "total_ms": 65.02975001058076,
+   "ids": [
+    "geo-3144096#0",
+    "geo-2264397#0",
+    "geo-2629691#0"
+   ],
+   "rerank_ms": 7.745292008621618,
+   "reader_ms": 56.15908300387673,
+   "id": "geo-3144096-paraphrase",
+   "question": "Which currency code should a payment form use for Norway?",
+   "refs": [
+    "NOK"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3144096"
+  },
+  {
+   "answer": "NOR",
+   "margin": 3.3466,
+   "citations": [
+    "geo-3144096#0"
+   ],
+   "search_ms": 0.8022080000000642,
+   "retrieve_ms": 1.1647919891402125,
+   "total_ms": 66.4835839997977,
+   "ids": [
+    "geo-3144096#0",
+    "geo-2629691#0",
+    "geo-2264397#0"
+   ],
+   "rerank_ms": 7.779624997056089,
+   "reader_ms": 57.5391670136014,
+   "id": "geo-3144096-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Oslo?",
+   "refs": [
+    "NOR"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3144096"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7267919999994774,
+   "retrieve_ms": 0.989583000773564,
+   "total_ms": 62.40662500204053,
+   "ids": [
+    "geo-3144096#0",
+    "geo-2629691#0",
+    "geo-2264397#0"
+   ],
+   "rerank_ms": 9.495958001934923,
+   "reader_ms": 51.92108399933204,
+   "id": "geo-3144096-missing",
+   "question": "How many airports are there in Norway?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3144096"
+  },
+  {
+   "answer": "Dhaka",
+   "margin": 14.0121,
+   "citations": [
+    "geo-1210997#0"
+   ],
+   "search_ms": 0.7241670000003069,
+   "retrieve_ms": 1.0145830019610003,
+   "total_ms": 59.468749997904524,
+   "ids": [
+    "geo-1210997#0",
+    "geo-298795#0",
+    "geo-2275384#0"
+   ],
+   "rerank_ms": 6.978332996368408,
+   "reader_ms": 51.475833999575116,
+   "id": "geo-1210997-direct",
+   "question": "What is the capital of Bangladesh?",
+   "refs": [
+    "Dhaka"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-1210997"
+  },
+  {
+   "answer": "BDT",
+   "margin": 10.3579,
+   "citations": [
+    "geo-1210997#0"
+   ],
+   "search_ms": 0.7487909999999829,
+   "retrieve_ms": 1.0095829929923639,
+   "total_ms": 60.169499993207864,
+   "ids": [
+    "geo-1210997#0",
+    "geo-878675#0",
+    "geo-2363686#0"
+   ],
+   "rerank_ms": 7.523334003053606,
+   "reader_ms": 51.636582997161895,
+   "id": "geo-1210997-paraphrase",
+   "question": "Which currency code should a payment form use for Bangladesh?",
+   "refs": [
+    "BDT"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-1210997"
+  },
+  {
+   "answer": "BGD",
+   "margin": 9.1274,
+   "citations": [
+    "geo-1210997#0"
+   ],
+   "search_ms": 0.817124999999578,
+   "retrieve_ms": 1.118749991292134,
+   "total_ms": 65.77379099326208,
+   "ids": [
+    "geo-1210997#0",
+    "geo-798549#0",
+    "geo-7626836#0"
+   ],
+   "rerank_ms": 8.908333009458147,
+   "reader_ms": 55.7467079925118,
+   "id": "geo-1210997-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Dhaka?",
+   "refs": [
+    "BGD"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-1210997"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7129160000004049,
+   "retrieve_ms": 0.9658329945523292,
+   "total_ms": 60.432832993683405,
+   "ids": [
+    "geo-1210997#0",
+    "geo-2103350#0",
+    "geo-2363686#0"
+   ],
+   "rerank_ms": 7.8680839942535385,
+   "reader_ms": 51.59891600487754,
+   "id": "geo-1210997-missing",
+   "question": "How many airports are there in Bangladesh?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-1210997"
+  },
+  {
+   "answer": "Pyongyang",
+   "margin": 13.4543,
+   "citations": [
+    "geo-1873107#0"
+   ],
+   "search_ms": 0.7269580000011047,
+   "retrieve_ms": 1.006915990728885,
+   "total_ms": 60.84170799294952,
+   "ids": [
+    "geo-1873107#0",
+    "geo-3355338#0",
+    "geo-1655842#0"
+   ],
+   "rerank_ms": 8.404167005210184,
+   "reader_ms": 51.430624997010455,
+   "id": "geo-1873107-direct",
+   "question": "What is the capital of North Korea?",
+   "refs": [
+    "Pyongyang"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-1873107"
+  },
+  {
+   "answer": "KPW",
+   "margin": 13.9926,
+   "citations": [
+    "geo-1873107#0"
+   ],
+   "search_ms": 0.7628750000003492,
+   "retrieve_ms": 1.0244170116493478,
+   "total_ms": 60.83000000216998,
+   "ids": [
+    "geo-1873107#0",
+    "geo-2363686#0",
+    "geo-1655842#0"
+   ],
+   "rerank_ms": 7.804124994436279,
+   "reader_ms": 52.001457996084355,
+   "id": "geo-1873107-paraphrase",
+   "question": "Which currency code should a payment form use for North Korea?",
+   "refs": [
+    "KPW"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-1873107"
+  },
+  {
+   "answer": "PRK",
+   "margin": 16.1673,
+   "citations": [
+    "geo-1873107#0"
+   ],
+   "search_ms": 0.7411670000001322,
+   "retrieve_ms": 0.9807909955270588,
+   "total_ms": 72.98733299830928,
+   "ids": [
+    "geo-1873107#0",
+    "geo-3437598#0",
+    "geo-7626836#0"
+   ],
+   "rerank_ms": 8.770000000367872,
+   "reader_ms": 63.23654200241435,
+   "id": "geo-1873107-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Pyongyang?",
+   "refs": [
+    "PRK"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-1873107"
+  },
+  {
+   "answer": "",
+   "margin": -8.83,
+   "citations": [],
+   "search_ms": 0.747083999998722,
+   "retrieve_ms": 0.9955409914255142,
+   "total_ms": 61.787957994965836,
+   "ids": [
+    "geo-1873107#0",
+    "geo-3355338#0",
+    "geo-102358#0"
+   ],
+   "rerank_ms": 7.324375008465722,
+   "reader_ms": 53.4680419950746,
+   "id": "geo-1873107-missing",
+   "question": "How many airports are there in North Korea?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-1873107"
+  },
+  {
+   "answer": "Lima",
+   "margin": 12.4788,
+   "citations": [
+    "geo-3932488#0"
+   ],
+   "search_ms": 1.3449580000014976,
+   "retrieve_ms": 2.0429159922059625,
+   "total_ms": 142.86420799908228,
+   "ids": [
+    "geo-3932488#0",
+    "geo-2245662#0",
+    "geo-3437598#0"
+   ],
+   "rerank_ms": 13.48774999496527,
+   "reader_ms": 127.33354201191105,
+   "id": "geo-3932488-direct",
+   "question": "What is the capital of Peru?",
+   "refs": [
+    "Lima"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3932488"
+  },
+  {
+   "answer": "PEN",
+   "margin": 14.1458,
+   "citations": [
+    "geo-3932488#0"
+   ],
+   "search_ms": 0.7702920000010636,
+   "retrieve_ms": 1.062542010913603,
+   "total_ms": 67.40250000439119,
+   "ids": [
+    "geo-3932488#0",
+    "geo-3658394#0",
+    "geo-3437598#0"
+   ],
+   "rerank_ms": 8.329499993124045,
+   "reader_ms": 58.01045800035354,
+   "id": "geo-3932488-paraphrase",
+   "question": "Which currency code should a payment form use for Peru?",
+   "refs": [
+    "PEN"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3932488"
+  },
+  {
+   "answer": "PER",
+   "margin": 3.8321,
+   "citations": [
+    "geo-3932488#0"
+   ],
+   "search_ms": 0.7902919999996811,
+   "retrieve_ms": 1.1080830008722842,
+   "total_ms": 66.8165829993086,
+   "ids": [
+    "geo-3932488#0",
+    "geo-798549#0",
+    "geo-2264397#0"
+   ],
+   "rerank_ms": 8.680625003762543,
+   "reader_ms": 57.027874994673766,
+   "id": "geo-3932488-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Lima?",
+   "refs": [
+    "PER"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3932488"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7183330000007118,
+   "retrieve_ms": 1.033541004289873,
+   "total_ms": 64.1358749999199,
+   "ids": [
+    "geo-3932488#0",
+    "geo-3577279#0",
+    "geo-3658394#0"
+   ],
+   "rerank_ms": 7.392958999844268,
+   "reader_ms": 55.709374995785765,
+   "id": "geo-3932488-missing",
+   "question": "How many airports are there in Peru?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3932488"
+  },
+  {
+   "answer": "Sarajevo",
+   "margin": 14.4335,
+   "citations": [
+    "geo-3277605#0"
+   ],
+   "search_ms": 0.8561659999995754,
+   "retrieve_ms": 1.1590000067371875,
+   "total_ms": 78.38187500601634,
+   "ids": [
+    "geo-3277605#0",
+    "geo-3202326#0",
+    "geo-3190538#0"
+   ],
+   "rerank_ms": 7.751041994197294,
+   "reader_ms": 69.47183300508186,
+   "id": "geo-3277605-direct",
+   "question": "What is the capital of Bosnia and Herzegovina?",
+   "refs": [
+    "Sarajevo"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3277605"
+  },
+  {
+   "answer": "",
+   "margin": -0.7834,
+   "citations": [],
+   "search_ms": 0.780957999999373,
+   "retrieve_ms": 1.0926249960903078,
+   "total_ms": 72.47025000106078,
+   "ids": [
+    "geo-3277605#0",
+    "geo-3202326#0",
+    "geo-798549#0"
+   ],
+   "rerank_ms": 8.71404200734105,
+   "reader_ms": 62.66358299762942,
+   "id": "geo-3277605-paraphrase",
+   "question": "Which currency code should a payment form use for Bosnia and Herzegovina?",
+   "refs": [
+    "BAM"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-3277605"
+  },
+  {
+   "answer": "",
+   "margin": -7.5374,
+   "citations": [],
+   "search_ms": 0.8606249999993452,
+   "retrieve_ms": 1.1732920102076605,
+   "total_ms": 74.32300000800751,
+   "ids": [
+    "geo-3277605#0",
+    "geo-3202326#0",
+    "geo-798549#0"
+   ],
+   "rerank_ms": 8.305666997330263,
+   "reader_ms": 64.84404100046959,
+   "id": "geo-3277605-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Sarajevo?",
+   "refs": [
+    "BIH"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-3277605"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7393339999998716,
+   "retrieve_ms": 1.0454159928485751,
+   "total_ms": 76.56270799634513,
+   "ids": [
+    "geo-3277605#0",
+    "geo-8505033#0",
+    "geo-3202326#0"
+   ],
+   "rerank_ms": 7.265500011271797,
+   "reader_ms": 68.25179199222475,
+   "id": "geo-3277605-missing",
+   "question": "How many airports are there in Bosnia and Herzegovina?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3277605"
+  },
+  {
+   "answer": "Caracas",
+   "margin": 13.0023,
+   "citations": [
+    "geo-3625428#0"
+   ],
+   "search_ms": 0.7146659999998519,
+   "retrieve_ms": 0.9866670006886125,
+   "total_ms": 66.82149998960085,
+   "ids": [
+    "geo-3625428#0",
+    "geo-3658394#0",
+    "geo-3437598#0"
+   ],
+   "rerank_ms": 7.524665998062119,
+   "reader_ms": 58.31016699085012,
+   "id": "geo-3625428-direct",
+   "question": "What is the capital of Venezuela?",
+   "refs": [
+    "Caracas"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3625428"
+  },
+  {
+   "answer": "VES",
+   "margin": 8.8634,
+   "citations": [
+    "geo-3625428#0"
+   ],
+   "search_ms": 0.7860000000000582,
+   "retrieve_ms": 1.0468330001458526,
+   "total_ms": 73.55279200419318,
+   "ids": [
+    "geo-3625428#0",
+    "geo-3658394#0",
+    "geo-3437598#0"
+   ],
+   "rerank_ms": 7.6168340019648895,
+   "reader_ms": 64.88912500208244,
+   "id": "geo-3625428-paraphrase",
+   "question": "Which currency code should a payment form use for Venezuela?",
+   "refs": [
+    "VES"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3625428"
+  },
+  {
+   "answer": "VEN",
+   "margin": 12.051,
+   "citations": [
+    "geo-3625428#0"
+   ],
+   "search_ms": 0.7490840000009484,
+   "retrieve_ms": 1.0642499983077869,
+   "total_ms": 80.74320798914414,
+   "ids": [
+    "geo-3625428#0",
+    "geo-3437598#0",
+    "geo-2264397#0"
+   ],
+   "rerank_ms": 13.045165993389674,
+   "reader_ms": 66.63379199744668,
+   "id": "geo-3625428-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Caracas?",
+   "refs": [
+    "VEN"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3625428"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7463339999994787,
+   "retrieve_ms": 1.0575000051176175,
+   "total_ms": 72.89825000043493,
+   "ids": [
+    "geo-3625428#0",
+    "geo-3658394#0",
+    "geo-3382998#0"
+   ],
+   "rerank_ms": 7.407166995108128,
+   "reader_ms": 64.43358300020918,
+   "id": "geo-3625428-missing",
+   "question": "How many airports are there in Venezuela?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3625428"
+  },
+  {
+   "answer": "Kuala Lumpur",
+   "margin": 13.7581,
+   "citations": [
+    "geo-1733045#0"
+   ],
+   "search_ms": 0.7241659999999683,
+   "retrieve_ms": 1.0128750000149012,
+   "total_ms": 66.65183400036767,
+   "ids": [
+    "geo-1733045#0",
+    "geo-1643084#0",
+    "geo-2264397#0"
+   ],
+   "rerank_ms": 8.266250006272458,
+   "reader_ms": 57.37270899408031,
+   "id": "geo-1733045-direct",
+   "question": "What is the capital of Malaysia?",
+   "refs": [
+    "Kuala Lumpur"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-1733045"
+  },
+  {
+   "answer": "MYR",
+   "margin": 14.3738,
+   "citations": [
+    "geo-1733045#0"
+   ],
+   "search_ms": 0.7574170000007143,
+   "retrieve_ms": 1.0213329951511696,
+   "total_ms": 102.86204199655913,
+   "ids": [
+    "geo-1733045#0",
+    "geo-1643084#0",
+    "geo-2264397#0"
+   ],
+   "rerank_ms": 8.681250008521602,
+   "reader_ms": 93.15945899288636,
+   "id": "geo-1733045-paraphrase",
+   "question": "Which currency code should a payment form use for Malaysia?",
+   "refs": [
+    "MYR"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-1733045"
+  },
+  {
+   "answer": "MYS",
+   "margin": 9.9209,
+   "citations": [
+    "geo-1733045#0"
+   ],
+   "search_ms": 0.7583329999997659,
+   "retrieve_ms": 1.0716249962570146,
+   "total_ms": 72.89483299246058,
+   "ids": [
+    "geo-1733045#0",
+    "geo-7626836#0",
+    "geo-2264397#0"
+   ],
+   "rerank_ms": 10.594124993076548,
+   "reader_ms": 61.229083003127016,
+   "id": "geo-1733045-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Kuala Lumpur?",
+   "refs": [
+    "MYS"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-1733045"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.8176250000014988,
+   "retrieve_ms": 1.1137080000480637,
+   "total_ms": 68.80533300864045,
+   "ids": [
+    "geo-1733045#0",
+    "geo-2372248#0",
+    "geo-1643084#0"
+   ],
+   "rerank_ms": 9.372166998218745,
+   "reader_ms": 58.31945801037364,
+   "id": "geo-1733045-missing",
+   "question": "How many airports are there in Malaysia?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-1733045"
+  },
+  {
+   "answer": "Victoria",
+   "margin": 14.2646,
+   "citations": [
+    "geo-241170#0"
+   ],
+   "search_ms": 0.7448749999985012,
+   "retrieve_ms": 1.0509999992791563,
+   "total_ms": 66.26474999939092,
+   "ids": [
+    "geo-241170#0",
+    "geo-2245662#0",
+    "geo-2400553#0"
+   ],
+   "rerank_ms": 7.252583003719337,
+   "reader_ms": 57.96116699639242,
+   "id": "geo-241170-direct",
+   "question": "What is the capital of Seychelles?",
+   "refs": [
+    "Victoria"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-241170"
+  },
+  {
+   "answer": "XOF",
+   "margin": 5.9943,
+   "citations": [
+    "geo-2245662#0"
+   ],
+   "search_ms": 0.7857079999994312,
+   "retrieve_ms": 1.0711670038290322,
+   "total_ms": 65.65412500640377,
+   "ids": [
+    "geo-241170#0",
+    "geo-2245662#0",
+    "geo-3572887#0"
+   ],
+   "rerank_ms": 7.477958002709784,
+   "reader_ms": 57.10499999986496,
+   "id": "geo-241170-paraphrase",
+   "question": "Which currency code should a payment form use for Seychelles?",
+   "refs": [
+    "SCR"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-241170"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7893330000006245,
+   "retrieve_ms": 1.111874997150153,
+   "total_ms": 76.65345800342038,
+   "ids": [
+    "geo-241170#0",
+    "geo-3573511#0",
+    "geo-7626836#0"
+   ],
+   "rerank_ms": 8.906291011953726,
+   "reader_ms": 66.6352919943165,
+   "id": "geo-241170-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Victoria?",
+   "refs": [
+    "SYC"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-241170"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7331250000006548,
+   "retrieve_ms": 1.0057500039692968,
+   "total_ms": 68.9208330004476,
+   "ids": [
+    "geo-241170#0",
+    "geo-2245662#0",
+    "geo-3576468#0"
+   ],
+   "rerank_ms": 8.761832999880426,
+   "reader_ms": 59.15324999659788,
+   "id": "geo-241170-missing",
+   "question": "How many airports are there in Seychelles?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-241170"
+  },
+  {
+   "answer": "Kuwait City",
+   "margin": 14.5647,
+   "citations": [
+    "geo-285570#0"
+   ],
+   "search_ms": 0.7059579999986454,
+   "retrieve_ms": 0.9664999961387366,
+   "total_ms": 61.31249999452848,
+   "ids": [
+    "geo-285570#0",
+    "geo-298795#0",
+    "geo-3573511#0"
+   ],
+   "rerank_ms": 8.432792004896328,
+   "reader_ms": 51.913207993493415,
+   "id": "geo-285570-direct",
+   "question": "What is the capital of Kuwait?",
+   "refs": [
+    "Kuwait City"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-285570"
+  },
+  {
+   "answer": "KWD",
+   "margin": 11.0457,
+   "citations": [
+    "geo-285570#0"
+   ],
+   "search_ms": 0.754624999999578,
+   "retrieve_ms": 0.9912079985952005,
+   "total_ms": 60.245333006605506,
+   "ids": [
+    "geo-285570#0",
+    "geo-3658394#0",
+    "geo-2363686#0"
+   ],
+   "rerank_ms": 7.1410420059692115,
+   "reader_ms": 52.113083002041094,
+   "id": "geo-285570-paraphrase",
+   "question": "Which currency code should a payment form use for Kuwait?",
+   "refs": [
+    "KWD"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-285570"
+  },
+  {
+   "answer": "KWT",
+   "margin": 5.3725,
+   "citations": [
+    "geo-285570#0"
+   ],
+   "search_ms": 0.7669159999986732,
+   "retrieve_ms": 1.069999998435378,
+   "total_ms": 63.46454200684093,
+   "ids": [
+    "geo-285570#0",
+    "geo-2245662#0",
+    "geo-6251999#0"
+   ],
+   "rerank_ms": 7.394875006866641,
+   "reader_ms": 54.99966700153891,
+   "id": "geo-285570-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Kuwait City?",
+   "refs": [
+    "KWT"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-285570"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7080409999998665,
+   "retrieve_ms": 0.9597919997759163,
+   "total_ms": 60.59120799181983,
+   "ids": [
+    "geo-285570#0",
+    "geo-289688#0",
+    "geo-102358#0"
+   ],
+   "rerank_ms": 7.370082996203564,
+   "reader_ms": 52.26133299584035,
+   "id": "geo-285570-missing",
+   "question": "How many airports are there in Kuwait?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-285570"
+  },
+  {
+   "answer": "Baku",
+   "margin": 13.4129,
+   "citations": [
+    "geo-587116#0"
+   ],
+   "search_ms": 0.7142500000009022,
+   "retrieve_ms": 0.9686660050647333,
+   "total_ms": 105.74962499958929,
+   "ids": [
+    "geo-587116#0",
+    "geo-798549#0",
+    "geo-690791#0"
+   ],
+   "rerank_ms": 6.31716700445395,
+   "reader_ms": 98.4637919900706,
+   "id": "geo-587116-direct",
+   "question": "What is the capital of Azerbaijan?",
+   "refs": [
+    "Baku"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-587116"
+  },
+  {
+   "answer": "AZN",
+   "margin": 8.2702,
+   "citations": [
+    "geo-587116#0"
+   ],
+   "search_ms": 0.9369580000002316,
+   "retrieve_ms": 1.2244579993421212,
+   "total_ms": 67.67000000400003,
+   "ids": [
+    "geo-587116#0",
+    "geo-798549#0",
+    "geo-2264397#0"
+   ],
+   "rerank_ms": 8.405334010603838,
+   "reader_ms": 58.04020799405407,
+   "id": "geo-587116-paraphrase",
+   "question": "Which currency code should a payment form use for Azerbaijan?",
+   "refs": [
+    "AZN"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-587116"
+  },
+  {
+   "answer": "AZE",
+   "margin": 2.855,
+   "citations": [
+    "geo-587116#0"
+   ],
+   "search_ms": 0.7598330000000715,
+   "retrieve_ms": 1.0593339975457639,
+   "total_ms": 64.5514999923762,
+   "ids": [
+    "geo-587116#0",
+    "geo-3202326#0",
+    "geo-690791#0"
+   ],
+   "rerank_ms": 7.447041003615595,
+   "reader_ms": 56.045124991214834,
+   "id": "geo-587116-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Baku?",
+   "refs": [
+    "AZE"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-587116"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.706624999998894,
+   "retrieve_ms": 0.9509579977020621,
+   "total_ms": 60.76212499465328,
+   "ids": [
+    "geo-587116#0",
+    "geo-2629691#0",
+    "geo-690791#0"
+   ],
+   "rerank_ms": 7.029083004454151,
+   "reader_ms": 52.782083992497064,
+   "id": "geo-587116-missing",
+   "question": "How many airports are there in Azerbaijan?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-587116"
+  },
+  {
+   "answer": "Jakarta",
+   "margin": 14.4753,
+   "citations": [
+    "geo-1643084#0"
+   ],
+   "search_ms": 0.714125000000422,
+   "retrieve_ms": 1.000874995952472,
+   "total_ms": 63.042041001608595,
+   "ids": [
+    "geo-1643084#0",
+    "geo-3202326#0",
+    "geo-298795#0"
+   ],
+   "rerank_ms": 7.620832999236882,
+   "reader_ms": 54.42033300641924,
+   "id": "geo-1643084-direct",
+   "question": "What is the capital of Indonesia?",
+   "refs": [
+    "Jakarta"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-1643084"
+  },
+  {
+   "answer": "IDR",
+   "margin": 13.1523,
+   "citations": [
+    "geo-1643084#0"
+   ],
+   "search_ms": 0.7691660000000411,
+   "retrieve_ms": 1.046208999468945,
+   "total_ms": 67.74112499260809,
+   "ids": [
+    "geo-1643084#0",
+    "geo-2264397#0",
+    "geo-1655842#0"
+   ],
+   "rerank_ms": 8.385166001971811,
+   "reader_ms": 58.30974999116734,
+   "id": "geo-1643084-paraphrase",
+   "question": "Which currency code should a payment form use for Indonesia?",
+   "refs": [
+    "IDR"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-1643084"
+  },
+  {
+   "answer": "",
+   "margin": -0.7176,
+   "citations": [],
+   "search_ms": 0.7528330000004644,
+   "retrieve_ms": 1.0321250010747463,
+   "total_ms": 70.84404199849814,
+   "ids": [
+    "geo-1643084#0",
+    "geo-7626836#0",
+    "geo-3202326#0"
+   ],
+   "rerank_ms": 10.11179199849721,
+   "reader_ms": 59.700124998926185,
+   "id": "geo-1643084-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Jakarta?",
+   "refs": [
+    "IDN"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-1643084"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7131669999998849,
+   "retrieve_ms": 0.9756249928614125,
+   "total_ms": 60.01629200181924,
+   "ids": [
+    "geo-1643084#0",
+    "geo-2103350#0",
+    "geo-3577279#0"
+   ],
+   "rerank_ms": 7.260500002303161,
+   "reader_ms": 51.780167006654665,
+   "id": "geo-1643084-missing",
+   "question": "How many airports are there in Indonesia?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-1643084"
+  },
+  {
+   "answer": "Longyearbyen",
+   "margin": 15.5167,
+   "citations": [
+    "geo-607072#0"
+   ],
+   "search_ms": 0.7284170000002632,
+   "retrieve_ms": 1.0007079981733114,
+   "total_ms": 69.0397909929743,
+   "ids": [
+    "geo-607072#0",
+    "geo-3057568#0",
+    "geo-798549#0"
+   ],
+   "rerank_ms": 10.546624995185994,
+   "reader_ms": 57.492457999615,
+   "id": "geo-607072-direct",
+   "question": "What is the capital of Svalbard and Jan Mayen?",
+   "refs": [
+    "Longyearbyen"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-607072"
+  },
+  {
+   "answer": "NOK",
+   "margin": 7.7837,
+   "citations": [
+    "geo-607072#0"
+   ],
+   "search_ms": 0.7655830000003334,
+   "retrieve_ms": 1.0125419939868152,
+   "total_ms": 74.02975000150036,
+   "ids": [
+    "geo-607072#0",
+    "geo-3057568#0",
+    "geo-6251999#0"
+   ],
+   "rerank_ms": 11.627416999544948,
+   "reader_ms": 61.3897910079686,
+   "id": "geo-607072-paraphrase",
+   "question": "Which currency code should a payment form use for Svalbard and Jan Mayen?",
+   "refs": [
+    "NOK"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-607072"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7880000000004657,
+   "retrieve_ms": 1.1622500023804605,
+   "total_ms": 76.65941600862425,
+   "ids": [
+    "geo-607072#0",
+    "geo-6251999#0",
+    "geo-3437598#0"
+   ],
+   "rerank_ms": 11.502666005981155,
+   "reader_ms": 63.99450000026263,
+   "id": "geo-607072-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Longyearbyen?",
+   "refs": [
+    "SJM"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-607072"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.8510829999995622,
+   "retrieve_ms": 1.1675410059979185,
+   "total_ms": 75.10945800459012,
+   "ids": [
+    "geo-607072#0",
+    "geo-2629691#0",
+    "geo-8505033#0"
+   ],
+   "rerank_ms": 10.802874996443279,
+   "reader_ms": 63.139042002148926,
+   "id": "geo-607072-missing",
+   "question": "How many airports are there in Svalbard and Jan Mayen?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-607072"
+  },
+  {
+   "answer": "Dili",
+   "margin": 14.6415,
+   "citations": [
+    "geo-1966436#0"
+   ],
+   "search_ms": 0.7393749999991996,
+   "retrieve_ms": 1.0202909907093272,
+   "total_ms": 66.1967499909224,
+   "ids": [
+    "geo-1966436#0",
+    "geo-1655842#0",
+    "geo-2363686#0"
+   ],
+   "rerank_ms": 7.466249997378327,
+   "reader_ms": 57.710209002834745,
+   "id": "geo-1966436-direct",
+   "question": "What is the capital of Timor Leste?",
+   "refs": [
+    "Dili"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-1966436"
+  },
+  {
+   "answer": "USD",
+   "margin": 3.4593,
+   "citations": [
+    "geo-1966436#0"
+   ],
+   "search_ms": 0.7718329999988782,
+   "retrieve_ms": 1.0189169988734648,
+   "total_ms": 65.91600000683684,
+   "ids": [
+    "geo-1966436#0",
+    "geo-1655842#0",
+    "geo-2264397#0"
+   ],
+   "rerank_ms": 7.910708009148948,
+   "reader_ms": 56.986374998814426,
+   "id": "geo-1966436-paraphrase",
+   "question": "Which currency code should a payment form use for Timor Leste?",
+   "refs": [
+    "USD"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-1966436"
+  },
+  {
+   "answer": "",
+   "margin": -4.1428,
+   "citations": [],
+   "search_ms": 0.7539170000000013,
+   "retrieve_ms": 1.039499999023974,
+   "total_ms": 70.35241699486505,
+   "ids": [
+    "geo-1966436#0",
+    "geo-3573511#0",
+    "geo-3202326#0"
+   ],
+   "rerank_ms": 8.549042002414353,
+   "reader_ms": 60.763874993426725,
+   "id": "geo-1966436-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Dili?",
+   "refs": [
+    "TLS"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-1966436"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7368750000005093,
+   "retrieve_ms": 1.0093330056406558,
+   "total_ms": 65.40141699952073,
+   "ids": [
+    "geo-1966436#0",
+    "geo-587116#0",
+    "geo-1655842#0"
+   ],
+   "rerank_ms": 7.711458994890563,
+   "reader_ms": 56.680624998989515,
+   "id": "geo-1966436-missing",
+   "question": "How many airports are there in Timor Leste?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-1966436"
+  },
+  {
+   "answer": "Grytviken",
+   "margin": 14.96,
+   "citations": [
+    "geo-3474415#0"
+   ],
+   "search_ms": 0.7635000000009313,
+   "retrieve_ms": 1.0757499985629693,
+   "total_ms": 69.79662500089034,
+   "ids": [
+    "geo-3474415#0",
+    "geo-7909807#0",
+    "geo-2080185#0"
+   ],
+   "rerank_ms": 10.840041999472305,
+   "reader_ms": 57.88083300285507,
+   "id": "geo-3474415-direct",
+   "question": "What is the capital of South Georgia and the South Sandwich Islands?",
+   "refs": [
+    "Grytviken"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3474415"
+  },
+  {
+   "answer": "GBP",
+   "margin": 12.6522,
+   "citations": [
+    "geo-3474415#0"
+   ],
+   "search_ms": 0.7972079999999551,
+   "retrieve_ms": 1.0716659890022129,
+   "total_ms": 76.62883299053647,
+   "ids": [
+    "geo-3474415#0",
+    "geo-7909807#0",
+    "geo-4041468#0"
+   ],
+   "rerank_ms": 10.458167002070695,
+   "reader_ms": 65.09899999946356,
+   "id": "geo-3474415-paraphrase",
+   "question": "Which currency code should a payment form use for South Georgia and the South Sandwich Islands?",
+   "refs": [
+    "GBP"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3474415"
+  },
+  {
+   "answer": "",
+   "margin": -7.2651,
+   "citations": [],
+   "search_ms": 0.7464159999999538,
+   "retrieve_ms": 1.0273749940097332,
+   "total_ms": 73.80949999787845,
+   "ids": [
+    "geo-3474415#0",
+    "geo-6251999#0",
+    "geo-3190538#0"
+   ],
+   "rerank_ms": 11.07445800153073,
+   "reader_ms": 61.707667002337985,
+   "id": "geo-3474415-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Grytviken?",
+   "refs": [
+    "SGS"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-3474415"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7626250000012078,
+   "retrieve_ms": 1.03779201162979,
+   "total_ms": 75.51087500178255,
+   "ids": [
+    "geo-3474415#0",
+    "geo-7909807#0",
+    "geo-4041468#0"
+   ],
+   "rerank_ms": 11.55145799566526,
+   "reader_ms": 62.9216249944875,
+   "id": "geo-3474415-missing",
+   "question": "How many airports are there in South Georgia and the South Sandwich Islands?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3474415"
+  },
+  {
+   "answer": "Valletta",
+   "margin": 14.8039,
+   "citations": [
+    "geo-2562770#0"
+   ],
+   "search_ms": 0.7159169999995356,
+   "retrieve_ms": 1.0174579947488382,
+   "total_ms": 61.27987499348819,
+   "ids": [
+    "geo-2562770#0",
+    "geo-2275384#0",
+    "geo-798549#0"
+   ],
+   "rerank_ms": 8.342874993104488,
+   "reader_ms": 51.91954200563487,
+   "id": "geo-2562770-direct",
+   "question": "What is the capital of Malta?",
+   "refs": [
+    "Valletta"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-2562770"
+  },
+  {
+   "answer": "EUR",
+   "margin": 10.3939,
+   "citations": [
+    "geo-2562770#0"
+   ],
+   "search_ms": 0.8600830000013957,
+   "retrieve_ms": 1.1971669882768765,
+   "total_ms": 61.27133299014531,
+   "ids": [
+    "geo-2562770#0",
+    "geo-798549#0",
+    "geo-2275384#0"
+   ],
+   "rerank_ms": 8.014291001018137,
+   "reader_ms": 52.0598750008503,
+   "id": "geo-2562770-paraphrase",
+   "question": "Which currency code should a payment form use for Malta?",
+   "refs": [
+    "EUR"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-2562770"
+  },
+  {
+   "answer": "MLT",
+   "margin": 3.4763,
+   "citations": [
+    "geo-2562770#0"
+   ],
+   "search_ms": 0.7475000000013097,
+   "retrieve_ms": 1.061083996319212,
+   "total_ms": 73.64470900211018,
+   "ids": [
+    "geo-2562770#0",
+    "geo-3573511#0",
+    "geo-798549#0"
+   ],
+   "rerank_ms": 9.179375003441237,
+   "reader_ms": 63.40425000234973,
+   "id": "geo-2562770-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Valletta?",
+   "refs": [
+    "MLT"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-2562770"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7335830000010901,
+   "retrieve_ms": 1.048292004270479,
+   "total_ms": 60.99250000261236,
+   "ids": [
+    "geo-2562770#0",
+    "geo-2103350#0",
+    "geo-2629691#0"
+   ],
+   "rerank_ms": 7.639707997441292,
+   "reader_ms": 52.30450000090059,
+   "id": "geo-2562770-missing",
+   "question": "How many airports are there in Malta?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-2562770"
+  },
+  {
+   "answer": "Amsterdam",
+   "margin": 13.5467,
+   "citations": [
+    "geo-2750405#0"
+   ],
+   "search_ms": 0.7156249999989086,
+   "retrieve_ms": 1.0482910001883283,
+   "total_ms": 61.65550000150688,
+   "ids": [
+    "geo-2750405#0",
+    "geo-2264397#0",
+    "geo-2629691#0"
+   ],
+   "rerank_ms": 7.892624998930842,
+   "reader_ms": 52.71458400238771,
+   "id": "geo-2750405-direct",
+   "question": "What is the capital of The Netherlands?",
+   "refs": [
+    "Amsterdam"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-2750405"
+  },
+  {
+   "answer": "EUR",
+   "margin": 12.7499,
+   "citations": [
+    "geo-2750405#0"
+   ],
+   "search_ms": 0.779500000000553,
+   "retrieve_ms": 1.052040999638848,
+   "total_ms": 62.707415985642,
+   "ids": [
+    "geo-2750405#0",
+    "geo-2264397#0",
+    "geo-2629691#0"
+   ],
+   "rerank_ms": 8.257958994363435,
+   "reader_ms": 53.39741599163972,
+   "id": "geo-2750405-paraphrase",
+   "question": "Which currency code should a payment form use for The Netherlands?",
+   "refs": [
+    "EUR"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-2750405"
+  },
+  {
+   "answer": "NLD",
+   "margin": 7.2642,
+   "citations": [
+    "geo-2750405#0"
+   ],
+   "search_ms": 0.7331250000006548,
+   "retrieve_ms": 0.9977920126402751,
+   "total_ms": 70.03754199831747,
+   "ids": [
+    "geo-2750405#0",
+    "geo-2264397#0",
+    "geo-2629691#0"
+   ],
+   "rerank_ms": 8.538707988918759,
+   "reader_ms": 60.50104199675843,
+   "id": "geo-2750405-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Amsterdam?",
+   "refs": [
+    "NLD"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-2750405"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7276660000006814,
+   "retrieve_ms": 1.0119579965248704,
+   "total_ms": 99.79208299773745,
+   "ids": [
+    "geo-2750405#0",
+    "geo-3382998#0",
+    "geo-607072#0"
+   ],
+   "rerank_ms": 9.929958003340289,
+   "reader_ms": 88.8501669978723,
+   "id": "geo-2750405-missing",
+   "question": "How many airports are there in The Netherlands?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-2750405"
+  },
+  {
+   "answer": "Paramaribo",
+   "margin": 15.3263,
+   "citations": [
+    "geo-3382998#0"
+   ],
+   "search_ms": 0.734082999999373,
+   "retrieve_ms": 1.0327500058338046,
+   "total_ms": 66.51687499834225,
+   "ids": [
+    "geo-3382998#0",
+    "geo-3437598#0",
+    "geo-3658394#0"
+   ],
+   "rerank_ms": 7.74779099447187,
+   "reader_ms": 57.73633399803657,
+   "id": "geo-3382998-direct",
+   "question": "What is the capital of Suriname?",
+   "refs": [
+    "Paramaribo"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3382998"
+  },
+  {
+   "answer": "SRD",
+   "margin": 8.9397,
+   "citations": [
+    "geo-3382998#0"
+   ],
+   "search_ms": 0.8291669999998703,
+   "retrieve_ms": 1.1477920052129775,
+   "total_ms": 72.75804200617131,
+   "ids": [
+    "geo-3382998#0",
+    "geo-3437598#0",
+    "geo-3658394#0"
+   ],
+   "rerank_ms": 8.861041002091952,
+   "reader_ms": 62.74920899886638,
+   "id": "geo-3382998-paraphrase",
+   "question": "Which currency code should a payment form use for Suriname?",
+   "refs": [
+    "SRD"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-3382998"
+  },
+  {
+   "answer": "",
+   "margin": -1.0142,
+   "citations": [],
+   "search_ms": 0.7234579999985726,
+   "retrieve_ms": 0.9989170066546649,
+   "total_ms": 76.1021670041373,
+   "ids": [
+    "geo-3382998#0",
+    "geo-7626836#0",
+    "geo-3437598#0"
+   ],
+   "rerank_ms": 9.177333005936816,
+   "reader_ms": 65.92591699154582,
+   "id": "geo-3382998-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Paramaribo?",
+   "refs": [
+    "SUR"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-3382998"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7296669999996084,
+   "retrieve_ms": 0.9844579908531159,
+   "total_ms": 72.39554199622944,
+   "ids": [
+    "geo-3382998#0",
+    "geo-2750405#0",
+    "geo-8505033#0"
+   ],
+   "rerank_ms": 7.891291999840178,
+   "reader_ms": 63.51979200553615,
+   "id": "geo-3382998-missing",
+   "question": "How many airports are there in Suriname?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-3382998"
+  },
+  {
+   "answer": "Doha",
+   "margin": 11.6928,
+   "citations": [
+    "geo-289688#0"
+   ],
+   "search_ms": 0.7065419999998994,
+   "retrieve_ms": 0.963541999226436,
+   "total_ms": 59.624208995955996,
+   "ids": [
+    "geo-289688#0",
+    "geo-3573511#0",
+    "geo-690791#0"
+   ],
+   "rerank_ms": 7.525207998696715,
+   "reader_ms": 51.135458998032846,
+   "id": "geo-289688-direct",
+   "question": "What is the capital of Qatar?",
+   "refs": [
+    "Doha"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-289688"
+  },
+  {
+   "answer": "QAR",
+   "margin": 8.6512,
+   "citations": [
+    "geo-289688#0"
+   ],
+   "search_ms": 0.7448750000003201,
+   "retrieve_ms": 0.9682920062914491,
+   "total_ms": 104.58604201267008,
+   "ids": [
+    "geo-289688#0",
+    "geo-3658394#0",
+    "geo-3437598#0"
+   ],
+   "rerank_ms": 7.271416994626634,
+   "reader_ms": 96.346333011752,
+   "id": "geo-289688-paraphrase",
+   "question": "Which currency code should a payment form use for Qatar?",
+   "refs": [
+    "QAR"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-289688"
+  },
+  {
+   "answer": "",
+   "margin": -1.238,
+   "citations": [],
+   "search_ms": 0.8242920000011509,
+   "retrieve_ms": 1.1900839890586212,
+   "total_ms": 73.74883399461396,
+   "ids": [
+    "geo-289688#0",
+    "geo-798549#0",
+    "geo-719819#0"
+   ],
+   "rerank_ms": 10.878333006985486,
+   "reader_ms": 61.680416998569854,
+   "id": "geo-289688-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Doha?",
+   "refs": [
+    "QAT"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-289688"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7480829999985872,
+   "retrieve_ms": 1.118291009333916,
+   "total_ms": 62.54250000347383,
+   "ids": [
+    "geo-289688#0",
+    "geo-102358#0",
+    "geo-285570#0"
+   ],
+   "rerank_ms": 7.615708993398584,
+   "reader_ms": 53.80850000074133,
+   "id": "geo-289688-missing",
+   "question": "How many airports are there in Qatar?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-289688"
+  },
+  {
+   "answer": "Khartoum",
+   "margin": 14.9859,
+   "citations": [
+    "geo-366755#0"
+   ],
+   "search_ms": 0.6985420000000886,
+   "retrieve_ms": 0.9587079985067248,
+   "total_ms": 63.585957992472686,
+   "ids": [
+    "geo-366755#0",
+    "geo-7909807#0",
+    "geo-2275384#0"
+   ],
+   "rerank_ms": 7.2507500008214265,
+   "reader_ms": 55.376499993144535,
+   "id": "geo-366755-direct",
+   "question": "What is the capital of Sudan?",
+   "refs": [
+    "Khartoum"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-366755"
+  },
+  {
+   "answer": "SDG",
+   "margin": 7.9023,
+   "citations": [
+    "geo-366755#0"
+   ],
+   "search_ms": 0.8247919999994338,
+   "retrieve_ms": 1.0997920035151765,
+   "total_ms": 75.2941670070868,
+   "ids": [
+    "geo-366755#0",
+    "geo-7909807#0",
+    "geo-2275384#0"
+   ],
+   "rerank_ms": 8.566667005652562,
+   "reader_ms": 65.62770799791906,
+   "id": "geo-366755-paraphrase",
+   "question": "Which currency code should a payment form use for Sudan?",
+   "refs": [
+    "SDG"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-366755"
+  },
+  {
+   "answer": "SDN",
+   "margin": 3.7165,
+   "citations": [
+    "geo-366755#0"
+   ],
+   "search_ms": 0.7774580000004789,
+   "retrieve_ms": 1.098791995900683,
+   "total_ms": 78.8497500034282,
+   "ids": [
+    "geo-366755#0",
+    "geo-2245662#0",
+    "geo-2275384#0"
+   ],
+   "rerank_ms": 9.970708008040674,
+   "reader_ms": 67.78024999948684,
+   "id": "geo-366755-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Khartoum?",
+   "refs": [
+    "SDN"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-366755"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7235419999997248,
+   "retrieve_ms": 0.9885420004138723,
+   "total_ms": 63.585041993064806,
+   "ids": [
+    "geo-7909807#0",
+    "geo-366755#0",
+    "geo-2378080#0"
+   ],
+   "rerank_ms": 8.232541993493214,
+   "reader_ms": 54.36395799915772,
+   "id": "geo-366755-missing",
+   "question": "How many airports are there in Sudan?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-366755"
+  },
+  {
+   "answer": "Gitega",
+   "margin": 16.9368,
+   "citations": [
+    "geo-433561#0"
+   ],
+   "search_ms": 0.8215419999996811,
+   "retrieve_ms": 1.1745829979190603,
+   "total_ms": 65.14670800243039,
+   "ids": [
+    "geo-433561#0",
+    "geo-2275384#0",
+    "geo-2363686#0"
+   ],
+   "rerank_ms": 7.518042009905912,
+   "reader_ms": 56.454082994605415,
+   "id": "geo-433561-direct",
+   "question": "What is the capital of Burundi?",
+   "refs": [
+    "Gitega"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-433561"
+  },
+  {
+   "answer": "BIF",
+   "margin": 9.9187,
+   "citations": [
+    "geo-433561#0"
+   ],
+   "search_ms": 0.7481669999997393,
+   "retrieve_ms": 1.011500004096888,
+   "total_ms": 68.52833299490158,
+   "ids": [
+    "geo-433561#0",
+    "geo-2363686#0",
+    "geo-3437598#0"
+   ],
+   "rerank_ms": 7.7594579925062135,
+   "reader_ms": 59.757374998298474,
+   "id": "geo-433561-paraphrase",
+   "question": "Which currency code should a payment form use for Burundi?",
+   "refs": [
+    "BIF"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-433561"
+  },
+  {
+   "answer": "",
+   "margin": -2.3385,
+   "citations": [],
+   "search_ms": 0.7409169999991718,
+   "retrieve_ms": 1.0140829981537536,
+   "total_ms": 104.07387500163168,
+   "ids": [
+    "geo-433561#0",
+    "geo-6251999#0",
+    "geo-3437598#0"
+   ],
+   "rerank_ms": 12.787832994945347,
+   "reader_ms": 90.27195900853258,
+   "id": "geo-433561-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Gitega?",
+   "refs": [
+    "BDI"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-433561"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7262919999993755,
+   "retrieve_ms": 1.022957992972806,
+   "total_ms": 66.06666700099595,
+   "ids": [
+    "geo-433561#0",
+    "geo-2629691#0",
+    "geo-7909807#0"
+   ],
+   "rerank_ms": 7.795084005920216,
+   "reader_ms": 57.248625002102926,
+   "id": "geo-433561-missing",
+   "question": "How many airports are there in Burundi?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-433561"
+  },
+  {
+   "answer": "Ottawa",
+   "margin": 11.4918,
+   "citations": [
+    "geo-6251999#0"
+   ],
+   "search_ms": 0.75,
+   "retrieve_ms": 1.0723340092226863,
+   "total_ms": 60.723750008037314,
+   "ids": [
+    "geo-6251999#0",
+    "geo-3573511#0",
+    "geo-2400553#0"
+   ],
+   "rerank_ms": 7.21004098886624,
+   "reader_ms": 52.44137500994839,
+   "id": "geo-6251999-direct",
+   "question": "What is the capital of Canada?",
+   "refs": [
+    "Ottawa"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-6251999"
+  },
+  {
+   "answer": "CAD",
+   "margin": 10.3188,
+   "citations": [
+    "geo-6251999#0"
+   ],
+   "search_ms": 0.7419590000008611,
+   "retrieve_ms": 1.0122499952558428,
+   "total_ms": 65.32362499274313,
+   "ids": [
+    "geo-6251999#0",
+    "geo-3437598#0",
+    "geo-2363686#0"
+   ],
+   "rerank_ms": 8.222959004342556,
+   "reader_ms": 56.088415993144736,
+   "id": "geo-6251999-paraphrase",
+   "question": "Which currency code should a payment form use for Canada?",
+   "refs": [
+    "CAD"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "geo-6251999"
+  },
+  {
+   "answer": "",
+   "margin": -6.9804,
+   "citations": [],
+   "search_ms": 0.7393339999980526,
+   "retrieve_ms": 1.0261249990435317,
+   "total_ms": 68.79579200176522,
+   "ids": [
+    "geo-6251999#0",
+    "geo-7626836#0",
+    "geo-3057568#0"
+   ],
+   "rerank_ms": 9.530875002383254,
+   "reader_ms": 58.238792000338435,
+   "id": "geo-6251999-join",
+   "question": "What is the three-letter ISO code of the country whose capital is Ottawa?",
+   "refs": [
+    "CAN"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "geo-6251999"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.7520000000004075,
+   "retrieve_ms": 1.0279170091962442,
+   "total_ms": 69.78675001300871,
+   "ids": [
+    "geo-6251999#0",
+    "geo-607072#0",
+    "geo-2400553#0"
+   ],
+   "rerank_ms": 10.129290996701457,
+   "reader_ms": 58.62954200711101,
+   "id": "geo-6251999-missing",
+   "question": "How many airports are there in Canada?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "geo-6251999"
+  }
+ ]
+}

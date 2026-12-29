@@ -1,0 +1,16 @@
+{
+  "ragas": "0.4.4",
+  "threshold": 0.5,
+  "suite": {
+    "n": 188,
+    "precision": 0.9379432623175532,
+    "recall": 0.9840425531914894,
+    "chroma_hits": 187
+  },
+  "geo": {
+    "n": 120,
+    "precision": 0.9999999999661111,
+    "recall": 1.0,
+    "chroma_hits": 117
+  }
+}

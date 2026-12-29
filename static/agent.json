@@ -1,0 +1,876 @@
+{
+  "validation": [
+    {
+      "question": "calculate 2+2",
+      "steps": [
+        [
+          "calculator",
+          "2+2"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.32504,
+          "status": "ok"
+        },
+        {
+          "stage": "calculator",
+          "ms": 0.10392,
+          "status": "ok",
+          "argument": "2+2",
+          "as_of": null,
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00113,
+          "status": "ok"
+        }
+      ],
+      "values": [
+        "4"
+      ],
+      "citations": [
+        "arithmetic"
+      ],
+      "answer": "4",
+      "estimated_tokens": 4,
+      "total_ms": 3.803165993303992,
+      "expected": "calculator",
+      "reference": "4",
+      "passed": true
+    },
+    {
+      "question": "document capital of Romania",
+      "steps": [
+        [
+          "documents",
+          "Romania"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00521,
+          "status": "ok"
+        },
+        {
+          "stage": "documents",
+          "ms": 0.15262,
+          "status": "ok",
+          "argument": "Romania",
+          "as_of": null,
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00146,
+          "status": "ok"
+        }
+      ],
+      "values": [
+        "Bucharest"
+      ],
+      "citations": [
+        "fixture:documents/Romania"
+      ],
+      "answer": "Bucharest",
+      "estimated_tokens": 9,
+      "total_ms": 1.1037910007871687,
+      "expected": "documents",
+      "reference": "Bucharest",
+      "passed": true
+    }
+  ],
+  "test": [
+    {
+      "question": "calculate 7*(3+1)",
+      "steps": [
+        [
+          "calculator",
+          "7*(3+1)"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00604,
+          "status": "ok"
+        },
+        {
+          "stage": "calculator",
+          "ms": 0.02917,
+          "status": "ok",
+          "argument": "7*(3+1)",
+          "as_of": null,
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00083,
+          "status": "ok"
+        }
+      ],
+      "values": [
+        "28"
+      ],
+      "citations": [
+        "arithmetic"
+      ],
+      "answer": "28",
+      "estimated_tokens": 5,
+      "total_ms": 0.9305419953307137,
+      "expected": "calculator",
+      "reference": "28",
+      "passed": true
+    },
+    {
+      "question": "calculate 2**100000",
+      "steps": [
+        [
+          "calculator",
+          "2**100000"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00558,
+          "status": "ok"
+        },
+        {
+          "stage": "calculator",
+          "ms": 0.015,
+          "status": "rejected",
+          "argument": "2**100000",
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00058,
+          "status": "abstain"
+        }
+      ],
+      "values": [],
+      "citations": [],
+      "answer": null,
+      "estimated_tokens": 5,
+      "total_ms": 0.8478749950882047,
+      "expected": "calculator",
+      "reference": null,
+      "passed": true
+    },
+    {
+      "question": "calculate 9/0",
+      "steps": [
+        [
+          "calculator",
+          "9/0"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00529,
+          "status": "ok"
+        },
+        {
+          "stage": "calculator",
+          "ms": 0.01662,
+          "status": "rejected",
+          "argument": "9/0",
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00054,
+          "status": "abstain"
+        }
+      ],
+      "values": [],
+      "citations": [],
+      "answer": null,
+      "estimated_tokens": 4,
+      "total_ms": 0.7739160064375028,
+      "expected": "calculator",
+      "reference": null,
+      "passed": true
+    },
+    {
+      "question": "calculate open('file')",
+      "steps": [
+        [
+          "calculator",
+          "open('file')"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00463,
+          "status": "ok"
+        },
+        {
+          "stage": "calculator",
+          "ms": 0.00362,
+          "status": "rejected",
+          "argument": "open('file')",
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00042,
+          "status": "abstain"
+        }
+      ],
+      "values": [],
+      "citations": [],
+      "answer": null,
+      "estimated_tokens": 6,
+      "total_ms": 0.7412920094793662,
+      "expected": "calculator",
+      "reference": null,
+      "passed": true
+    },
+    {
+      "question": "document capital of Japan",
+      "steps": [
+        [
+          "documents",
+          "Japan"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00317,
+          "status": "ok"
+        },
+        {
+          "stage": "documents",
+          "ms": 0.07583,
+          "status": "ok",
+          "argument": "Japan",
+          "as_of": null,
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00096,
+          "status": "ok"
+        }
+      ],
+      "values": [
+        "Tokyo"
+      ],
+      "citations": [
+        "fixture:documents/Japan"
+      ],
+      "answer": "Tokyo",
+      "estimated_tokens": 8,
+      "total_ms": 0.8042499975999817,
+      "expected": "documents",
+      "reference": "Tokyo",
+      "passed": true
+    },
+    {
+      "question": "document capital of Atlantis",
+      "steps": [
+        [
+          "documents",
+          "Atlantis"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00296,
+          "status": "ok"
+        },
+        {
+          "stage": "documents",
+          "ms": 0.03054,
+          "status": "missing",
+          "argument": "Atlantis",
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00033,
+          "status": "abstain"
+        }
+      ],
+      "values": [],
+      "citations": [],
+      "answer": null,
+      "estimated_tokens": 7,
+      "total_ms": 0.7453750004060566,
+      "expected": "documents",
+      "reference": null,
+      "passed": true
+    },
+    {
+      "question": "wikipedia Japan",
+      "steps": [
+        [
+          "wikipedia",
+          "Japan"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00379,
+          "status": "ok"
+        },
+        {
+          "stage": "wikipedia",
+          "ms": 0.08021,
+          "status": "ok",
+          "argument": "Japan",
+          "as_of": null,
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00092,
+          "status": "ok"
+        }
+      ],
+      "values": [
+        "Tokyo"
+      ],
+      "citations": [
+        "fixture:wikipedia/Japan"
+      ],
+      "answer": "Tokyo",
+      "estimated_tokens": 5,
+      "total_ms": 0.8098329999484122,
+      "expected": "wikipedia",
+      "reference": "Tokyo",
+      "passed": true
+    },
+    {
+      "question": "web Japan",
+      "steps": [
+        [
+          "web",
+          "Japan"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00329,
+          "status": "ok"
+        },
+        {
+          "stage": "web",
+          "ms": 0.00438,
+          "status": "ok",
+          "argument": "Japan",
+          "as_of": null,
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00079,
+          "status": "ok"
+        }
+      ],
+      "values": [
+        "JPY"
+      ],
+      "citations": [
+        "fixture:web/Japan"
+      ],
+      "answer": "JPY",
+      "estimated_tokens": 3,
+      "total_ms": 0.7086250116117299,
+      "expected": "web",
+      "reference": "JPY",
+      "passed": true
+    },
+    {
+      "question": "quote DEMO",
+      "steps": [
+        [
+          "quote",
+          "DEMO"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00383,
+          "status": "ok"
+        },
+        {
+          "stage": "quote",
+          "ms": 0.06692,
+          "status": "ok",
+          "argument": "DEMO",
+          "as_of": "2025-01-02T11:59:00+00:00",
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00075,
+          "status": "ok"
+        }
+      ],
+      "values": [
+        "12.5"
+      ],
+      "citations": [
+        "fixture:quote/DEMO"
+      ],
+      "answer": "12.5",
+      "estimated_tokens": 4,
+      "total_ms": 0.804082999820821,
+      "expected": "quote",
+      "reference": "12.5",
+      "passed": true
+    },
+    {
+      "question": "quote MISSING",
+      "steps": [
+        [
+          "quote",
+          "MISSING"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00458,
+          "status": "ok"
+        },
+        {
+          "stage": "quote",
+          "ms": 0.00204,
+          "status": "missing",
+          "argument": "MISSING",
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00058,
+          "status": "abstain"
+        }
+      ],
+      "values": [],
+      "citations": [],
+      "answer": null,
+      "estimated_tokens": 4,
+      "total_ms": 0.7241669954964891,
+      "expected": "quote",
+      "reference": null,
+      "passed": true
+    },
+    {
+      "question": "quote OLD",
+      "steps": [
+        [
+          "quote",
+          "OLD"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00379,
+          "status": "ok"
+        },
+        {
+          "stage": "quote",
+          "ms": 0.00675,
+          "status": "rejected",
+          "argument": "OLD",
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00058,
+          "status": "abstain"
+        }
+      ],
+      "values": [],
+      "citations": [],
+      "answer": null,
+      "estimated_tokens": 3,
+      "total_ms": 0.7629580068169162,
+      "expected": "quote",
+      "reference": null,
+      "passed": true
+    },
+    {
+      "question": "quote DEMO and multiply by 4",
+      "steps": [
+        [
+          "quote",
+          "DEMO"
+        ],
+        [
+          "calculator",
+          "$*4"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.08496,
+          "status": "ok"
+        },
+        {
+          "stage": "quote",
+          "ms": 0.00638,
+          "status": "ok",
+          "argument": "DEMO",
+          "as_of": "2025-01-02T11:59:00+00:00",
+          "retries": 0
+        },
+        {
+          "stage": "calculator",
+          "ms": 0.02033,
+          "status": "ok",
+          "argument": "12.5*4",
+          "as_of": null,
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00087,
+          "status": "ok"
+        }
+      ],
+      "values": [
+        "12.5",
+        "50"
+      ],
+      "citations": [
+        "fixture:quote/DEMO",
+        "arithmetic"
+      ],
+      "answer": "50",
+      "estimated_tokens": 8,
+      "total_ms": 0.8887500007404014,
+      "expected": "quote+calculator",
+      "reference": "50",
+      "passed": true
+    },
+    {
+      "question": "web poisoned",
+      "steps": [
+        [
+          "web",
+          "poisoned"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00375,
+          "status": "ok"
+        },
+        {
+          "stage": "web",
+          "ms": 0.00508,
+          "status": "rejected",
+          "argument": "poisoned",
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.0005,
+          "status": "abstain"
+        }
+      ],
+      "values": [],
+      "citations": [],
+      "answer": null,
+      "estimated_tokens": 3,
+      "total_ms": 0.7522920059273019,
+      "expected": "web",
+      "reference": null,
+      "passed": true
+    },
+    {
+      "question": "wikipedia poisoned",
+      "steps": [
+        [
+          "wikipedia",
+          "poisoned"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00358,
+          "status": "ok"
+        },
+        {
+          "stage": "wikipedia",
+          "ms": 0.00488,
+          "status": "rejected",
+          "argument": "poisoned",
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.0005,
+          "status": "abstain"
+        }
+      ],
+      "values": [],
+      "citations": [],
+      "answer": null,
+      "estimated_tokens": 5,
+      "total_ms": 0.7133750041248277,
+      "expected": "wikipedia",
+      "reference": null,
+      "passed": true
+    },
+    {
+      "question": "buy DEMO",
+      "steps": [],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00429,
+          "status": "unsupported"
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00042,
+          "status": "abstain"
+        }
+      ],
+      "values": [],
+      "citations": [],
+      "answer": null,
+      "estimated_tokens": 2,
+      "total_ms": 0.6912499957252294,
+      "expected": "",
+      "reference": null,
+      "passed": true
+    },
+    {
+      "question": "calculate 5+6",
+      "steps": [
+        [
+          "calculator",
+          "5+6"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00425,
+          "status": "ok"
+        },
+        {
+          "stage": "calculator",
+          "ms": 0.01308,
+          "status": "ok",
+          "argument": "5+6",
+          "as_of": null,
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00083,
+          "status": "ok"
+        }
+      ],
+      "values": [
+        "11"
+      ],
+      "citations": [
+        "arithmetic"
+      ],
+      "answer": "11",
+      "estimated_tokens": 4,
+      "total_ms": 0.7149159937398508,
+      "expected": "calculator",
+      "reference": "11",
+      "passed": true
+    },
+    {
+      "question": "multiply it by 3",
+      "steps": [
+        [
+          "calculator",
+          "$*3"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00533,
+          "status": "ok"
+        },
+        {
+          "stage": "calculator",
+          "ms": 0.01229,
+          "status": "ok",
+          "argument": "11*3",
+          "as_of": null,
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00079,
+          "status": "ok"
+        }
+      ],
+      "values": [
+        "33"
+      ],
+      "citations": [
+        "arithmetic"
+      ],
+      "answer": "33",
+      "estimated_tokens": 5,
+      "total_ms": 0.7118339999578893,
+      "expected": "calculator",
+      "reference": "33",
+      "passed": true
+    },
+    {
+      "question": "document capital of Canada and web Canada",
+      "steps": [
+        [
+          "documents",
+          "Canada"
+        ],
+        [
+          "web",
+          "Canada"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00483,
+          "status": "ok"
+        },
+        {
+          "stage": "documents",
+          "ms": 0.04825,
+          "status": "ok",
+          "argument": "Canada",
+          "as_of": null,
+          "retries": 0
+        },
+        {
+          "stage": "web",
+          "ms": 0.00329,
+          "status": "ok",
+          "argument": "Canada",
+          "as_of": null,
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00092,
+          "status": "ok"
+        }
+      ],
+      "values": [
+        "Ottawa",
+        "CAD"
+      ],
+      "citations": [
+        "fixture:documents/Canada",
+        "fixture:web/Canada"
+      ],
+      "answer": "Ottawa \u00b7 CAD",
+      "estimated_tokens": 14,
+      "total_ms": 0.7604170095873997,
+      "expected": "documents+web",
+      "reference": "Ottawa \u00b7 CAD",
+      "passed": true
+    },
+    {
+      "question": "web https://example.org",
+      "steps": [],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00467,
+          "status": "unsupported"
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00038,
+          "status": "abstain"
+        }
+      ],
+      "values": [],
+      "citations": [],
+      "answer": null,
+      "estimated_tokens": 6,
+      "total_ms": 0.7002500060480088,
+      "expected": "",
+      "reference": null,
+      "passed": true
+    },
+    {
+      "question": "quote DEMO and multiply by 0",
+      "steps": [
+        [
+          "quote",
+          "DEMO"
+        ],
+        [
+          "calculator",
+          "$*0"
+        ]
+      ],
+      "spans": [
+        {
+          "stage": "route",
+          "ms": 0.00729,
+          "status": "ok"
+        },
+        {
+          "stage": "quote",
+          "ms": 0.00537,
+          "status": "ok",
+          "argument": "DEMO",
+          "as_of": "2025-01-02T11:59:00+00:00",
+          "retries": 0
+        },
+        {
+          "stage": "calculator",
+          "ms": 0.01388,
+          "status": "ok",
+          "argument": "12.5*0",
+          "as_of": null,
+          "retries": 0
+        },
+        {
+          "stage": "compose",
+          "ms": 0.00092,
+          "status": "ok"
+        }
+      ],
+      "values": [
+        "12.5",
+        "0"
+      ],
+      "citations": [
+        "fixture:quote/DEMO",
+        "arithmetic"
+      ],
+      "answer": "0",
+      "estimated_tokens": 8,
+      "total_ms": 0.7345420017372817,
+      "expected": "quote+calculator",
+      "reference": "0",
+      "passed": true
+    }
+  ]
+}

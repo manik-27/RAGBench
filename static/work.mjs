@@ -1,3 +1,4 @@
+import { lab } from "./lab.mjs";
 import {
   summarize,
   breakdown,
@@ -127,6 +128,7 @@ const tabs = [
   "Safety",
   "Monitor",
   "Release check",
+  "Agent Lab",
 ];
 let tab = 0,
   cfg = { ...defaults, model: "MiniLM" },
@@ -278,6 +280,7 @@ function render(n = tab) {
       checks,
       monitoring,
       comparison,
+      () => lab({ $, esc, table, metrics, select, btn, on }),
     ][tab]();
 }
 let guiding = false,
@@ -578,6 +581,7 @@ function home() {
     save(await experiment(data, cfg, "all", vectors));
     render(4);
   });
+  on("openLab", () => render(9));
   on("upload", () => render(1));
   on("t2b", () => render(2));
   const geography = suite === geo;
@@ -644,6 +648,7 @@ function home() {
     (data.cases.length ? btn("single", "Evaluate all cases") : "") +
     btn("upload", "Add documents") +
     btn("domain", geography ? "Use SQuAD" : "Use GeoNames") +
+    btn("openLab", "Explore Agent Lab") +
     (dismissed ? intro() : "") +
     '</div><div class="grid"><section><em>' +
     (geography ? "GeoNames" : "SQuAD") +

@@ -1,0 +1,5891 @@
+{
+ "threshold": -7,
+ "eligible": 188,
+ "ranking": {
+  "bm25": [
+   187,
+   0.9486
+  ],
+  "dense": [
+   188,
+   0.9681
+  ],
+  "hybrid": [
+   187,
+   0.9619
+  ],
+  "cross": [
+   188,
+   0.9707
+  ]
+ },
+ "cases": [
+  {
+   "answer": "France",
+   "margin": 14.3425,
+   "citations": [
+    "Normans-0#0"
+   ],
+   "search_ms": 2.584666999999996,
+   "retrieve_ms": 8.803124990663491,
+   "total_ms": 628.7998329935363,
+   "ids": [
+    "Normans-14#0",
+    "Normans-0#0",
+    "Jacksonville,_Florida-1#0"
+   ],
+   "rerank_ms": 72.62995799828786,
+   "reader_ms": 547.3667500045849,
+   "id": "56ddde6b9a695914005b9628",
+   "question": "In what country is Normandy located?",
+   "refs": [
+    "France"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Normans-0"
+  },
+  {
+   "answer": "10th and 11th centuries",
+   "margin": 13.2269,
+   "citations": [
+    "Normans-0#0"
+   ],
+   "search_ms": 2.0311659999999847,
+   "retrieve_ms": 2.7640420012176037,
+   "total_ms": 130.1287500100443,
+   "ids": [
+    "Normans-0#0",
+    "Normans-14#0",
+    "French_and_Indian_War-2#96"
+   ],
+   "rerank_ms": 31.852083004196174,
+   "reader_ms": 95.51262500463054,
+   "id": "56ddde6b9a695914005b9629",
+   "question": "When were the Normans in Normandy?",
+   "refs": [
+    "10th and 11th centuries",
+    "in the 10th and 11th centuries"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Normans-0"
+  },
+  {
+   "answer": "Denmark, Iceland and Norway",
+   "margin": 4.6151,
+   "citations": [
+    "Normans-0#0"
+   ],
+   "search_ms": 1.9499159999999165,
+   "retrieve_ms": 2.660124999238178,
+   "total_ms": 129.73979199887253,
+   "ids": [
+    "Normans-0#0",
+    "French_and_Indian_War-0#0",
+    "Civil_disobedience-0#0"
+   ],
+   "rerank_ms": 23.701042009633966,
+   "reader_ms": 103.37862499000039,
+   "id": "56ddde6b9a695914005b962a",
+   "question": "From which countries did the Norse originate?",
+   "refs": [
+    "Denmark, Iceland and Norway"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Normans-0"
+  },
+  {
+   "answer": "Rollo",
+   "margin": 7.3027,
+   "citations": [
+    "Normans-0#0"
+   ],
+   "search_ms": 1.6021670000000086,
+   "retrieve_ms": 2.2241660044528544,
+   "total_ms": 145.82312499987893,
+   "ids": [
+    "Normans-0#0",
+    "Yuan_dynasty-0#0",
+    "Huguenot-1#96"
+   ],
+   "rerank_ms": 27.58062499924563,
+   "reader_ms": 116.01833399618044,
+   "id": "56ddde6b9a695914005b962b",
+   "question": "Who was the Norse leader?",
+   "refs": [
+    "Rollo"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Normans-0"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.5786659999998847,
+   "retrieve_ms": 2.314666999154724,
+   "total_ms": 141.30020899756346,
+   "ids": [
+    "Normans-0#0",
+    "Normans-14#0",
+    "Rhine-1#0"
+   ],
+   "rerank_ms": 25.276208005379885,
+   "reader_ms": 113.70933399302885,
+   "id": "5ad39d53604f3c001a3fe8d1",
+   "question": "Who gave their name to Normandy in the 1000's and 1100's",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Normans-0"
+  },
+  {
+   "answer": "Duke Richard II of Normandy",
+   "margin": 3.605,
+   "citations": [
+    "Normans-14#0"
+   ],
+   "search_ms": 1.350291999999854,
+   "retrieve_ms": 1.720333006232977,
+   "total_ms": 111.60037500667386,
+   "ids": [
+    "Normans-14#0",
+    "Civil_disobedience-1#0",
+    "French_and_Indian_War-2#96"
+   ],
+   "rerank_ms": 19.353916999534704,
+   "reader_ms": 90.52612500090618,
+   "id": "56de15dbcffd8e1900b4b5c8",
+   "question": "Who did Emma Marry?",
+   "refs": [
+    "King Ethelred II",
+    "Ethelred II"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Normans-14"
+  },
+  {
+   "answer": "Polynices",
+   "margin": 1.1205,
+   "citations": [
+    "Civil_disobedience-1#0"
+   ],
+   "search_ms": 1.4698750000000018,
+   "retrieve_ms": 1.8772089970298111,
+   "total_ms": 122.91579200245906,
+   "ids": [
+    "Normans-14#0",
+    "Civil_disobedience-1#0",
+    "Steam_engine-1#0"
+   ],
+   "rerank_ms": 24.95508300489746,
+   "reader_ms": 96.08350000053179,
+   "id": "56de15dbcffd8e1900b4b5c9",
+   "question": "Who was Emma's brother?",
+   "refs": [
+    "Duke Richard II"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Normans-14"
+  },
+  {
+   "answer": "Normandy",
+   "margin": 10.5836,
+   "citations": [
+    "Normans-14#0"
+   ],
+   "search_ms": 1.3515829999998914,
+   "retrieve_ms": 1.7298330058110878,
+   "total_ms": 105.3299170016544,
+   "ids": [
+    "Normans-14#0",
+    "Victoria_(Australia)-1#0",
+    "Jacksonville,_Florida-1#96"
+   ],
+   "rerank_ms": 18.468249996658415,
+   "reader_ms": 85.13183399918489,
+   "id": "56de15dbcffd8e1900b4b5ca",
+   "question": "To where did Ethelred flee?",
+   "refs": [
+    "Normandy"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Normans-14"
+  },
+  {
+   "answer": "Creon",
+   "margin": -1.6733,
+   "citations": [
+    "Civil_disobedience-1#0"
+   ],
+   "search_ms": 1.5334169999998721,
+   "retrieve_ms": 1.9641249964479357,
+   "total_ms": 107.76408300444018,
+   "ids": [
+    "Normans-14#0",
+    "Civil_disobedience-1#0",
+    "French_and_Indian_War-2#96"
+   ],
+   "rerank_ms": 18.918041998404078,
+   "reader_ms": 86.88191600958817,
+   "id": "56de15dbcffd8e1900b4b5cb",
+   "question": "Who kicked Ethelred out?",
+   "refs": [
+    "Sweyn Forkbeard"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Normans-14"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.4196660000000065,
+   "retrieve_ms": 1.8776250071823597,
+   "total_ms": 111.56875001324806,
+   "ids": [
+    "Normans-14#0",
+    "Black_Death-1#0",
+    "Yuan_dynasty-1#96"
+   ],
+   "rerank_ms": 23.914791992865503,
+   "reader_ms": 85.7763330132002,
+   "id": "5ad3f187604f3c001a3ff86f",
+   "question": "Who married Cnut the Great?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Normans-14"
+  },
+  {
+   "answer": "analysis of algorithms and computability theory",
+   "margin": 3.1362,
+   "citations": [
+    "Computational_complexity_theory-2#0"
+   ],
+   "search_ms": 1.5612909999999829,
+   "retrieve_ms": 1.8841249984689057,
+   "total_ms": 123.21566700120457,
+   "ids": [
+    "Computational_complexity_theory-2#0",
+    "Computational_complexity_theory-1#0",
+    "University_of_Chicago-1#0"
+   ],
+   "rerank_ms": 22.70720899105072,
+   "reader_ms": 98.62433301168494,
+   "id": "56e17644e3433e1400422f40",
+   "question": "What two fields of theoretical computer science closely mirror computational complexity theory?",
+   "refs": [
+    "analysis of algorithms and computability theory"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Computational_complexity_theory-2"
+  },
+  {
+   "answer": "computational complexity theory",
+   "margin": 7.8152,
+   "citations": [
+    "Computational_complexity_theory-2#0"
+   ],
+   "search_ms": 1.6245420000000195,
+   "retrieve_ms": 2.0868749998044223,
+   "total_ms": 120.36833399906754,
+   "ids": [
+    "Computational_complexity_theory-2#0",
+    "Computational_complexity_theory-1#0",
+    "Prime_number-1#0"
+   ],
+   "rerank_ms": 21.21370899840258,
+   "reader_ms": 97.06775000086054,
+   "id": "56e17644e3433e1400422f41",
+   "question": "What field of computer science analyzes the resource requirements of a specific algorithm isolated unto itself within a given problem?",
+   "refs": [
+    "analysis of algorithms"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Computational_complexity_theory-2"
+  },
+  {
+   "answer": "computational complexity theory",
+   "margin": 11.2419,
+   "citations": [
+    "Computational_complexity_theory-2#0",
+    "Computational_complexity_theory-1#0"
+   ],
+   "search_ms": 1.6089160000001357,
+   "retrieve_ms": 1.9880000036209822,
+   "total_ms": 121.32483300229069,
+   "ids": [
+    "Computational_complexity_theory-2#0",
+    "Computational_complexity_theory-1#0",
+    "Prime_number-1#0"
+   ],
+   "rerank_ms": 21.35650000127498,
+   "reader_ms": 97.98033299739473,
+   "id": "56e17644e3433e1400422f42",
+   "question": "What field of computer science analyzes all possible algorithms in aggregate to determine the resource requirements needed to solve to a given problem?  ",
+   "refs": [
+    "computational complexity theory"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Computational_complexity_theory-2"
+  },
+  {
+   "answer": "computational complexity theory",
+   "margin": 9.3115,
+   "citations": [
+    "Computational_complexity_theory-2#0",
+    "Computational_complexity_theory-1#0"
+   ],
+   "search_ms": 1.5871250000000146,
+   "retrieve_ms": 1.915792003273964,
+   "total_ms": 120.55354200128932,
+   "ids": [
+    "Computational_complexity_theory-2#0",
+    "Computational_complexity_theory-1#0",
+    "Prime_number-1#0"
+   ],
+   "rerank_ms": 19.908916001440957,
+   "reader_ms": 98.7288339965744,
+   "id": "56e17644e3433e1400422f43",
+   "question": "What field of computer science is primarily concerned with determining the likelihood of whether or not a problem can ultimately be solved using algorithms?",
+   "refs": [
+    "computability theory"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Computational_complexity_theory-2"
+  },
+  {
+   "answer": "analysis of algorithms and computability theory",
+   "margin": -2.5044,
+   "citations": [
+    "Computational_complexity_theory-2#0"
+   ],
+   "search_ms": 1.507415999999921,
+   "retrieve_ms": 1.8151670083170757,
+   "total_ms": 120.14125000860076,
+   "ids": [
+    "Computational_complexity_theory-2#0",
+    "Computational_complexity_theory-1#0",
+    "Packet_switching-0#0"
+   ],
+   "rerank_ms": 19.47295799618587,
+   "reader_ms": 98.85312500409782,
+   "id": "5ad5344b5b96ef001a10ab86",
+   "question": "What are two fields of theoretical computer science that closely mirror computational simplicity theory?",
+   "refs": [],
+   "baseline": false,
+   "correct": false,
+   "source": "Computational_complexity_theory-2"
+  },
+  {
+   "answer": "SoCal",
+   "margin": 15.0139,
+   "citations": [
+    "Southern_California-0#0"
+   ],
+   "search_ms": 1.4280410000001211,
+   "retrieve_ms": 1.7838750063674524,
+   "total_ms": 112.8291250061011,
+   "ids": [
+    "Southern_California-0#0",
+    "Southern_California-1#0",
+    "Fresno,_California-0#0"
+   ],
+   "rerank_ms": 22.271249996265396,
+   "reader_ms": 88.77400000346825,
+   "id": "5705e26d75f01819005e76d4",
+   "question": "What is Southern California often abbreviated as?",
+   "refs": [
+    "SoCal"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Southern_California-0"
+  },
+  {
+   "answer": "10",
+   "margin": 7.9794,
+   "citations": [
+    "Southern_California-0#0"
+   ],
+   "search_ms": 1.456166999999823,
+   "retrieve_ms": 1.835957998991944,
+   "total_ms": 148.43379099329468,
+   "ids": [
+    "Southern_California-0#0",
+    "Amazon_rainforest-0#0",
+    "Islamism-0#0"
+   ],
+   "rerank_ms": 26.521791995037347,
+   "reader_ms": 120.07604099926539,
+   "id": "5705e26d75f01819005e76d5",
+   "question": "Despite being traditionall described as \"eight counties\", how many counties does this region actually have?",
+   "refs": [
+    "10 counties",
+    "10"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Southern_California-0"
+  },
+  {
+   "answer": "economic center",
+   "margin": 16.8826,
+   "citations": [
+    "Southern_California-0#0"
+   ],
+   "search_ms": 1.394875000000411,
+   "retrieve_ms": 1.737875005346723,
+   "total_ms": 111.53283300518524,
+   "ids": [
+    "Southern_California-0#0",
+    "Southern_California-1#0",
+    "Fresno,_California-0#0"
+   ],
+   "rerank_ms": 22.57154199469369,
+   "reader_ms": 87.22341600514483,
+   "id": "5705e26d75f01819005e76d6",
+   "question": "What is a major importance of Southern California in relation to California and the United States?",
+   "refs": [
+    "economic center",
+    "major economic center"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Southern_California-0"
+  },
+  {
+   "answer": "demographics and economic ties",
+   "margin": 10.0763,
+   "citations": [
+    "Southern_California-0#0"
+   ],
+   "search_ms": 1.442417000000205,
+   "retrieve_ms": 1.8214159936178476,
+   "total_ms": 126.79912500607315,
+   "ids": [
+    "Southern_California-0#0",
+    "Imperialism-1#0",
+    "Islamism-0#0"
+   ],
+   "rerank_ms": 21.871167002245784,
+   "reader_ms": 103.10654201020952,
+   "id": "5705e26d75f01819005e76d7",
+   "question": "What are the ties that best described what the \"eight counties\" are based on?",
+   "refs": [
+    "demographics and economic ties",
+    "economic",
+    "demographics and economic"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Southern_California-0"
+  },
+  {
+   "answer": "",
+   "margin": -7.2166,
+   "citations": [],
+   "search_ms": 1.4404170000002523,
+   "retrieve_ms": 1.7738329916028306,
+   "total_ms": 106.11716599669307,
+   "ids": [
+    "Southern_California-0#0",
+    "Southern_California-1#0",
+    "Fresno,_California-0#0"
+   ],
+   "rerank_ms": 20.64437500666827,
+   "reader_ms": 83.69895799842197,
+   "id": "5ad0178577cf76001a68698a",
+   "question": "What counties does the more extensive eight county definition of SoCal include?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Southern_California-0"
+  },
+  {
+   "answer": "BSkyB",
+   "margin": -5.0386,
+   "citations": [
+    "Sky_(United_Kingdom)-0#0"
+   ],
+   "search_ms": 1.4457499999998618,
+   "retrieve_ms": 1.7723749915603548,
+   "total_ms": 105.83899999619462,
+   "ids": [
+    "Sky_(United_Kingdom)-0#0",
+    "Sky_(United_Kingdom)-1#0",
+    "Sky_(United_Kingdom)-1#96"
+   ],
+   "rerank_ms": 19.15062499756459,
+   "reader_ms": 84.91600000706967,
+   "id": "57092322efce8f15003a7db0",
+   "question": "What company was formed by the merger of Sky Television and British Satellite Broadcasting?",
+   "refs": [
+    "BSkyB"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Sky_(United_Kingdom)-0"
+  },
+  {
+   "answer": "BSkyB",
+   "margin": 12.0053,
+   "citations": [
+    "Sky_(United_Kingdom)-0#0"
+   ],
+   "search_ms": 1.4277499999998327,
+   "retrieve_ms": 1.8458330014254898,
+   "total_ms": 92.99141600786243,
+   "ids": [
+    "Sky_(United_Kingdom)-0#0",
+    "Sky_(United_Kingdom)-1#96",
+    "Warsaw-1#96"
+   ],
+   "rerank_ms": 18.87404199806042,
+   "reader_ms": 72.27154100837652,
+   "id": "57092322efce8f15003a7db1",
+   "question": "Who is the UK's largest digital subscription television company?",
+   "refs": [
+    "BSkyB"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Sky_(United_Kingdom)-0"
+  },
+  {
+   "answer": "2014",
+   "margin": 12.3478,
+   "citations": [
+    "Sky_(United_Kingdom)-0#0"
+   ],
+   "search_ms": 1.3351250000005166,
+   "retrieve_ms": 1.6069580015027896,
+   "total_ms": 103.53533300803974,
+   "ids": [
+    "Sky_(United_Kingdom)-0#0",
+    "Sky_(United_Kingdom)-1#0",
+    "Jacksonville,_Florida-1#96"
+   ],
+   "rerank_ms": 19.32229200610891,
+   "reader_ms": 82.60608300042804,
+   "id": "57092322efce8f15003a7db2",
+   "question": "What year did BSkyB acquire Sky Italia?",
+   "refs": [
+    "2014"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Sky_(United_Kingdom)-0"
+  },
+  {
+   "answer": "British Sky Broadcasting Group plc",
+   "margin": 12.2433,
+   "citations": [
+    "Sky_(United_Kingdom)-0#0"
+   ],
+   "search_ms": 1.346125000000029,
+   "retrieve_ms": 1.6256669914582744,
+   "total_ms": 102.99266700167209,
+   "ids": [
+    "Sky_(United_Kingdom)-0#0",
+    "Sky_(United_Kingdom)-1#0",
+    "Packet_switching-0#96"
+   ],
+   "rerank_ms": 18.315041001187637,
+   "reader_ms": 83.05195900902618,
+   "id": "57092322efce8f15003a7db3",
+   "question": "What is the name of the holding company for BSkyB?",
+   "refs": [
+    "Sky plc",
+    "British Sky Broadcasting Group plc"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Sky_(United_Kingdom)-0"
+  },
+  {
+   "answer": "Setanta Sports",
+   "margin": -4.1408,
+   "citations": [
+    "Sky_(United_Kingdom)-1#0"
+   ],
+   "search_ms": 1.4619579999998678,
+   "retrieve_ms": 1.8524170009186491,
+   "total_ms": 101.9559999986086,
+   "ids": [
+    "Sky_(United_Kingdom)-0#0",
+    "Sky_(United_Kingdom)-1#0",
+    "Sky_(United_Kingdom)-1#96"
+   ],
+   "rerank_ms": 18.19870799954515,
+   "reader_ms": 81.9048749981448,
+   "id": "5a2c08aebfd06b001a5ae989",
+   "question": "What company was angry about the merger of Sky Television and British Satellite Broadcasting?",
+   "refs": [],
+   "baseline": false,
+   "correct": false,
+   "source": "Sky_(United_Kingdom)-0"
+  },
+  {
+   "answer": "2006",
+   "margin": -3.642,
+   "citations": [
+    "Sky_(United_Kingdom)-1#0"
+   ],
+   "search_ms": 1.416667000000416,
+   "retrieve_ms": 1.8084579933201894,
+   "total_ms": 118.35754099593032,
+   "ids": [
+    "Sky_(United_Kingdom)-1#0",
+    "Victoria_(Australia)-0#0",
+    "Victoria_(Australia)-0#96"
+   ],
+   "rerank_ms": 20.541458012303337,
+   "reader_ms": 96.0076249903068,
+   "id": "57094a79efce8f15003a7dc4",
+   "question": "What year was Setanta Sports awarded Primeier Leage rights to broadcast?",
+   "refs": [
+    "2006"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Sky_(United_Kingdom)-1"
+  },
+  {
+   "answer": "two",
+   "margin": 10.8051,
+   "citations": [
+    "Sky_(United_Kingdom)-1#0"
+   ],
+   "search_ms": 1.4867080000003625,
+   "retrieve_ms": 1.817917000153102,
+   "total_ms": 108.24912501266226,
+   "ids": [
+    "Sky_(United_Kingdom)-1#0",
+    "Harvard_University-1#0",
+    "Prime_number-1#96"
+   ],
+   "rerank_ms": 20.251541005563922,
+   "reader_ms": 86.17966700694524,
+   "id": "57094a79efce8f15003a7dc5",
+   "question": "How many of the six total packages available to broadcasters was Setanta awarded?",
+   "refs": [
+    "two"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Sky_(United_Kingdom)-1"
+  },
+  {
+   "answer": "Sky",
+   "margin": 7.6827,
+   "citations": [
+    "Sky_(United_Kingdom)-1#0"
+   ],
+   "search_ms": 1.3504159999993135,
+   "retrieve_ms": 1.6315419925376773,
+   "total_ms": 101.9097919925116,
+   "ids": [
+    "Sky_(United_Kingdom)-1#0",
+    "Rhine-1#96",
+    "Prime_number-1#96"
+   ],
+   "rerank_ms": 20.044458011398092,
+   "reader_ms": 80.23379198857583,
+   "id": "57094a79efce8f15003a7dc6",
+   "question": "Who purhcased the remaining 4 pacakages available to broadcasters?",
+   "refs": [
+    "Sky"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Sky_(United_Kingdom)-1"
+  },
+  {
+   "answer": "£4.2bn",
+   "margin": 11.4648,
+   "citations": [
+    "Sky_(United_Kingdom)-1#0"
+   ],
+   "search_ms": 1.4083749999999782,
+   "retrieve_ms": 1.6863750061020255,
+   "total_ms": 102.19220801081974,
+   "ids": [
+    "Sky_(United_Kingdom)-1#0",
+    "Sky_(United_Kingdom)-1#96",
+    "Sky_(United_Kingdom)-0#0"
+   ],
+   "rerank_ms": 18.184917003964074,
+   "reader_ms": 82.32091600075364,
+   "id": "57094a79efce8f15003a7dc7",
+   "question": "How much did Sky bid to win the 4 broadcast pacakges they bought?",
+   "refs": [
+    "£1.3bn",
+    "£4.2bn"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Sky_(United_Kingdom)-1"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.3810000000003129,
+   "retrieve_ms": 1.6690000047674403,
+   "total_ms": 118.6857919965405,
+   "ids": [
+    "Sky_(United_Kingdom)-1#0",
+    "European_Union_law-1#0",
+    "European_Union_law-0#0"
+   ],
+   "rerank_ms": 19.221458991523832,
+   "reader_ms": 97.79533300024923,
+   "id": "5a2c0c2fbfd06b001a5ae99b",
+   "question": "Which company had a short legal battle with the European Commission?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Sky_(United_Kingdom)-1"
+  },
+  {
+   "answer": "",
+   "margin": -9.5141,
+   "citations": [],
+   "search_ms": 1.3855830000002243,
+   "retrieve_ms": 1.7280409956583753,
+   "total_ms": 108.19762499886565,
+   "ids": [
+    "Victoria_(Australia)-1#0",
+    "Victoria_(Australia)-0#0",
+    "Victoria_(Australia)-0#96"
+   ],
+   "rerank_ms": 19.939625010010786,
+   "reader_ms": 86.52995899319649,
+   "id": "570d2556fed7b91900d45c47",
+   "question": "Where is the Asian influence strongest in Victoria?",
+   "refs": [
+    "Bendigo"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Victoria_(Australia)-1"
+  },
+  {
+   "answer": "New South Wales",
+   "margin": 15.0779,
+   "citations": [
+    "Victoria_(Australia)-1#0"
+   ],
+   "search_ms": 1.3305420000006052,
+   "retrieve_ms": 1.6121249936986715,
+   "total_ms": 96.72362499986775,
+   "ids": [
+    "Victoria_(Australia)-1#0",
+    "Steam_engine-1#96",
+    "Civil_disobedience-0#0"
+   ],
+   "rerank_ms": 17.9610409977613,
+   "reader_ms": 77.15045900840778,
+   "id": "570d2556fed7b91900d45c48",
+   "question": "Where were the Lambing Flat riots?",
+   "refs": [
+    "New South Wales"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Victoria_(Australia)-1"
+  },
+  {
+   "answer": "Buckland Valley",
+   "margin": 15.3028,
+   "citations": [
+    "Victoria_(Australia)-1#0"
+   ],
+   "search_ms": 1.3274579999997513,
+   "retrieve_ms": 1.6359589935746044,
+   "total_ms": 98.32699999969918,
+   "ids": [
+    "Victoria_(Australia)-1#0",
+    "Black_Death-1#96",
+    "Jacksonville,_Florida-1#96"
+   ],
+   "rerank_ms": 19.151291009620763,
+   "reader_ms": 77.53974999650382,
+   "id": "570d2556fed7b91900d45c49",
+   "question": "Where was the 1857 riot?",
+   "refs": [
+    "Buckland Valley",
+    "Buckland Valley near Bright"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Victoria_(Australia)-1"
+  },
+  {
+   "answer": "over 1,000",
+   "margin": 13.8152,
+   "citations": [
+    "Victoria_(Australia)-1#0"
+   ],
+   "search_ms": 1.4309590000002572,
+   "retrieve_ms": 1.746833004290238,
+   "total_ms": 114.60895799973514,
+   "ids": [
+    "Victoria_(Australia)-1#0",
+    "French_and_Indian_War-2#0",
+    "Black_Death-1#96"
+   ],
+   "rerank_ms": 21.27016699523665,
+   "reader_ms": 91.59195800020825,
+   "id": "570d2556fed7b91900d45c4a",
+   "question": "How many miners died in the typhoid outbreak of 1854?",
+   "refs": [
+    "over 1,000",
+    "1,000"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Victoria_(Australia)-1"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.2923330000003261,
+   "retrieve_ms": 1.6348329954780638,
+   "total_ms": 106.02712500258349,
+   "ids": [
+    "Victoria_(Australia)-1#0",
+    "Victoria_(Australia)-0#0",
+    "Victoria_(Australia)-0#96"
+   ],
+   "rerank_ms": 18.984417009050958,
+   "reader_ms": 85.40787499805447,
+   "id": "5a637a8868151a001a922304",
+   "question": "Where is the Asian gold miners strongest in Victoria?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Victoria_(Australia)-1"
+  },
+  {
+   "answer": "southern and central parts of France",
+   "margin": 13.7216,
+   "citations": [
+    "Huguenot-0#0"
+   ],
+   "search_ms": 1.5004170000001977,
+   "retrieve_ms": 1.885332996607758,
+   "total_ms": 128.61641599738505,
+   "ids": [
+    "Huguenot-0#0",
+    "Huguenot-1#96",
+    "Huguenot-1#0"
+   ],
+   "rerank_ms": 20.241874997736886,
+   "reader_ms": 106.4892080030404,
+   "id": "57105da9a58dae1900cd699e",
+   "question": "Where was France's Huguenot population largely centered?",
+   "refs": [
+    "the southern and central parts of France",
+    "southern and central parts of France,",
+    "about one-eighth"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Huguenot-0"
+  },
+  {
+   "answer": "two million",
+   "margin": -0.3323,
+   "citations": [
+    "Huguenot-0#0"
+   ],
+   "search_ms": 1.4508340000002136,
+   "retrieve_ms": 1.7949580069398507,
+   "total_ms": 124.5877500041388,
+   "ids": [
+    "Huguenot-0#0",
+    "French_and_Indian_War-0#0",
+    "Ctenophora-1#0"
+   ],
+   "rerank_ms": 22.23691699327901,
+   "reader_ms": 100.55587500391994,
+   "id": "57105da9a58dae1900cd699f",
+   "question": "What was the proportion of Huguenots to Catholics at their peak?",
+   "refs": [
+    "about one-eighth the number",
+    "about one-eighth"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Huguenot-0"
+  },
+  {
+   "answer": "1562 to 1598",
+   "margin": 14.7839,
+   "citations": [
+    "Huguenot-0#0"
+   ],
+   "search_ms": 1.427375000000211,
+   "retrieve_ms": 1.756416997523047,
+   "total_ms": 113.23237499163952,
+   "ids": [
+    "Huguenot-0#0",
+    "French_and_Indian_War-0#0",
+    "Civil_disobedience-0#0"
+   ],
+   "rerank_ms": 20.76025000133086,
+   "reader_ms": 90.71570799278561,
+   "id": "57105da9a58dae1900cd69a0",
+   "question": "When were the Wars of Religion fought?",
+   "refs": [
+    "from 1562 to 1598",
+    "1562 to 1598",
+    "562 to 1598"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Huguenot-0"
+  },
+  {
+   "answer": "Edict of Nantes",
+   "margin": 13.1128,
+   "citations": [
+    "Huguenot-0#0"
+   ],
+   "search_ms": 1.425958000000719,
+   "retrieve_ms": 1.8126249924534932,
+   "total_ms": 119.50558298849501,
+   "ids": [
+    "Huguenot-0#0",
+    "French_and_Indian_War-0#0",
+    "Intergovernmental_Panel_on_Climate_Change-0#0"
+   ],
+   "rerank_ms": 19.329333008499816,
+   "reader_ms": 98.3636249875417,
+   "id": "57105da9a58dae1900cd69a1",
+   "question": "What treaty ended the Wars of Religion?",
+   "refs": [
+    "the Edict of Nantes",
+    "Edict of Nantes"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Huguenot-0"
+  },
+  {
+   "answer": "1560",
+   "margin": -3.5093,
+   "citations": [
+    "Huguenot-1#96"
+   ],
+   "search_ms": 1.4571249999999054,
+   "retrieve_ms": 1.796374999685213,
+   "total_ms": 123.72583399701398,
+   "ids": [
+    "Huguenot-1#96",
+    "Huguenot-0#0",
+    "Huguenot-1#0"
+   ],
+   "rerank_ms": 20.768750007846393,
+   "reader_ms": 101.16070898948237,
+   "id": "5ad23fded7d075001a4288fc",
+   "question": "When did the Huguenot movement start?",
+   "refs": [],
+   "baseline": true,
+   "correct": false,
+   "source": "Huguenot-0"
+  },
+  {
+   "answer": "solar power",
+   "margin": 16.4499,
+   "citations": [
+    "Steam_engine-0#0"
+   ],
+   "search_ms": 1.3795000000000073,
+   "retrieve_ms": 1.6767079941928387,
+   "total_ms": 105.90920799586456,
+   "ids": [
+    "Steam_engine-0#0",
+    "Geology-0#96",
+    "Geology-0#0"
+   ],
+   "rerank_ms": 18.812624999554828,
+   "reader_ms": 85.4198750021169,
+   "id": "57112686b654c5140001fbd3",
+   "question": "Along with geothermal and nuclear, what is a notable non-combustion heat source?",
+   "refs": [
+    "solar",
+    "solar power",
+    "solar power, nuclear power or geothermal energy"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Steam_engine-0"
+  },
+  {
+   "answer": "Rankine cycle",
+   "margin": 16.3109,
+   "citations": [
+    "Steam_engine-0#0"
+   ],
+   "search_ms": 1.4850830000004862,
+   "retrieve_ms": 1.8888329941546544,
+   "total_ms": 113.91849999199621,
+   "ids": [
+    "Steam_engine-0#0",
+    "Steam_engine-1#0",
+    "Geology-0#0"
+   ],
+   "rerank_ms": 18.12274999974761,
+   "reader_ms": 93.90691699809395,
+   "id": "57112686b654c5140001fbd4",
+   "question": "What ideal thermodynamic cycle analyzes the process by which steam engines work?",
+   "refs": [
+    "Rankine",
+    "Rankine cycle"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Steam_engine-0"
+  },
+  {
+   "answer": "steam",
+   "margin": 15.0088,
+   "citations": [
+    "Steam_engine-0#0"
+   ],
+   "search_ms": 1.3917920000003505,
+   "retrieve_ms": 1.6769169887993485,
+   "total_ms": 114.0745829907246,
+   "ids": [
+    "Steam_engine-0#0",
+    "Geology-0#0",
+    "Steam_engine-1#0"
+   ],
+   "rerank_ms": 20.6453330029035,
+   "reader_ms": 91.75233299902175,
+   "id": "57112686b654c5140001fbd5",
+   "question": "In the Rankine cycle, what does water turn into when heated?",
+   "refs": [
+    "steam"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Steam_engine-0"
+  },
+  {
+   "answer": "high",
+   "margin": 11.0619,
+   "citations": [
+    "Steam_engine-0#0"
+   ],
+   "search_ms": 1.3284580000008646,
+   "retrieve_ms": 1.6143749962793663,
+   "total_ms": 114.48445900168736,
+   "ids": [
+    "Steam_engine-0#0",
+    "Geology-0#0",
+    "Oxygen-0#0"
+   ],
+   "rerank_ms": 18.60566700634081,
+   "reader_ms": 94.26441699906718,
+   "id": "57112686b654c5140001fbd6",
+   "question": "At what pressure is water heated in the Rankine cycle?",
+   "refs": [
+    "high",
+    "high pressure"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Steam_engine-0"
+  },
+  {
+   "answer": "solar power",
+   "margin": -3.0126,
+   "citations": [
+    "Steam_engine-0#0"
+   ],
+   "search_ms": 1.3643750000001091,
+   "retrieve_ms": 1.6538750060135499,
+   "total_ms": 102.82525001093745,
+   "ids": [
+    "Steam_engine-0#0",
+    "Geology-0#0",
+    "Geology-0#96"
+   ],
+   "rerank_ms": 17.841209002654068,
+   "reader_ms": 83.33016600226983,
+   "id": "5ad3bd8f604f3c001a3fef2d",
+   "question": "Along with geothermal and nuclear, what is a notable combustion heat source?",
+   "refs": [],
+   "baseline": false,
+   "correct": false,
+   "source": "Steam_engine-0"
+  },
+  {
+   "answer": "atmospheric engine",
+   "margin": 12.2813,
+   "citations": [
+    "Steam_engine-1#0"
+   ],
+   "search_ms": 1.3622910000003685,
+   "retrieve_ms": 1.6136250051204115,
+   "total_ms": 109.12825001287274,
+   "ids": [
+    "Steam_engine-1#0",
+    "Scottish_Parliament-1#0",
+    "1973_oil_crisis-0#0"
+   ],
+   "rerank_ms": 17.23304099868983,
+   "reader_ms": 90.2815840090625,
+   "id": "571126dfa58dae1900cd6cb2",
+   "question": "What was the first true engine that was commercially successful?",
+   "refs": [
+    "atmospheric engine",
+    "the atmospheric engine"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Steam_engine-1"
+  },
+  {
+   "answer": "Thomas Newcomen",
+   "margin": 16.3174,
+   "citations": [
+    "Steam_engine-1#0"
+   ],
+   "search_ms": 1.274249999998574,
+   "retrieve_ms": 1.5266669943230227,
+   "total_ms": 104.31508299370762,
+   "ids": [
+    "Steam_engine-1#0",
+    "Force-0#96",
+    "Oxygen-0#0"
+   ],
+   "rerank_ms": 18.915083011961542,
+   "reader_ms": 83.87333298742305,
+   "id": "571126dfa58dae1900cd6cb3",
+   "question": "Who was the inventor of the atmospheric engine?",
+   "refs": [
+    "Thomas Newcomen"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Steam_engine-1"
+  },
+  {
+   "answer": "1712",
+   "margin": 16.391,
+   "citations": [
+    "Steam_engine-1#0"
+   ],
+   "search_ms": 1.4249170000002778,
+   "retrieve_ms": 1.7075000068871304,
+   "total_ms": 97.10241699940525,
+   "ids": [
+    "Steam_engine-1#0",
+    "Jacksonville,_Florida-1#96",
+    "Fresno,_California-1#0"
+   ],
+   "rerank_ms": 18.31062500423286,
+   "reader_ms": 77.08429198828526,
+   "id": "571126dfa58dae1900cd6cb4",
+   "question": "About what year was the atmospheric engine invented?",
+   "refs": [
+    "1712",
+    "around 1712"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Steam_engine-1"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.380208999999013,
+   "retrieve_ms": 1.7485830030636862,
+   "total_ms": 102.07979100232478,
+   "ids": [
+    "Steam_engine-1#0",
+    "Packet_switching-0#0",
+    "Force-0#96"
+   ],
+   "rerank_ms": 18.751916999462992,
+   "reader_ms": 81.5792909997981,
+   "id": "571126dfa58dae1900cd6cb5",
+   "question": "What was invented by Savery?",
+   "refs": [
+    "steam pump"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Steam_engine-1"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.3997500000004948,
+   "retrieve_ms": 1.734667006530799,
+   "total_ms": 119.5058750017779,
+   "ids": [
+    "Steam_engine-1#0",
+    "Harvard_University-0#0",
+    "1973_oil_crisis-0#0"
+   ],
+   "rerank_ms": 21.072499992442317,
+   "reader_ms": 96.69870800280478,
+   "id": "5ad3c637604f3c001a3ff017",
+   "question": "What was the first true vacuum that was commercially successful?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Steam_engine-1"
+  },
+  {
+   "answer": "photosynthesis",
+   "margin": 16.8673,
+   "citations": [
+    "Oxygen-1#0"
+   ],
+   "search_ms": 1.3910829999986163,
+   "retrieve_ms": 1.6758330020820722,
+   "total_ms": 113.40000000200234,
+   "ids": [
+    "Oxygen-1#0",
+    "Oxygen-0#0",
+    "Ctenophora-0#96"
+   ],
+   "rerank_ms": 19.979459000751376,
+   "reader_ms": 91.7447079991689,
+   "id": "571a49de4faf5e1900b8a94a",
+   "question": "Oxygen is released in cellular respiration by?",
+   "refs": [
+    "photosynthesis"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Oxygen-1"
+  },
+  {
+   "answer": "sunlight",
+   "margin": 15.8283,
+   "citations": [
+    "Oxygen-1#0"
+   ],
+   "search_ms": 1.3307920000006561,
+   "retrieve_ms": 1.5839589905226603,
+   "total_ms": 113.43299999134615,
+   "ids": [
+    "Oxygen-1#0",
+    "Oxygen-0#0",
+    "Steam_engine-0#0"
+   ],
+   "rerank_ms": 18.657041000551544,
+   "reader_ms": 93.19200000027195,
+   "id": "571a49de4faf5e1900b8a94b",
+   "question": "Photosynthesis uses which energy to for oxygen from water?",
+   "refs": [
+    "sunlight",
+    "the energy of sunlight"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Oxygen-1"
+  },
+  {
+   "answer": "high-altitude ozone layer",
+   "margin": -0.0875,
+   "citations": [
+    "Oxygen-1#96"
+   ],
+   "search_ms": 1.3956250000010186,
+   "retrieve_ms": 1.7065839929273352,
+   "total_ms": 129.64937499782536,
+   "ids": [
+    "Oxygen-1#96",
+    "Oxygen-1#0",
+    "Ctenophora-0#0"
+   ],
+   "rerank_ms": 26.095416003954597,
+   "reader_ms": 101.84737500094343,
+   "id": "571a49de4faf5e1900b8a94c",
+   "question": "_____ Helps the biospher from UV.",
+   "refs": [
+    "high-altitude ozone layer",
+    "ozone",
+    "ozone layer"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Oxygen-1"
+  },
+  {
+   "answer": "oxygen",
+   "margin": 13.7783,
+   "citations": [
+    "Oxygen-1#0",
+    "Oxygen-0#0",
+    "Oxygen-0#96"
+   ],
+   "search_ms": 1.424457999999504,
+   "retrieve_ms": 1.7648749926593155,
+   "total_ms": 103.18529099458829,
+   "ids": [
+    "Oxygen-1#0",
+    "Oxygen-0#0",
+    "Oxygen-0#96"
+   ],
+   "rerank_ms": 18.334541004151106,
+   "reader_ms": 83.08587499777786,
+   "id": "571c3c47dd7acb1400e4c09c",
+   "question": "What element is found in most organic organisms?",
+   "refs": [
+    "oxygen"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Oxygen-1"
+  },
+  {
+   "answer": "nucleic acids, carbohydrates, and fats",
+   "margin": 5.8728,
+   "citations": [
+    "Oxygen-1#0"
+   ],
+   "search_ms": 1.3934580000004644,
+   "retrieve_ms": 1.700957989669405,
+   "total_ms": 117.4843329936266,
+   "ids": [
+    "Oxygen-1#0",
+    "Ctenophora-1#0",
+    "Prime_number-0#0"
+   ],
+   "rerank_ms": 18.924917007097974,
+   "reader_ms": 96.85845799685922,
+   "id": "5ad21e1ad7d075001a42846e",
+   "question": "What are examples of organic proteins? ",
+   "refs": [],
+   "baseline": false,
+   "correct": false,
+   "source": "Oxygen-1"
+  },
+  {
+   "answer": "October 1973",
+   "margin": 15.258,
+   "citations": [
+    "1973_oil_crisis-0#0"
+   ],
+   "search_ms": 1.2967079999998532,
+   "retrieve_ms": 1.584083991474472,
+   "total_ms": 92.82883399282582,
+   "ids": [
+    "1973_oil_crisis-0#0",
+    "1973_oil_crisis-1#96",
+    "1973_oil_crisis-1#0"
+   ],
+   "rerank_ms": 16.70712500344962,
+   "reader_ms": 74.53762499790173,
+   "id": "5725b33f6a3fe71400b8952d",
+   "question": "When did the 1973 oil crisis begin?",
+   "refs": [
+    "October 1973",
+    "October",
+    "1973"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "1973_oil_crisis-0"
+  },
+  {
+   "answer": "US$3 per barrel",
+   "margin": 6.6277,
+   "citations": [
+    "1973_oil_crisis-0#0"
+   ],
+   "search_ms": 1.3110839999990276,
+   "retrieve_ms": 1.613707994692959,
+   "total_ms": 94.61133299919311,
+   "ids": [
+    "1973_oil_crisis-0#0",
+    "1973_oil_crisis-1#96",
+    "1973_oil_crisis-1#0"
+   ],
+   "rerank_ms": 16.86691700888332,
+   "reader_ms": 76.13070799561683,
+   "id": "5725b33f6a3fe71400b8952e",
+   "question": "What was the price of oil in March of 1974?",
+   "refs": [
+    "nearly $12",
+    "$12"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "1973_oil_crisis-0"
+  },
+  {
+   "answer": "1979",
+   "margin": 12.3709,
+   "citations": [
+    "1973_oil_crisis-0#0"
+   ],
+   "search_ms": 1.2971659999984695,
+   "retrieve_ms": 1.5864159940974787,
+   "total_ms": 97.15795799274929,
+   "ids": [
+    "1973_oil_crisis-0#0",
+    "1973_oil_crisis-1#96",
+    "1973_oil_crisis-1#0"
+   ],
+   "rerank_ms": 19.167042002663948,
+   "reader_ms": 76.40449999598786,
+   "id": "5725b33f6a3fe71400b8952f",
+   "question": "When was the second oil crisis?",
+   "refs": [
+    "1979"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "1973_oil_crisis-0"
+  },
+  {
+   "answer": "shock",
+   "margin": 3.1253,
+   "citations": [
+    "1973_oil_crisis-0#0"
+   ],
+   "search_ms": 1.3977079999986017,
+   "retrieve_ms": 1.732582997647114,
+   "total_ms": 116.41537499963306,
+   "ids": [
+    "1973_oil_crisis-0#0",
+    "1973_oil_crisis-1#0",
+    "Pharmacy-0#0"
+   ],
+   "rerank_ms": 19.725292004295625,
+   "reader_ms": 94.95749999769032,
+   "id": "5725b33f6a3fe71400b89530",
+   "question": "What was another term used for the oil crisis?",
+   "refs": [
+    "first oil shock",
+    "shock"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "1973_oil_crisis-0"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.280666000000565,
+   "retrieve_ms": 1.550875007524155,
+   "total_ms": 94.88316701026633,
+   "ids": [
+    "1973_oil_crisis-0#0",
+    "1973_oil_crisis-1#96",
+    "1973_oil_crisis-1#0"
+   ],
+   "rerank_ms": 18.92879199294839,
+   "reader_ms": 74.40350000979379,
+   "id": "5a38a8d2a4b263001a8c1875",
+   "question": "When did OPEC begin?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "1973_oil_crisis-0"
+  },
+  {
+   "answer": "a body of treaties and legislation",
+   "margin": 15.6273,
+   "citations": [
+    "European_Union_law-0#0"
+   ],
+   "search_ms": 1.4038340000006428,
+   "retrieve_ms": 1.7287079972447827,
+   "total_ms": 99.45412499655504,
+   "ids": [
+    "European_Union_law-0#0",
+    "European_Union_law-1#0",
+    "Warsaw-1#96"
+   ],
+   "rerank_ms": 16.91791700432077,
+   "reader_ms": 80.80749999498948,
+   "id": "5725b7f389a1e219009abd5d",
+   "question": "What is European Union Law?",
+   "refs": [
+    "a body of treaties and legislation",
+    "a body of treaties and legislation, such as Regulations and Directives, which have direct effect or indirect effect on the laws of European Union member states",
+    "a body of treaties and legislation, such as Regulations and Directives"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "European_Union_law-0"
+  },
+  {
+   "answer": "the Treaties establishing the European Union",
+   "margin": 13.5278,
+   "citations": [
+    "European_Union_law-0#0"
+   ],
+   "search_ms": 1.3604579999991984,
+   "retrieve_ms": 1.6816249990370125,
+   "total_ms": 102.76254199561663,
+   "ids": [
+    "European_Union_law-0#0",
+    "European_Union_law-1#0",
+    "Force-1#0"
+   ],
+   "rerank_ms": 17.146250000223517,
+   "reader_ms": 83.9346669963561,
+   "id": "5725b7f389a1e219009abd5e",
+   "question": "What are the main sources of primary law?",
+   "refs": [
+    "Treaties establishing the European Union",
+    "the Treaties establishing the European Union",
+    "primary law, secondary law and supplementary law"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "European_Union_law-0"
+  },
+  {
+   "answer": "regulations and directives which are based on the Treaties",
+   "margin": -1.2541,
+   "citations": [
+    "European_Union_law-0#0"
+   ],
+   "search_ms": 1.378166999998939,
+   "retrieve_ms": 1.6780000005383044,
+   "total_ms": 99.34583300491795,
+   "ids": [
+    "European_Union_law-0#0",
+    "Private_school-1#0",
+    "European_Union_law-1#0"
+   ],
+   "rerank_ms": 17.261957997106947,
+   "reader_ms": 80.4058750072727,
+   "id": "5725b7f389a1e219009abd5f",
+   "question": "What are the secondary sources of primary law?",
+   "refs": [
+    "regulations and directives",
+    "regulations and directives which are based on the Treaties"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "European_Union_law-0"
+  },
+  {
+   "answer": "European Parliament and the Council of the European Union",
+   "margin": 14.3625,
+   "citations": [
+    "European_Union_law-0#0"
+   ],
+   "search_ms": 1.4780840000003082,
+   "retrieve_ms": 1.8113749974872917,
+   "total_ms": 101.57866700319573,
+   "ids": [
+    "European_Union_law-0#0",
+    "European_Union_law-1#0",
+    "Warsaw-1#96"
+   ],
+   "rerank_ms": 18.546999999671243,
+   "reader_ms": 81.2202920060372,
+   "id": "5725b7f389a1e219009abd60",
+   "question": "What are the two bodies that make up the European Union's legislature?",
+   "refs": [
+    "European Parliament and the Council of the European Union",
+    "the European Parliament and the Council of the European Union"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "European_Union_law-0"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.41516700000102,
+   "retrieve_ms": 1.7698750016279519,
+   "total_ms": 105.97504099132493,
+   "ids": [
+    "European_Union_law-0#0",
+    "European_Union_law-1#0",
+    "Civil_disobedience-0#0"
+   ],
+   "rerank_ms": 17.047165994881652,
+   "reader_ms": 87.15799999481533,
+   "id": "5ad108f9645df0001a2d0a74",
+   "question": "What are the three sources of American Union Law?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "European_Union_law-0"
+  },
+  {
+   "answer": "the courts of member states and the Court of Justice of the European Union",
+   "margin": 14.2736,
+   "citations": [
+    "European_Union_law-1#0"
+   ],
+   "search_ms": 1.4664169999996375,
+   "retrieve_ms": 1.8266249971929938,
+   "total_ms": 102.24183399986941,
+   "ids": [
+    "European_Union_law-1#0",
+    "European_Union_law-0#0",
+    "Warsaw-1#96"
+   ],
+   "rerank_ms": 18.009334002272226,
+   "reader_ms": 82.4058750004042,
+   "id": "5725bbec271a42140099d0d1",
+   "question": "Who applies European Union law?",
+   "refs": [
+    "courts of member states and the Court of Justice of the European Union",
+    "the courts of member states and the Court of Justice of the European Union"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "European_Union_law-1"
+  },
+  {
+   "answer": "the courts of member states",
+   "margin": 13.999,
+   "citations": [
+    "European_Union_law-1#0"
+   ],
+   "search_ms": 1.4787919999998849,
+   "retrieve_ms": 1.8034169916063547,
+   "total_ms": 109.60341698955745,
+   "ids": [
+    "European_Union_law-1#0",
+    "European_Union_law-0#0",
+    "Civil_disobedience-0#0"
+   ],
+   "rerank_ms": 18.635208005434833,
+   "reader_ms": 89.16479199251626,
+   "id": "5725bbec271a42140099d0d2",
+   "question": "Who can enforce the European Union law when member states provide lesser rights?",
+   "refs": [
+    "courts of member states",
+    "the courts of member states"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "European_Union_law-1"
+  },
+  {
+   "answer": "The European Court of Justice",
+   "margin": 10.8459,
+   "citations": [
+    "European_Union_law-1#0"
+   ],
+   "search_ms": 1.4066660000007687,
+   "retrieve_ms": 1.7242500034626573,
+   "total_ms": 101.91945900442079,
+   "ids": [
+    "European_Union_law-1#0",
+    "Warsaw-1#96",
+    "European_Union_law-0#0"
+   ],
+   "rerank_ms": 19.227750002755783,
+   "reader_ms": 80.96745899820235,
+   "id": "5725bbec271a42140099d0d4",
+   "question": "What is the highest court in the European Union?",
+   "refs": [
+    "The European Court of Justice"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "European_Union_law-1"
+  },
+  {
+   "answer": "case law by the Court of Justice",
+   "margin": 12.4074,
+   "citations": [
+    "European_Union_law-1#0"
+   ],
+   "search_ms": 1.3746249999985594,
+   "retrieve_ms": 1.6608340083621442,
+   "total_ms": 102.22183400765061,
+   "ids": [
+    "European_Union_law-0#0",
+    "European_Union_law-1#0",
+    "Warsaw-1#96"
+   ],
+   "rerank_ms": 18.15399999031797,
+   "reader_ms": 82.4070000089705,
+   "id": "5725bbec271a42140099d0d5",
+   "question": "What is one of the supplementary sources of European Union law? ",
+   "refs": [
+    "international law",
+    "case law by the Court of Justice"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "European_Union_law-1"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.4070000000010623,
+   "retrieve_ms": 1.7256249993806705,
+   "total_ms": 106.16916700382717,
+   "ids": [
+    "European_Union_law-1#0",
+    "European_Union_law-0#0",
+    "Civil_disobedience-0#0"
+   ],
+   "rerank_ms": 16.73254200431984,
+   "reader_ms": 87.71100000012666,
+   "id": "5ad10e0f645df0001a2d0b72",
+   "question": "Who applies American Union law?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "European_Union_law-1"
+  },
+  {
+   "answer": "wetter",
+   "margin": 13.209,
+   "citations": [
+    "Amazon_rainforest-1#0"
+   ],
+   "search_ms": 1.4087080000008427,
+   "retrieve_ms": 1.7130000051110983,
+   "total_ms": 122.53129099553917,
+   "ids": [
+    "Amazon_rainforest-1#0",
+    "Amazon_rainforest-0#0",
+    "Amazon_rainforest-0#96"
+   ],
+   "rerank_ms": 21.702165991882794,
+   "reader_ms": 99.11612499854527,
+   "id": "5725be0f271a42140099d117",
+   "question": "Which type of climate may have allowed the rainforest to spread across the continent?",
+   "refs": [
+    "the wetter climate may have allowed the tropical rainforest to spread out across the continent.",
+    "wetter"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Amazon_rainforest-1"
+  },
+  {
+   "answer": "Climate fluctuations",
+   "margin": 12.6425,
+   "citations": [
+    "Amazon_rainforest-1#0"
+   ],
+   "search_ms": 1.3835419999995793,
+   "retrieve_ms": 1.6777090058894828,
+   "total_ms": 109.56716700457036,
+   "ids": [
+    "Amazon_rainforest-1#0",
+    "Southern_California-1#0",
+    "Imperialism-0#0"
+   ],
+   "rerank_ms": 21.845415991265327,
+   "reader_ms": 86.04404200741556,
+   "id": "5725be0f271a42140099d118",
+   "question": "What has allowed for the Savanna region to expand into the tropics?",
+   "refs": [
+    "Climate fluctuations during the last 34 million years have allowed savanna regions to expand into the tropics.",
+    "Climate fluctuations during the last 34 million years",
+    "Climate fluctuations"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Amazon_rainforest-1"
+  },
+  {
+   "answer": "Oligocene",
+   "margin": 14.7798,
+   "citations": [
+    "Amazon_rainforest-1#0"
+   ],
+   "search_ms": 1.416917000000467,
+   "retrieve_ms": 1.7115410009864718,
+   "total_ms": 118.67125000571832,
+   "ids": [
+    "Amazon_rainforest-1#0",
+    "Amazon_rainforest-0#0",
+    "Amazon_rainforest-0#96"
+   ],
+   "rerank_ms": 21.404750004876405,
+   "reader_ms": 95.55495899985544,
+   "id": "5725be0f271a42140099d119",
+   "question": "During what time did the rainforest spanned a narrow band? ",
+   "refs": [
+    "During the Oligocene, for example, the rainforest spanned a relatively narrow band.",
+    "Oligocene"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Amazon_rainforest-1"
+  },
+  {
+   "answer": "last glacial maximum",
+   "margin": 7.3567,
+   "citations": [
+    "Amazon_rainforest-1#0"
+   ],
+   "search_ms": 1.3360420000008162,
+   "retrieve_ms": 1.6805420018499717,
+   "total_ms": 92.56616700440645,
+   "ids": [
+    "Amazon_rainforest-1#0",
+    "Geology-0#96",
+    "Jacksonville,_Florida-1#96"
+   ],
+   "rerank_ms": 18.94512500439305,
+   "reader_ms": 71.94049999816343,
+   "id": "5725be0f271a42140099d11a",
+   "question": "When did it retract to a inland formation?",
+   "refs": [
+    "It expanded again during the Middle Miocene, then retracted to a mostly inland formation at the last glacial maximum.",
+    "Middle Miocene",
+    "at the last glacial maximum"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Amazon_rainforest-1"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.4057909999992262,
+   "retrieve_ms": 1.7185000033350661,
+   "total_ms": 109.01687500881962,
+   "ids": [
+    "Amazon_rainforest-1#0",
+    "Geology-1#0",
+    "Intergovernmental_Panel_on_Climate_Change-0#96"
+   ],
+   "rerank_ms": 18.727457994828,
+   "reader_ms": 88.57091701065656,
+   "id": "5a0c677bf5590b0018dab3ee",
+   "question": "What type of climate stop reinforced from spreading across the continent?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Amazon_rainforest-1"
+  },
+  {
+   "answer": "two cells deep",
+   "margin": 13.9174,
+   "citations": [
+    "Ctenophora-0#96"
+   ],
+   "search_ms": 1.4493750000001455,
+   "retrieve_ms": 1.7769169935490936,
+   "total_ms": 124.11887499911245,
+   "ids": [
+    "Ctenophora-0#0",
+    "Ctenophora-1#0",
+    "Ctenophora-0#96"
+   ],
+   "rerank_ms": 22.566333005670458,
+   "reader_ms": 99.7756249998929,
+   "id": "5725c0f289a1e219009abdf2",
+   "question": "What is a ctenophora?",
+   "refs": [
+    "phylum of animals that live in marine waters",
+    "a phylum of animals",
+    "comb jellies"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Ctenophora-0"
+  },
+  {
+   "answer": "combs",
+   "margin": 10.2065,
+   "citations": [
+    "Ctenophora-0#0"
+   ],
+   "search_ms": 1.3342920000013692,
+   "retrieve_ms": 1.651208003750071,
+   "total_ms": 127.1885000023758,
+   "ids": [
+    "Ctenophora-0#0",
+    "Ctenophora-1#96",
+    "Imperialism-0#0"
+   ],
+   "rerank_ms": 22.790667004301213,
+   "reader_ms": 102.74662499432452,
+   "id": "5725c0f289a1e219009abdf3",
+   "question": "What does the ctenophora use to swim?",
+   "refs": [
+    "‘combs’ – groups of cilia",
+    "cilia"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Ctenophora-0"
+  },
+  {
+   "answer": "",
+   "margin": -8.5721,
+   "citations": [],
+   "search_ms": 1.4061249999995198,
+   "retrieve_ms": 1.7162500007543713,
+   "total_ms": 121.48829200305045,
+   "ids": [
+    "Ctenophora-0#96",
+    "Ctenophora-0#0",
+    "Ctenophora-1#96"
+   ],
+   "rerank_ms": 23.66966700355988,
+   "reader_ms": 96.1023749987362,
+   "id": "5725c0f289a1e219009abdf4",
+   "question": "What does ctenophora use for digestion and respiration?",
+   "refs": [
+    "water flow through the body cavity",
+    "water flow"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Ctenophora-0"
+  },
+  {
+   "answer": "",
+   "margin": -9.7516,
+   "citations": [],
+   "search_ms": 1.4252079999987473,
+   "retrieve_ms": 1.7190409998875111,
+   "total_ms": 118.98049998853821,
+   "ids": [
+    "Ctenophora-0#0",
+    "Ctenophora-1#96",
+    "Harvard_University-1#0"
+   ],
+   "rerank_ms": 21.87091700034216,
+   "reader_ms": 95.39054198830854,
+   "id": "5725c0f289a1e219009abdf5",
+   "question": "How large can ctenophora grow?",
+   "refs": [
+    "1.5 m (4 ft 11 in)",
+    "a few millimeters to 1.5 m"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Ctenophora-0"
+  },
+  {
+   "answer": "",
+   "margin": -8.2381,
+   "citations": [],
+   "search_ms": 1.3757079999995767,
+   "retrieve_ms": 1.6912909923121333,
+   "total_ms": 121.12120799429249,
+   "ids": [
+    "Ctenophora-0#0",
+    "Ctenophora-0#96",
+    "Black_Death-1#0"
+   ],
+   "rerank_ms": 22.024542005965486,
+   "reader_ms": 97.40537499601487,
+   "id": "5a8349a2e60761001a2eb509",
+   "question": "What are cnidarians commonly called?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Ctenophora-0"
+  },
+  {
+   "answer": "Fresno",
+   "margin": 10.5638,
+   "citations": [
+    "Fresno,_California-0#0"
+   ],
+   "search_ms": 1.3473329999997077,
+   "retrieve_ms": 1.6485419910168275,
+   "total_ms": 107.16408299049363,
+   "ids": [
+    "Fresno,_California-0#0",
+    "Southern_California-0#0",
+    "Jacksonville,_Florida-0#0"
+   ],
+   "rerank_ms": 18.982749999850057,
+   "reader_ms": 86.53279099962674,
+   "id": "5725ce4d38643c19005acd4d",
+   "question": "Which city is the fifth-largest city in California?",
+   "refs": [
+    "Fresno"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Fresno,_California-0"
+  },
+  {
+   "answer": "220 miles",
+   "margin": 13.0378,
+   "citations": [
+    "Fresno,_California-0#0"
+   ],
+   "search_ms": 1.436916000000565,
+   "retrieve_ms": 1.7242500034626573,
+   "total_ms": 102.31200000271201,
+   "ids": [
+    "Fresno,_California-0#0",
+    "Fresno,_California-1#0",
+    "Southern_California-0#0"
+   ],
+   "rerank_ms": 18.334499996853992,
+   "reader_ms": 82.25325000239536,
+   "id": "5725ce4d38643c19005acd4e",
+   "question": "How far is Fresno from Los Angeles?",
+   "refs": [
+    "220 miles (350 km)"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Fresno,_California-0"
+  },
+  {
+   "answer": "ash tree",
+   "margin": 12.1587,
+   "citations": [
+    "Fresno,_California-0#0"
+   ],
+   "search_ms": 1.3838749999995343,
+   "retrieve_ms": 1.6633750055916607,
+   "total_ms": 104.0457910130499,
+   "ids": [
+    "Fresno,_California-0#0",
+    "Fresno,_California-1#0",
+    "Rhine-1#96"
+   ],
+   "rerank_ms": 20.281207995139994,
+   "reader_ms": 82.10120801231824,
+   "id": "5725ce4d38643c19005acd4f",
+   "question": "What does the name Fresno mean in Spanish?",
+   "refs": [
+    "ash tree"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Fresno,_California-0"
+  },
+  {
+   "answer": "ash leaf",
+   "margin": 16.1124,
+   "citations": [
+    "Fresno,_California-0#0"
+   ],
+   "search_ms": 1.427083999999013,
+   "retrieve_ms": 1.726916991174221,
+   "total_ms": 112.58920899126679,
+   "ids": [
+    "Fresno,_California-0#0",
+    "Fresno,_California-1#0",
+    "Warsaw-0#0"
+   ],
+   "rerank_ms": 18.931625003460795,
+   "reader_ms": 91.93066699663177,
+   "id": "5725ce4d38643c19005acd50",
+   "question": "What is featured on the city of Fresno's city flag?",
+   "refs": [
+    "ash leaf",
+    "an ash leaf"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Fresno,_California-0"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.35504199999923,
+   "retrieve_ms": 1.6297909896820784,
+   "total_ms": 106.77837498951703,
+   "ids": [
+    "Fresno,_California-0#0",
+    "Southern_California-0#0",
+    "Jacksonville,_Florida-0#0"
+   ],
+   "rerank_ms": 18.902959011029452,
+   "reader_ms": 86.2456249888055,
+   "id": "5a7b054521c2de001afe9cce",
+   "question": "What is the population of Los Angeles?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Fresno,_California-0"
+  },
+  {
+   "answer": "1872",
+   "margin": 5.9866,
+   "citations": [
+    "Fresno,_California-1#0"
+   ],
+   "search_ms": 1.4074999999993452,
+   "retrieve_ms": 1.6892080020625144,
+   "total_ms": 97.00779199192766,
+   "ids": [
+    "Fresno,_California-1#0",
+    "Jacksonville,_Florida-1#96",
+    "Harvard_University-0#0"
+   ],
+   "rerank_ms": 17.554541991557926,
+   "reader_ms": 77.76404199830722,
+   "id": "5725cfd0271a42140099d225",
+   "question": "The Central Pacific Railroad established a station for its new line in what year?",
+   "refs": [
+    "1872"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Fresno,_California-1"
+  },
+  {
+   "answer": "convenience of the railroad and worried about flooding",
+   "margin": 9.5722,
+   "citations": [
+    "Fresno,_California-1#0"
+   ],
+   "search_ms": 1.3580000000001746,
+   "retrieve_ms": 1.684000002569519,
+   "total_ms": 115.25116700795479,
+   "ids": [
+    "Fresno,_California-1#0",
+    "Fresno,_California-0#0",
+    "Jacksonville,_Florida-1#0"
+   ],
+   "rerank_ms": 19.159292001859285,
+   "reader_ms": 94.40787500352599,
+   "id": "5725cfd0271a42140099d226",
+   "question": "What were the reasons why residents moved to the town of Fresno Station?",
+   "refs": [
+    "the convenience of the railroad and worried about flooding",
+    "drawn by the convenience of the railroad and worried about flooding"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Fresno,_California-1"
+  },
+  {
+   "answer": "1885",
+   "margin": 15.2196,
+   "citations": [
+    "Fresno,_California-1#0"
+   ],
+   "search_ms": 1.418999999999869,
+   "retrieve_ms": 1.7390830034855753,
+   "total_ms": 99.40679199644364,
+   "ids": [
+    "Fresno,_California-1#0",
+    "Fresno,_California-0#0",
+    "Jacksonville,_Florida-1#96"
+   ],
+   "rerank_ms": 18.654291998245753,
+   "reader_ms": 79.01341699471232,
+   "id": "5725cfd0271a42140099d227",
+   "question": "In what year did Fresno become an incorporated city?",
+   "refs": [
+    "1885"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Fresno,_California-1"
+  },
+  {
+   "answer": "47",
+   "margin": 13.8805,
+   "citations": [
+    "Fresno,_California-1#0"
+   ],
+   "search_ms": 1.3481670000001031,
+   "retrieve_ms": 1.6437080048490316,
+   "total_ms": 95.02745801000856,
+   "ids": [
+    "Fresno,_California-1#0",
+    "Fresno,_California-0#0",
+    "Steam_engine-1#96"
+   ],
+   "rerank_ms": 19.29220900638029,
+   "reader_ms": 74.09154099877924,
+   "id": "5725cfd0271a42140099d228",
+   "question": "How many streetcars did the Fresno Traction Company operate in 1931?",
+   "refs": [
+    "47 streetcars",
+    "47"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Fresno,_California-1"
+  },
+  {
+   "answer": "1872",
+   "margin": 14.4651,
+   "citations": [
+    "Fresno,_California-1#0"
+   ],
+   "search_ms": 1.4440000000013242,
+   "retrieve_ms": 1.7538749962113798,
+   "total_ms": 97.45879199181218,
+   "ids": [
+    "Fresno,_California-1#0",
+    "Harvard_University-0#0",
+    "Victoria_(Australia)-0#96"
+   ],
+   "rerank_ms": 19.07045900588855,
+   "reader_ms": 76.63445798971225,
+   "id": "5a7b05cd21c2de001afe9cd8",
+   "question": "When was the Central Pacific Railroad founded?",
+   "refs": [],
+   "baseline": false,
+   "correct": false,
+   "source": "Fresno,_California-1"
+  },
+  {
+   "answer": "another principal networking paradigm",
+   "margin": 12.74,
+   "citations": [
+    "Packet_switching-1#0"
+   ],
+   "search_ms": 1.3971249999995052,
+   "retrieve_ms": 1.685333001660183,
+   "total_ms": 103.58108299260493,
+   "ids": [
+    "Packet_switching-1#0",
+    "Packet_switching-0#96",
+    "Packet_switching-0#0"
+   ],
+   "rerank_ms": 21.814874999108724,
+   "reader_ms": 80.08087499183603,
+   "id": "5725d52f89a1e219009abf78",
+   "question": "Packet Switching contrast with what other principal ",
+   "refs": [
+    "circuit switching"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Packet_switching-1"
+  },
+  {
+   "answer": "a fee per unit of connection time",
+   "margin": 13.3878,
+   "citations": [
+    "Packet_switching-1#0"
+   ],
+   "search_ms": 1.3582079999996495,
+   "retrieve_ms": 1.728000002913177,
+   "total_ms": 95.36212499369867,
+   "ids": [
+    "Packet_switching-1#0",
+    "Packet_switching-0#0",
+    "Packet_switching-0#96"
+   ],
+   "rerank_ms": 20.501334001892246,
+   "reader_ms": 73.13279098889325,
+   "id": "5725d52f89a1e219009abf79",
+   "question": "What is circuit switching characterized by",
+   "refs": [
+    "circuit switching is characterized by a fee per unit of connection time",
+    "a method which pre-allocates dedicated network bandwidth specifically for each communication session",
+    "fee per unit of connection time"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Packet_switching-1"
+  },
+  {
+   "answer": "by a fee per unit of information transmitted",
+   "margin": 5.8626,
+   "citations": [
+    "Packet_switching-1#0"
+   ],
+   "search_ms": 1.3028330000015558,
+   "retrieve_ms": 1.5910419897409156,
+   "total_ms": 101.81879199808463,
+   "ids": [
+    "Packet_switching-1#0",
+    "Packet_switching-0#96",
+    "Packet_switching-0#0"
+   ],
+   "rerank_ms": 19.845375005388632,
+   "reader_ms": 80.38237500295509,
+   "id": "5725d52f89a1e219009abf7a",
+   "question": "How is packet switching charecterized",
+   "refs": [
+    "by a fee per unit of information transmitted",
+    "a fee per unit of information transmitted",
+    "fee per unit of information transmitted"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Packet_switching-1"
+  },
+  {
+   "answer": "circuit switching",
+   "margin": 8.9278,
+   "citations": [
+    "Packet_switching-1#0"
+   ],
+   "search_ms": 1.414958999999726,
+   "retrieve_ms": 1.8034169916063547,
+   "total_ms": 99.05662499659229,
+   "ids": [
+    "Packet_switching-1#0",
+    "Packet_switching-0#0",
+    "Packet_switching-0#96"
+   ],
+   "rerank_ms": 19.1670000058366,
+   "reader_ms": 78.08620799914934,
+   "id": "572634a789a1e219009ac56c",
+   "question": "What does Packet switching contrast with ",
+   "refs": [
+    "circuit switching"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Packet_switching-1"
+  },
+  {
+   "answer": "a method which pre-allocates dedicated network bandwidth specifically for each communication session",
+   "margin": 14.9326,
+   "citations": [
+    "Packet_switching-1#0"
+   ],
+   "search_ms": 1.295125000000553,
+   "retrieve_ms": 1.6152499883901328,
+   "total_ms": 93.6207919876324,
+   "ids": [
+    "Packet_switching-1#0",
+    "Packet_switching-0#0",
+    "Packet_switching-0#96"
+   ],
+   "rerank_ms": 17.275083999265917,
+   "reader_ms": 74.73045799997635,
+   "id": "5a55068b134fea001a0e180c",
+   "question": "What is Circuit Switching? ",
+   "refs": [],
+   "baseline": false,
+   "correct": false,
+   "source": "Packet_switching-1"
+  },
+  {
+   "answer": "Central Asia",
+   "margin": 13.401,
+   "citations": [
+    "Black_Death-0#0"
+   ],
+   "search_ms": 1.4133330000004207,
+   "retrieve_ms": 1.7266659997403622,
+   "total_ms": 116.62745800276753,
+   "ids": [
+    "Black_Death-0#0",
+    "Black_Death-1#0",
+    "Victoria_(Australia)-1#0"
+   ],
+   "rerank_ms": 18.70466700347606,
+   "reader_ms": 96.1961249995511,
+   "id": "57264684708984140094c123",
+   "question": "Where did the black death originate?",
+   "refs": [
+    "the arid plains of Central Asia",
+    "Central Asia"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Black_Death-0"
+  },
+  {
+   "answer": "Spreading",
+   "margin": 11.7751,
+   "citations": [
+    "Black_Death-0#0"
+   ],
+   "search_ms": 1.374667000000045,
+   "retrieve_ms": 1.6810840024845675,
+   "total_ms": 117.14570899493992,
+   "ids": [
+    "Black_Death-0#0",
+    "Rhine-0#0",
+    "Packet_switching-0#96"
+   ],
+   "rerank_ms": 20.908457998302765,
+   "reader_ms": 94.55616699415259,
+   "id": "57264684708984140094c124",
+   "question": "How did the black death make it to the Mediterranean and Europe?",
+   "refs": [
+    "merchant ships.",
+    "merchant ships",
+    "Silk Road"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Black_Death-0"
+  },
+  {
+   "answer": "30–60%",
+   "margin": 17.4377,
+   "citations": [
+    "Black_Death-0#0"
+   ],
+   "search_ms": 1.4697500000002037,
+   "retrieve_ms": 1.7903749976539984,
+   "total_ms": 121.13312500878237,
+   "ids": [
+    "Black_Death-0#0",
+    "French_and_Indian_War-0#0",
+    "Rhine-0#0"
+   ],
+   "rerank_ms": 20.08695900440216,
+   "reader_ms": 99.25579100672621,
+   "id": "57264684708984140094c125",
+   "question": "How much of the European population did the black death kill?",
+   "refs": [
+    "30–60% of Europe's total population",
+    "30–60%"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Black_Death-0"
+  },
+  {
+   "answer": "17th century",
+   "margin": 14.1626,
+   "citations": [
+    "Black_Death-0#0"
+   ],
+   "search_ms": 1.520250000001397,
+   "retrieve_ms": 1.8836250092135742,
+   "total_ms": 116.0147920018062,
+   "ids": [
+    "Black_Death-0#0",
+    "Victoria_(Australia)-1#0",
+    "French_and_Indian_War-0#0"
+   ],
+   "rerank_ms": 20.209458001772873,
+   "reader_ms": 93.92170899081975,
+   "id": "57264684708984140094c126",
+   "question": "When did the world's population finally recover from the black death?",
+   "refs": [
+    "the 17th century",
+    "17th century"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Black_Death-0"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.4131669999987935,
+   "retrieve_ms": 1.7118749965447932,
+   "total_ms": 119.55324999871664,
+   "ids": [
+    "Black_Death-0#0",
+    "Black_Death-1#0",
+    "Imperialism-0#0"
+   ],
+   "rerank_ms": 18.41275001061149,
+   "reader_ms": 99.42862499156035,
+   "id": "5a2eb84ba83784001a7d241f",
+   "question": "In what year did the Black Death originate in Central Asia?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Black_Death-0"
+  },
+  {
+   "answer": "melt",
+   "margin": 13.836,
+   "citations": [
+    "Geology-0#0"
+   ],
+   "search_ms": 1.3626249999979336,
+   "retrieve_ms": 1.640582995605655,
+   "total_ms": 112.40050000196788,
+   "ids": [
+    "Geology-0#0",
+    "Geology-0#96",
+    "Geology-1#0"
+   ],
+   "rerank_ms": 18.479334001312964,
+   "reader_ms": 92.28058300504927,
+   "id": "572657d9dd62a815002e8230",
+   "question": "An igneous rock is a rock that crystallizes from what?",
+   "refs": [
+    "melt (magma and/or lava)",
+    "melt",
+    "rock crystallizes from melt (magma and/or lava)"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Geology-0"
+  },
+  {
+   "answer": "metamorphic",
+   "margin": -2.4092,
+   "citations": [
+    "Geology-0#0",
+    "Geology-0#96"
+   ],
+   "search_ms": 1.3446659999972326,
+   "retrieve_ms": 1.5994160057744011,
+   "total_ms": 111.34141600632574,
+   "ids": [
+    "Geology-0#0",
+    "Geology-0#96",
+    "Geology-1#0"
+   ],
+   "rerank_ms": 17.861791988252662,
+   "reader_ms": 91.88020801229868,
+   "id": "572657d9dd62a815002e8231",
+   "question": "Sedimentary rock can be turned into which of the three types of rock?",
+   "refs": [
+    "metamorphic rock",
+    "metamorphic"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Geology-0"
+  },
+  {
+   "answer": "a new magma",
+   "margin": 13.9218,
+   "citations": [
+    "Geology-0#96"
+   ],
+   "search_ms": 1.333666999998968,
+   "retrieve_ms": 1.5799590037204325,
+   "total_ms": 105.17162499309052,
+   "ids": [
+    "Geology-0#96",
+    "Geology-0#0",
+    "Ctenophora-1#96"
+   ],
+   "rerank_ms": 18.33724998869002,
+   "reader_ms": 85.25441600068007,
+   "id": "572657d9dd62a815002e8232",
+   "question": "When the three types of rock are re-melted what is formed? ",
+   "refs": [
+    "new magma",
+    "igneous",
+    "magma"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Geology-0"
+  },
+  {
+   "answer": "igneous, sedimentary, and metamorphic",
+   "margin": 15.5648,
+   "citations": [
+    "Geology-0#0"
+   ],
+   "search_ms": 1.3072080000019923,
+   "retrieve_ms": 1.5477080014534295,
+   "total_ms": 110.54862500168383,
+   "ids": [
+    "Geology-0#0",
+    "Geology-0#96",
+    "Oxygen-1#0"
+   ],
+   "rerank_ms": 18.4328750037821,
+   "reader_ms": 90.5680419964483,
+   "id": "572657d9dd62a815002e8233",
+   "question": "What are the three major types of rock? ",
+   "refs": [
+    "igneous, sedimentary, and metamorphic"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Geology-0"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.3182080000005953,
+   "retrieve_ms": 1.5572500124108046,
+   "total_ms": 103.63916600181255,
+   "ids": [
+    "Geology-0#0",
+    "Geology-0#96",
+    "Ctenophora-1#96"
+   ],
+   "rerank_ms": 18.94266599265393,
+   "reader_ms": 83.13924999674782,
+   "id": "5a57c667770dc0001aeefd66",
+   "question": "What are three types of crystallization?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Geology-0"
+  },
+  {
+   "answer": "seafloor spreading",
+   "margin": 14.9102,
+   "citations": [
+    "Geology-1#0"
+   ],
+   "search_ms": 1.3847500000010768,
+   "retrieve_ms": 1.6427499940618873,
+   "total_ms": 108.97570899396669,
+   "ids": [
+    "Geology-1#0",
+    "Geology-1#96",
+    "Oxygen-0#0"
+   ],
+   "rerank_ms": 20.191167001030408,
+   "reader_ms": 87.1417919988744,
+   "id": "57265d08708984140094c397",
+   "question": "What was the most important discovery that led to the understanding that Earth's lithosphere is separated into tectonic plates?",
+   "refs": [
+    "seafloor spreading"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Geology-1"
+  },
+  {
+   "answer": "the crust and rigid uppermost portion of the upper mantle",
+   "margin": 13.0313,
+   "citations": [
+    "Geology-1#0"
+   ],
+   "search_ms": 1.2839579999999842,
+   "retrieve_ms": 1.5179579932009801,
+   "total_ms": 104.21325000061188,
+   "ids": [
+    "Geology-1#0",
+    "Geology-1#96",
+    "Oxygen-0#0"
+   ],
+   "rerank_ms": 19.383667007787153,
+   "reader_ms": 83.31162499962375,
+   "id": "57265d08708984140094c398",
+   "question": "Which parts of the Earth are included in the lithosphere? ",
+   "refs": [
+    "the crust and rigid uppermost portion of the upper mantle",
+    "crust and rigid uppermost portion of the upper mantle"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Geology-1"
+  },
+  {
+   "answer": "asthenosphere",
+   "margin": 9.2126,
+   "citations": [
+    "Geology-1#0"
+   ],
+   "search_ms": 1.4071249999979045,
+   "retrieve_ms": 1.755666991812177,
+   "total_ms": 101.65425000013784,
+   "ids": [
+    "Geology-1#0",
+    "Geology-1#96",
+    "Oxygen-0#0"
+   ],
+   "rerank_ms": 18.174791999626905,
+   "reader_ms": 81.72379100869875,
+   "id": "57265d08708984140094c399",
+   "question": "What is another word for the Earth's upper mantle?",
+   "refs": [
+    "asthenosphere"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Geology-1"
+  },
+  {
+   "answer": "the convecting mantle",
+   "margin": 13.8063,
+   "citations": [
+    "Geology-1#96"
+   ],
+   "search_ms": 1.3917079999991984,
+   "retrieve_ms": 1.679333989159204,
+   "total_ms": 94.86774999822956,
+   "ids": [
+    "Geology-1#96",
+    "Geology-1#0",
+    "Oxygen-0#96"
+   ],
+   "rerank_ms": 19.888541006366722,
+   "reader_ms": 73.29987500270363,
+   "id": "57265d08708984140094c39a",
+   "question": "Plate tectonics can be seen as the intimate coupling between rigid plates on the surface of the Earth and what? ",
+   "refs": [
+    "the convecting mantle",
+    "convection of the mantle"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Geology-1"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.420749999997497,
+   "retrieve_ms": 1.734874997055158,
+   "total_ms": 123.4340419905493,
+   "ids": [
+    "Geology-1#0",
+    "Steam_engine-1#0",
+    "Scottish_Parliament-1#0"
+   ],
+   "rerank_ms": 19.651374997920357,
+   "reader_ms": 102.04779199557379,
+   "id": "5a57ca90770dc0001aeefd70",
+   "question": "When was the most important discovery about thermal boundaries made?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "Geology-1"
+  },
+  {
+   "answer": "healthcare",
+   "margin": 14.6639,
+   "citations": [
+    "Pharmacy-1#0"
+   ],
+   "search_ms": 1.3863339999988966,
+   "retrieve_ms": 1.6900000046007335,
+   "total_ms": 107.92316700099036,
+   "ids": [
+    "Pharmacy-1#0",
+    "Pharmacy-0#0",
+    "Pharmacy-0#96"
+   ],
+   "rerank_ms": 19.000458996742964,
+   "reader_ms": 87.23270799964666,
+   "id": "5726d9935951b619008f7fed",
+   "question": "What type of professionals are pharmacists?",
+   "refs": [
+    "healthcare professionals",
+    "healthcare",
+    "healthcare professionals with specialised education"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Pharmacy-1"
+  },
+  {
+   "answer": "optimal",
+   "margin": 13.1398,
+   "citations": [
+    "Pharmacy-1#0"
+   ],
+   "search_ms": 2.6112910000010743,
+   "retrieve_ms": 3.085749995079823,
+   "total_ms": 117.733249993762,
+   "ids": [
+    "Pharmacy-1#0",
+    "Pharmacy-0#0",
+    "Pharmacy-0#96"
+   ],
+   "rerank_ms": 24.592708999989554,
+   "reader_ms": 90.05479099869262,
+   "id": "5726d9935951b619008f7fee",
+   "question": "What types of health outcomes do pharmacists aim for with their patients?",
+   "refs": [
+    "optimal health outcomes",
+    "optimal"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Pharmacy-1"
+  },
+  {
+   "answer": "drug",
+   "margin": 10.4364,
+   "citations": [
+    "Pharmacy-1#0"
+   ],
+   "search_ms": 1.5495840000003227,
+   "retrieve_ms": 1.9263340072939172,
+   "total_ms": 116.0310420091264,
+   "ids": [
+    "Pharmacy-1#0",
+    "Immune_system-1#0",
+    "Imperialism-0#0"
+   ],
+   "rerank_ms": 20.124125003349036,
+   "reader_ms": 93.98058299848344,
+   "id": "5726d9935951b619008f7fef",
+   "question": "What type of treatment are pharmacists important for?",
+   "refs": [
+    "optimisation of a drug treatment for an individual",
+    "optimisation of a drug treatment"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Pharmacy-1"
+  },
+  {
+   "answer": "herbs not listed",
+   "margin": 8.2994,
+   "citations": [
+    "Pharmacy-0#96"
+   ],
+   "search_ms": 0.9609999999993306,
+   "retrieve_ms": 1.3873749994672835,
+   "total_ms": 123.51987499278039,
+   "ids": [
+    "Pharmacy-1#0",
+    "Pharmacy-0#0",
+    "Pharmacy-0#96"
+   ],
+   "rerank_ms": 20.557916999678127,
+   "reader_ms": 101.57458299363498,
+   "id": "5726d9935951b619008f7ff0",
+   "question": "What other role do many pharmacists play?",
+   "refs": [
+    "small-business proprietors"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Pharmacy-1"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.1772920000003069,
+   "retrieve_ms": 1.5942089958116412,
+   "total_ms": 120.08724999031983,
+   "ids": [
+    "Pharmacy-1#0",
+    "Pharmacy-0#0",
+    "Ctenophora-1#96"
+   ],
+   "rerank_ms": 20.92954100226052,
+   "reader_ms": 97.56349999224767,
+   "id": "5a6cb66c4eec6b001a80a62e",
+   "question": "What type of professionals do pharmacists lack?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Pharmacy-1"
+  },
+  {
+   "answer": "Civil disobedience",
+   "margin": 16.612,
+   "citations": [
+    "Civil_disobedience-0#0"
+   ],
+   "search_ms": 1.0272919999988517,
+   "retrieve_ms": 1.400000008288771,
+   "total_ms": 137.78679100505542,
+   "ids": [
+    "Civil_disobedience-0#0",
+    "Islamism-0#0",
+    "Imperialism-1#0"
+   ],
+   "rerank_ms": 24.460290995193645,
+   "reader_ms": 111.926500001573,
+   "id": "57271c235951b619008f860b",
+   "question": "What is it called when people in society rebel against laws they think are unfair?",
+   "refs": [
+    "Civil disobedience"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Civil_disobedience-0"
+  },
+  {
+   "answer": "American Civil Rights Movement, in the Singing Revolution",
+   "margin": 5.2902,
+   "citations": [
+    "Civil_disobedience-0#0"
+   ],
+   "search_ms": 1.1294579999994312,
+   "retrieve_ms": 1.4804999955231324,
+   "total_ms": 208.512500001234,
+   "ids": [
+    "Civil_disobedience-0#0",
+    "Civil_disobedience-1#0",
+    "Imperialism-0#0"
+   ],
+   "rerank_ms": 20.18658400629647,
+   "reader_ms": 186.8454159994144,
+   "id": "57271c235951b619008f860c",
+   "question": "What is an example of major civil disobedience in South Africa?",
+   "refs": [
+    "apartheid",
+    "fight against apartheid",
+    "the fight against apartheid",
+    "Singing Revolution to bring independence to the Baltic countries"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Civil_disobedience-0"
+  },
+  {
+   "answer": "Singing Revolution",
+   "margin": 12.7021,
+   "citations": [
+    "Civil_disobedience-0#0"
+   ],
+   "search_ms": 1.5108749999999418,
+   "retrieve_ms": 2.0516660006251186,
+   "total_ms": 131.5735410025809,
+   "ids": [
+    "Civil_disobedience-0#0",
+    "Huguenot-1#96",
+    "Warsaw-1#96"
+   ],
+   "rerank_ms": 26.22820901160594,
+   "reader_ms": 103.29366599034984,
+   "id": "57271c235951b619008f860d",
+   "question": "What was the the movement called that brought Baltic countries independence from the Soviet Union?",
+   "refs": [
+    "Singing Revolution",
+    "the Singing Revolution"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Civil_disobedience-0"
+  },
+  {
+   "answer": "Ukraine",
+   "margin": 15.0165,
+   "citations": [
+    "Civil_disobedience-0#0"
+   ],
+   "search_ms": 1.1135830000021087,
+   "retrieve_ms": 1.4768330001970753,
+   "total_ms": 122.17962500290014,
+   "ids": [
+    "Civil_disobedience-0#0",
+    "Victoria_(Australia)-1#0",
+    "Southern_California-0#0"
+   ],
+   "rerank_ms": 22.37237499502953,
+   "reader_ms": 98.33041700767353,
+   "id": "57271c235951b619008f860e",
+   "question": "In 2004 the Orange revolution occurred in what country?",
+   "refs": [
+    "Ukraine"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Civil_disobedience-0"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.9373750000013388,
+   "retrieve_ms": 1.2737090000882745,
+   "total_ms": 123.0872919986723,
+   "ids": [
+    "Civil_disobedience-0#0",
+    "Rhine-1#96",
+    "Islamism-0#0"
+   ],
+   "rerank_ms": 22.884958001668565,
+   "reader_ms": 98.92862499691546,
+   "id": "5a66413dc2b11c001a425ec7",
+   "question": "What is the definition of Germany adopting a Communist government?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Civil_disobedience-0"
+  },
+  {
+   "answer": "Construction",
+   "margin": 14.1952,
+   "citations": [
+    "Construction-0#0"
+   ],
+   "search_ms": 1.0139579999995476,
+   "retrieve_ms": 1.349915997707285,
+   "total_ms": 100.83112500433344,
+   "ids": [
+    "Construction-0#0",
+    "Construction-1#0",
+    "Steam_engine-0#0"
+   ],
+   "rerank_ms": 18.435999998473562,
+   "reader_ms": 81.0452090081526,
+   "id": "57273a465951b619008f86ff",
+   "question": "What is the process of constructing a building or infrastructure?",
+   "refs": [
+    "Construction"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Construction-0"
+  },
+  {
+   "answer": "manufacturing",
+   "margin": 11.8723,
+   "citations": [
+    "Construction-0#0"
+   ],
+   "search_ms": 1.1294159999997646,
+   "retrieve_ms": 1.4557090034941211,
+   "total_ms": 116.40558400540613,
+   "ids": [
+    "Construction-0#0",
+    "Oxygen-1#0",
+    "Oxygen-0#0"
+   ],
+   "rerank_ms": 24.058999988483265,
+   "reader_ms": 90.89087501342874,
+   "id": "57273a465951b619008f8700",
+   "question": "What typically involves mass production of similar items without a designated purchaser?",
+   "refs": [
+    "manufacturing"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Construction-0"
+  },
+  {
+   "answer": "six to nine percent",
+   "margin": 5.4541,
+   "citations": [
+    "Construction-0#0"
+   ],
+   "search_ms": 0.9014590000006137,
+   "retrieve_ms": 1.1871249880641699,
+   "total_ms": 103.28895799466409,
+   "ids": [
+    "Construction-0#0",
+    "Victoria_(Australia)-0#0",
+    "Construction-1#0"
+   ],
+   "rerank_ms": 18.031708008493297,
+   "reader_ms": 84.07012499810662,
+   "id": "57273a465951b619008f8701",
+   "question": "What percentile of gross domestic product is construction comprised of?",
+   "refs": [
+    "six to nine percent"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Construction-0"
+  },
+  {
+   "answer": "zoning requirements, the environmental impact of the job",
+   "margin": -2.895,
+   "citations": [
+    "Construction-1#0"
+   ],
+   "search_ms": 1.0679999999993015,
+   "retrieve_ms": 1.337374997092411,
+   "total_ms": 100.96266699838452,
+   "ids": [
+    "Construction-0#0",
+    "Construction-1#0",
+    "Geology-0#0"
+   ],
+   "rerank_ms": 17.2550839924952,
+   "reader_ms": 82.37020800879691,
+   "id": "57273a465951b619008f8702",
+   "question": "What three things are needed for construction to take place?",
+   "refs": [
+    "planning,[citation needed] design, and financing",
+    "planning,[citation needed] design, and financing and continues until the project is built"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Construction-0"
+  },
+  {
+   "answer": "mining activity",
+   "margin": -5.8825,
+   "citations": [
+    "Victoria_(Australia)-0#0"
+   ],
+   "search_ms": 0.8616249999977299,
+   "retrieve_ms": 1.141582994023338,
+   "total_ms": 111.18012499355245,
+   "ids": [
+    "Construction-0#0",
+    "Victoria_(Australia)-0#0",
+    "Sky_(United_Kingdom)-0#0"
+   ],
+   "rerank_ms": 18.07633400312625,
+   "reader_ms": 91.96220799640287,
+   "id": "5a234eef82b03a001a4aa76a",
+   "question": "What involves limited production with a designated purchase? ",
+   "refs": [],
+   "baseline": false,
+   "correct": false,
+   "source": "Construction-0"
+  },
+  {
+   "answer": "An architect",
+   "margin": 14.4804,
+   "citations": [
+    "Construction-1#0"
+   ],
+   "search_ms": 1.1865839999991294,
+   "retrieve_ms": 1.5478749992325902,
+   "total_ms": 116.02258300990798,
+   "ids": [
+    "Construction-1#0",
+    "Construction-0#0",
+    "Pharmacy-1#0"
+   ],
+   "rerank_ms": 20.54291700187605,
+   "reader_ms": 93.93179100879934,
+   "id": "57273cca708984140094db33",
+   "question": "Who normally manages a construction job?",
+   "refs": [
+    "An architect",
+    "architect"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Construction-1"
+  },
+  {
+   "answer": "a construction manager, design engineer, construction engineer or project manager",
+   "margin": 11.8594,
+   "citations": [
+    "Construction-1#0"
+   ],
+   "search_ms": 1.3867909999971744,
+   "retrieve_ms": 1.8482500017853454,
+   "total_ms": 115.32933299895376,
+   "ids": [
+    "Construction-1#0",
+    "Construction-0#0",
+    "Pharmacy-1#0"
+   ],
+   "rerank_ms": 19.37537499179598,
+   "reader_ms": 94.10570800537243,
+   "id": "57273cca708984140094db34",
+   "question": "Who normally supervises a construction job?",
+   "refs": [
+    "a construction manager, design engineer, construction engineer or project manager",
+    "construction engineer or project manager",
+    "construction manager, design engineer, construction engineer or project manager"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Construction-1"
+  },
+  {
+   "answer": "effective planning",
+   "margin": 17.3984,
+   "citations": [
+    "Construction-1#0"
+   ],
+   "search_ms": 1.0100840000013704,
+   "retrieve_ms": 1.3227500021457672,
+   "total_ms": 115.03279200405814,
+   "ids": [
+    "Construction-1#0",
+    "Steam_engine-1#0",
+    "Construction-0#0"
+   ],
+   "rerank_ms": 21.066583998617716,
+   "reader_ms": 92.64345800329465,
+   "id": "57273cca708984140094db35",
+   "question": "What is essential for the successful execution of a project?",
+   "refs": [
+    "effective planning"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Construction-1"
+  },
+  {
+   "answer": "megaprojects",
+   "margin": 18.2407,
+   "citations": [
+    "Construction-1#0"
+   ],
+   "search_ms": 1.2289579999996931,
+   "retrieve_ms": 1.5506250056205317,
+   "total_ms": 109.35266700107604,
+   "ids": [
+    "Construction-1#0",
+    "Construction-0#0",
+    "Warsaw-1#96"
+   ],
+   "rerank_ms": 20.028707993333228,
+   "reader_ms": 87.77333400212228,
+   "id": "57273cca708984140094db36",
+   "question": "The largest construction projects are known as what?",
+   "refs": [
+    "megaprojects"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Construction-1"
+  },
+  {
+   "answer": "charging their students tuition",
+   "margin": -5.7538,
+   "citations": [
+    "Private_school-0#0"
+   ],
+   "search_ms": 1.0324580000014976,
+   "retrieve_ms": 1.3814579870086163,
+   "total_ms": 123.12395799381193,
+   "ids": [
+    "Private_school-0#0",
+    "Harvard_University-0#0",
+    "Packet_switching-0#0"
+   ],
+   "rerank_ms": 17.995084010181017,
+   "reader_ms": 103.7474159966223,
+   "id": "5a2350d582b03a001a4aa773",
+   "question": "What is primarily and independent effort?",
+   "refs": [],
+   "baseline": true,
+   "correct": false,
+   "source": "Construction-1"
+  },
+  {
+   "answer": "$45,000",
+   "margin": 13.8793,
+   "citations": [
+    "Private_school-1#0"
+   ],
+   "search_ms": 2.0192499999975553,
+   "retrieve_ms": 2.566584007581696,
+   "total_ms": 187.5252919999184,
+   "ids": [
+    "Private_school-1#0",
+    "Harvard_University-1#0",
+    "Private_school-0#0"
+   ],
+   "rerank_ms": 49.52983299153857,
+   "reader_ms": 135.42887500079814,
+   "id": "57274712708984140094dbad",
+   "question": "What is the yearly cost of some notable prep schools in New England?",
+   "refs": [
+    "$45,000",
+    "more than $45,000"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Private_school-1"
+  },
+  {
+   "answer": "tuition-free",
+   "margin": 11.144,
+   "citations": [
+    "Private_school-1#0"
+   ],
+   "search_ms": 1.861666000000696,
+   "retrieve_ms": 2.2850829991512,
+   "total_ms": 141.034625004977,
+   "ids": [
+    "Private_school-0#0",
+    "Private_school-1#0",
+    "University_of_Chicago-0#0"
+   ],
+   "rerank_ms": 24.82291699561756,
+   "reader_ms": 113.92662501020823,
+   "id": "57274712708984140094dbae",
+   "question": "What are private schools that charge no tuition called?",
+   "refs": [
+    "'tuition-free",
+    "tuition-free"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Private_school-1"
+  },
+  {
+   "answer": "",
+   "margin": -7.8792,
+   "citations": [],
+   "search_ms": 1.1299999999973807,
+   "retrieve_ms": 1.5503330068895593,
+   "total_ms": 128.77462500182446,
+   "ids": [
+    "Private_school-1#0",
+    "Private_school-0#0",
+    "University_of_Chicago-0#0"
+   ],
+   "rerank_ms": 21.01179199235048,
+   "reader_ms": 106.21250000258442,
+   "id": "57274712708984140094dbaf",
+   "question": "Along with Canada and the United Kingdom, what country generally doesn't refer to universities as private schools?",
+   "refs": [
+    "Australia"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Private_school-1"
+  },
+  {
+   "answer": "",
+   "margin": -8.2983,
+   "citations": [],
+   "search_ms": 1.2394170000006852,
+   "retrieve_ms": 1.6318749985657632,
+   "total_ms": 151.57641700352542,
+   "ids": [
+    "Private_school-1#0",
+    "Private_school-0#0",
+    "University_of_Chicago-0#0"
+   ],
+   "rerank_ms": 21.86424999672454,
+   "reader_ms": 128.08029200823512,
+   "id": "57274712708984140094dbb0",
+   "question": "What region does use the term 'private schools' to refer to universities?",
+   "refs": [
+    "North America"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Private_school-1"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.2370000000009895,
+   "retrieve_ms": 1.669666002271697,
+   "total_ms": 232.69574998994358,
+   "ids": [
+    "Harvard_University-1#0",
+    "University_of_Chicago-0#0",
+    "Private_school-0#0"
+   ],
+   "rerank_ms": 28.00116699654609,
+   "reader_ms": 203.0249169911258,
+   "id": "5a678908f038b7001ab0c296",
+   "question": "How much does it cost yearly to go to a UK university?",
+   "refs": [],
+   "baseline": true,
+   "correct": true,
+   "source": "Private_school-1"
+  },
+  {
+   "answer": "John Harvard",
+   "margin": 9.9617,
+   "citations": [
+    "Harvard_University-0#0"
+   ],
+   "search_ms": 1.4573329999984708,
+   "retrieve_ms": 1.9648750021588057,
+   "total_ms": 152.82258299703244,
+   "ids": [
+    "Harvard_University-0#0",
+    "Harvard_University-0#96",
+    "University_of_Chicago-0#0"
+   ],
+   "rerank_ms": 30.32041699043475,
+   "reader_ms": 120.53729100443888,
+   "id": "5727aa413acd2414000de921",
+   "question": "What individual is the school named after?",
+   "refs": [
+    "John Harvard"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Harvard_University-0"
+  },
+  {
+   "answer": "1977",
+   "margin": 12.1969,
+   "citations": [
+    "Harvard_University-0#96"
+   ],
+   "search_ms": 1.2052499999990687,
+   "retrieve_ms": 1.622290990781039,
+   "total_ms": 160.37124999274965,
+   "ids": [
+    "Harvard_University-0#96",
+    "University_of_Chicago-0#0",
+    "Harvard_University-0#0"
+   ],
+   "rerank_ms": 22.177625010954216,
+   "reader_ms": 136.5713339910144,
+   "id": "5727aa413acd2414000de922",
+   "question": "When did the undergraduate program become coeducational?",
+   "refs": [
+    "1977"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Harvard_University-0"
+  },
+  {
+   "answer": "James Bryant Conant",
+   "margin": 10.5463,
+   "citations": [
+    "Harvard_University-0#96"
+   ],
+   "search_ms": 2.6686659999977564,
+   "retrieve_ms": 3.2142080017365515,
+   "total_ms": 242.15750000439584,
+   "ids": [
+    "Harvard_University-0#96",
+    "French_and_Indian_War-0#0",
+    "Normans-14#0"
+   ],
+   "rerank_ms": 74.52075000037439,
+   "reader_ms": 164.4225420022849,
+   "id": "5727aa413acd2414000de923",
+   "question": "What was the name of the leader through the Great Depression and World War II?",
+   "refs": [
+    "James Bryant Conant"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Harvard_University-0"
+  },
+  {
+   "answer": "Association of American Universities",
+   "margin": 16.6423,
+   "citations": [
+    "Harvard_University-0#96"
+   ],
+   "search_ms": 1.2842500000006112,
+   "retrieve_ms": 1.7366670072078705,
+   "total_ms": 128.58212500577793,
+   "ids": [
+    "Harvard_University-0#96",
+    "Harvard_University-0#0",
+    "Harvard_University-1#0"
+   ],
+   "rerank_ms": 24.36916700389702,
+   "reader_ms": 102.47629099467304,
+   "id": "5727aa413acd2414000de924",
+   "question": "What organization did Harvard found in 1900?",
+   "refs": [
+    "Association of American Universities"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Harvard_University-0"
+  },
+  {
+   "answer": "coeducational",
+   "margin": -5.0142,
+   "citations": [
+    "Harvard_University-0#96"
+   ],
+   "search_ms": 1.0787920000002487,
+   "retrieve_ms": 1.5034169919090346,
+   "total_ms": 266.08587498776615,
+   "ids": [
+    "Harvard_University-0#96",
+    "University_of_Chicago-0#0",
+    "Harvard_University-0#0"
+   ],
+   "rerank_ms": 24.151542005711235,
+   "reader_ms": 240.43091599014588,
+   "id": "5a81ee4b31013a001a334f9d",
+   "question": "What distinction does Radcliffe College have among universities?",
+   "refs": [],
+   "baseline": false,
+   "correct": false,
+   "source": "Harvard_University-0"
+  },
+  {
+   "answer": "Jacksonville",
+   "margin": 11.7395,
+   "citations": [
+    "Jacksonville,_Florida-0#0"
+   ],
+   "search_ms": 1.6592080000009446,
+   "retrieve_ms": 2.1622909989673644,
+   "total_ms": 204.6910829958506,
+   "ids": [
+    "Jacksonville,_Florida-0#0",
+    "Fresno,_California-0#0",
+    "Warsaw-0#0"
+   ],
+   "rerank_ms": 42.89358400274068,
+   "reader_ms": 159.63520799414255,
+   "id": "5727c94bff5b5019007d954a",
+   "question": "Which Florida city has the biggest population?",
+   "refs": [
+    "Jacksonville"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Jacksonville,_Florida-0"
+  },
+  {
+   "answer": "1,345,596",
+   "margin": 17.322,
+   "citations": [
+    "Jacksonville,_Florida-0#0"
+   ],
+   "search_ms": 2.1491669999995793,
+   "retrieve_ms": 2.621207997435704,
+   "total_ms": 287.2987909941003,
+   "ids": [
+    "Jacksonville,_Florida-0#0",
+    "Jacksonville,_Florida-1#0",
+    "Fresno,_California-0#0"
+   ],
+   "rerank_ms": 36.84520800015889,
+   "reader_ms": 247.83237499650568,
+   "id": "5727c94bff5b5019007d954b",
+   "question": "What was the population Jacksonville city as of 2010?",
+   "refs": [
+    "1,345,596"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Jacksonville,_Florida-0"
+  },
+  {
+   "answer": "12th",
+   "margin": 14.3902,
+   "citations": [
+    "Jacksonville,_Florida-0#0"
+   ],
+   "search_ms": 1.4345420000026934,
+   "retrieve_ms": 1.8817499949363992,
+   "total_ms": 147.20604100148194,
+   "ids": [
+    "Jacksonville,_Florida-0#0",
+    "Jacksonville,_Florida-1#0",
+    "Southern_California-0#0"
+   ],
+   "rerank_ms": 27.12841599714011,
+   "reader_ms": 118.19587500940543,
+   "id": "5727c94bff5b5019007d954c",
+   "question": "Based on population alone, what is Jacksonville's ranking in the United States?",
+   "refs": [
+    "12th"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Jacksonville,_Florida-0"
+  },
+  {
+   "answer": "Duval County",
+   "margin": 15.1902,
+   "citations": [
+    "Jacksonville,_Florida-0#0"
+   ],
+   "search_ms": 1.2242089999999735,
+   "retrieve_ms": 1.6160419909283519,
+   "total_ms": 125.05974998930469,
+   "ids": [
+    "Jacksonville,_Florida-0#0",
+    "Jacksonville,_Florida-1#0",
+    "Southern_California-0#0"
+   ],
+   "rerank_ms": 24.22129100887105,
+   "reader_ms": 99.22241698950529,
+   "id": "5727c94bff5b5019007d954d",
+   "question": "In which county does Jacksonville reside?",
+   "refs": [
+    "Duval",
+    "Duval County"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Jacksonville,_Florida-0"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.0490409999983967,
+   "retrieve_ms": 1.4594999956898391,
+   "total_ms": 137.29699999385048,
+   "ids": [
+    "Jacksonville,_Florida-0#0",
+    "Fresno,_California-0#0",
+    "Jacksonville,_Florida-1#0"
+   ],
+   "rerank_ms": 21.414833012386225,
+   "reader_ms": 114.42266698577441,
+   "id": "5a1c539bb4fb5d00187145fa",
+   "question": "Which Florida city has a smallest population?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Jacksonville,_Florida-0"
+  },
+  {
+   "answer": "St. Johns River",
+   "margin": 9.7306,
+   "citations": [
+    "Jacksonville,_Florida-1#0"
+   ],
+   "search_ms": 1.2150000000001455,
+   "retrieve_ms": 1.5800420078448951,
+   "total_ms": 166.22887500852812,
+   "ids": [
+    "Jacksonville,_Florida-1#0",
+    "Jacksonville,_Florida-0#0",
+    "Jacksonville,_Florida-1#96"
+   ],
+   "rerank_ms": 24.93358300125692,
+   "reader_ms": 139.7152499994263,
+   "id": "5727cb4b2ca10214002d9676",
+   "question": "What river runs alongside Jacksonville?",
+   "refs": [
+    "St. Johns",
+    "St. Johns River"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Jacksonville,_Florida-1"
+  },
+  {
+   "answer": "340 miles",
+   "margin": 7.6163,
+   "citations": [
+    "Jacksonville,_Florida-1#0"
+   ],
+   "search_ms": 1.585291999999754,
+   "retrieve_ms": 2.123999991454184,
+   "total_ms": 274.9219999968773,
+   "ids": [
+    "Jacksonville,_Florida-1#0",
+    "Jacksonville,_Florida-0#0",
+    "Rhine-0#0"
+   ],
+   "rerank_ms": 68.12545900174882,
+   "reader_ms": 204.67254100367427,
+   "id": "5727cb4b2ca10214002d9677",
+   "question": "How far is Jacksonville from Miami?",
+   "refs": [
+    "340 miles"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Jacksonville,_Florida-1"
+  },
+  {
+   "answer": "Fort Caroline",
+   "margin": 15.0692,
+   "citations": [
+    "Jacksonville,_Florida-1#0"
+   ],
+   "search_ms": 1.6104169999998703,
+   "retrieve_ms": 2.069291003863327,
+   "total_ms": 153.90616600052454,
+   "ids": [
+    "Huguenot-0#0",
+    "Jacksonville,_Florida-1#0",
+    "French_and_Indian_War-0#0"
+   ],
+   "rerank_ms": 31.821333992411382,
+   "reader_ms": 120.01554100424983,
+   "id": "5727cb4b2ca10214002d9678",
+   "question": "What is the name of the French colony established in 1564?",
+   "refs": [
+    "Fort Caroline"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Jacksonville,_Florida-1"
+  },
+  {
+   "answer": "Timucua",
+   "margin": 6.8191,
+   "citations": [
+    "Jacksonville,_Florida-1#0"
+   ],
+   "search_ms": 1.036208000001352,
+   "retrieve_ms": 1.3864579959772527,
+   "total_ms": 125.39066599856596,
+   "ids": [
+    "Jacksonville,_Florida-1#0",
+    "Jacksonville,_Florida-0#0",
+    "French_and_Indian_War-0#0"
+   ],
+   "rerank_ms": 21.219207992544398,
+   "reader_ms": 102.78500001004431,
+   "id": "5727cb4b2ca10214002d9679",
+   "question": "Prior to the arrival of the French, the area now known as Jacksonville was previously inhabited by what people?",
+   "refs": [
+    "the Timucua",
+    "Timucua",
+    "the Timucua people"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Jacksonville,_Florida-1"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.1311249999998836,
+   "retrieve_ms": 1.4989589981269091,
+   "total_ms": 118.17049999081064,
+   "ids": [
+    "Jacksonville,_Florida-1#0",
+    "Jacksonville,_Florida-0#0",
+    "Fresno,_California-0#0"
+   ],
+   "rerank_ms": 19.95849999366328,
+   "reader_ms": 96.71304099902045,
+   "id": "5a1c55b4b4fb5d0018714605",
+   "question": "What cities 340 km from Jacksonville?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Jacksonville,_Florida-1"
+  },
+  {
+   "answer": "Neoclassical economics",
+   "margin": 3.0096,
+   "citations": [
+    "Economic_inequality-2#0"
+   ],
+   "search_ms": 1.372624999999971,
+   "retrieve_ms": 1.8056670087389648,
+   "total_ms": 155.06820799782872,
+   "ids": [
+    "Economic_inequality-2#0",
+    "Economic_inequality-1#0",
+    "Imperialism-0#0"
+   ],
+   "rerank_ms": 29.374707999522798,
+   "reader_ms": 123.88783298956696,
+   "id": "5727e9523acd2414000def95",
+   "question": "What philosophy of thought  addresses wealth inequality?",
+   "refs": [
+    "Neoclassical economics"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Economic_inequality-2"
+  },
+  {
+   "answer": "differences in value added by labor, capital and land",
+   "margin": 9.7867,
+   "citations": [
+    "Economic_inequality-2#0"
+   ],
+   "search_ms": 1.895250000001397,
+   "retrieve_ms": 2.3677089920965955,
+   "total_ms": 129.38658399798442,
+   "ids": [
+    "Economic_inequality-2#0",
+    "Economic_inequality-1#0",
+    "Imperialism-0#96"
+   ],
+   "rerank_ms": 21.962832994177006,
+   "reader_ms": 105.05604201171082,
+   "id": "5727e9523acd2414000def96",
+   "question": "What is income inequality attributed to?",
+   "refs": [
+    "differences in value added by labor, capital and land",
+    "differences in value added by different classifications of workers"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Economic_inequality-2"
+  },
+  {
+   "answer": "differences in value added by different classifications of workers",
+   "margin": -4.6002,
+   "citations": [
+    "Economic_inequality-2#0"
+   ],
+   "search_ms": 1.225125000000844,
+   "retrieve_ms": 1.652958002523519,
+   "total_ms": 118.38633300794754,
+   "ids": [
+    "Economic_inequality-2#0",
+    "Economic_inequality-1#0",
+    "Intergovernmental_Panel_on_Climate_Change-0#96"
+   ],
+   "rerank_ms": 21.40374999726191,
+   "reader_ms": 95.32962500816211,
+   "id": "5727e9523acd2414000def97",
+   "question": "What impacts distribution of wealth when evaluating labor?",
+   "refs": [
+    "different classifications of workers",
+    "differences in value added by different classifications of workers"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Economic_inequality-2"
+  },
+  {
+   "answer": "productivity gap",
+   "margin": 5.9127,
+   "citations": [
+    "Economic_inequality-2#0"
+   ],
+   "search_ms": 1.2637500000018917,
+   "retrieve_ms": 1.5946250059641898,
+   "total_ms": 96.12737499992363,
+   "ids": [
+    "Economic_inequality-2#0",
+    "Imperialism-0#96",
+    "Private_school-1#0"
+   ],
+   "rerank_ms": 22.266917003435083,
+   "reader_ms": 72.26583299052436,
+   "id": "5727e9523acd2414000def98",
+   "question": "What is the term that describes the difference between what higher paid and lower paid professionals earn?",
+   "refs": [
+    "productivity gap"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Economic_inequality-2"
+  },
+  {
+   "answer": "Inherited wealth",
+   "margin": -4.1044,
+   "citations": [
+    "Economic_inequality-1#0"
+   ],
+   "search_ms": 0.9357920000002196,
+   "retrieve_ms": 1.2482079910114408,
+   "total_ms": 107.24024999944959,
+   "ids": [
+    "Economic_inequality-2#0",
+    "Economic_inequality-1#0",
+    "Imperialism-0#0"
+   ],
+   "rerank_ms": 20.99720800470095,
+   "reader_ms": 84.9948340037372,
+   "id": "5ad243a7d7d075001a428a06",
+   "question": "What philosophy of thought addresses wealth equality?",
+   "refs": [],
+   "baseline": true,
+   "correct": false,
+   "source": "Economic_inequality-2"
+  },
+  {
+   "answer": "private research university",
+   "margin": 14.8274,
+   "citations": [
+    "University_of_Chicago-0#0"
+   ],
+   "search_ms": 1.1283750000002328,
+   "retrieve_ms": 1.4504590071737766,
+   "total_ms": 119.2270840110723,
+   "ids": [
+    "University_of_Chicago-0#0",
+    "University_of_Chicago-1#0",
+    "University_of_Chicago-1#96"
+   ],
+   "rerank_ms": 19.74408299429342,
+   "reader_ms": 98.0325420096051,
+   "id": "57283c464b864d19001647c8",
+   "question": "What kind of university is the University of Chicago?",
+   "refs": [
+    "a private research university",
+    "private research",
+    "private research university"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "University_of_Chicago-0"
+  },
+  {
+   "answer": "1890",
+   "margin": 14.9884,
+   "citations": [
+    "University_of_Chicago-0#0"
+   ],
+   "search_ms": 0.9105420000014419,
+   "retrieve_ms": 1.2630829878617078,
+   "total_ms": 120.9595830005128,
+   "ids": [
+    "University_of_Chicago-0#0",
+    "University_of_Chicago-1#0",
+    "University_of_Chicago-1#96"
+   ],
+   "rerank_ms": 20.089292011107318,
+   "reader_ms": 99.60720800154377,
+   "id": "57283c464b864d19001647c9",
+   "question": "When was the University of Chicago established?",
+   "refs": [
+    "1890"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "University_of_Chicago-0"
+  },
+  {
+   "answer": "seven",
+   "margin": 13.9207,
+   "citations": [
+    "University_of_Chicago-0#0"
+   ],
+   "search_ms": 1.1730419999985315,
+   "retrieve_ms": 1.5087079955264926,
+   "total_ms": 133.29991699720267,
+   "ids": [
+    "University_of_Chicago-0#0",
+    "University_of_Chicago-1#0",
+    "University_of_Chicago-1#96"
+   ],
+   "rerank_ms": 21.501584007637575,
+   "reader_ms": 110.2896249940386,
+   "id": "57283c464b864d19001647ca",
+   "question": "How many professional schools does the University of Chicago have?",
+   "refs": [
+    "seven"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "University_of_Chicago-0"
+  },
+  {
+   "answer": "four",
+   "margin": 13.8522,
+   "citations": [
+    "University_of_Chicago-0#0"
+   ],
+   "search_ms": 1.2351660000022093,
+   "retrieve_ms": 1.6162090032594278,
+   "total_ms": 122.44233400269877,
+   "ids": [
+    "University_of_Chicago-0#0",
+    "University_of_Chicago-1#0",
+    "University_of_Chicago-1#96"
+   ],
+   "rerank_ms": 22.092665996751748,
+   "reader_ms": 98.7334590026876,
+   "id": "57283c464b864d19001647cb",
+   "question": "How many academic research divisions does the University of Chicago have?",
+   "refs": [
+    "four"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "University_of_Chicago-0"
+  },
+  {
+   "answer": "",
+   "margin": -9.6755,
+   "citations": [],
+   "search_ms": 1.220499999999447,
+   "retrieve_ms": 1.5670419961679727,
+   "total_ms": 112.71200000192039,
+   "ids": [
+    "University_of_Chicago-0#0",
+    "University_of_Chicago-1#96",
+    "University_of_Chicago-1#0"
+   ],
+   "rerank_ms": 19.49254200735595,
+   "reader_ms": 91.65241599839646,
+   "id": "5acf774877cf76001a684e96",
+   "question": "The city of Pritzker is home to which University?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "University_of_Chicago-0"
+  },
+  {
+   "answer": "Great Yuan",
+   "margin": 14.71,
+   "citations": [
+    "Yuan_dynasty-1#0",
+    "Yuan_dynasty-1#96"
+   ],
+   "search_ms": 1.1584589999984019,
+   "retrieve_ms": 1.538083000923507,
+   "total_ms": 143.57254099741112,
+   "ids": [
+    "Yuan_dynasty-1#0",
+    "Yuan_dynasty-0#0",
+    "Yuan_dynasty-1#96"
+   ],
+   "rerank_ms": 20.495832999586128,
+   "reader_ms": 121.53862499690149,
+   "id": "57285ed5ff5b5019007da1b6",
+   "question": "What is the Chinese name for the Yuan dynasty?",
+   "refs": [
+    "Yuán Cháo",
+    "元朝"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Yuan_dynasty-0"
+  },
+  {
+   "answer": "Great Yuan",
+   "margin": 17.758,
+   "citations": [
+    "Yuan_dynasty-1#0",
+    "Yuan_dynasty-0#0",
+    "Yuan_dynasty-1#96"
+   ],
+   "search_ms": 1.2941659999996773,
+   "retrieve_ms": 1.7109170003095642,
+   "total_ms": 165.20316699461546,
+   "ids": [
+    "Yuan_dynasty-1#0",
+    "Yuan_dynasty-0#0",
+    "Yuan_dynasty-1#96"
+   ],
+   "rerank_ms": 33.30337499210145,
+   "reader_ms": 130.18887500220444,
+   "id": "57285ed5ff5b5019007da1b7",
+   "question": "What is the Yuan dynasty's official name?",
+   "refs": [
+    "the Great Yuan"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Yuan_dynasty-0"
+  },
+  {
+   "answer": "Kublai Khan",
+   "margin": 17.3824,
+   "citations": [
+    "Yuan_dynasty-0#0",
+    "Yuan_dynasty-1#0"
+   ],
+   "search_ms": 1.1902090000003227,
+   "retrieve_ms": 1.589332998264581,
+   "total_ms": 118.66145799285732,
+   "ids": [
+    "Yuan_dynasty-0#0",
+    "Yuan_dynasty-1#0",
+    "Yuan_dynasty-1#96"
+   ],
+   "rerank_ms": 21.89354199799709,
+   "reader_ms": 95.17858299659565,
+   "id": "57285ed5ff5b5019007da1b8",
+   "question": "Who started the Yuan dynasty?",
+   "refs": [
+    "Kublai Khan"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Yuan_dynasty-0"
+  },
+  {
+   "answer": "Kublai Khan",
+   "margin": 17.1968,
+   "citations": [
+    "Yuan_dynasty-0#0"
+   ],
+   "search_ms": 1.0659159999995609,
+   "retrieve_ms": 1.4284579956438392,
+   "total_ms": 128.43808300385717,
+   "ids": [
+    "Yuan_dynasty-0#0",
+    "Intergovernmental_Panel_on_Climate_Change-1#0",
+    "Yuan_dynasty-0#96"
+   ],
+   "rerank_ms": 20.479416998568922,
+   "reader_ms": 106.53020800964441,
+   "id": "57285ed5ff5b5019007da1b9",
+   "question": "Who led the Mongolian Borjigin clan?",
+   "refs": [
+    "Kublai Khan"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Yuan_dynasty-0"
+  },
+  {
+   "answer": "",
+   "margin": -9.9512,
+   "citations": [],
+   "search_ms": 1.3524170000018785,
+   "retrieve_ms": 1.7841250082710758,
+   "total_ms": 147.00504200300202,
+   "ids": [
+    "Yuan_dynasty-1#0",
+    "Yuan_dynasty-0#0",
+    "Yuan_dynasty-1#96"
+   ],
+   "rerank_ms": 29.785791994072497,
+   "reader_ms": 115.43512500065845,
+   "id": "5ad3ffb3604f3c001a3ffc93",
+   "question": "What is the Japanese name for the Yuan dynasty?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Yuan_dynasty-0"
+  },
+  {
+   "answer": "Tang dynasty",
+   "margin": 9.9371,
+   "citations": [
+    "Yuan_dynasty-1#96"
+   ],
+   "search_ms": 1.2529170000016165,
+   "retrieve_ms": 1.6071249992819503,
+   "total_ms": 120.10724999709055,
+   "ids": [
+    "Yuan_dynasty-1#0",
+    "Yuan_dynasty-0#0",
+    "Yuan_dynasty-1#96"
+   ],
+   "rerank_ms": 22.84312499978114,
+   "reader_ms": 95.65699999802746,
+   "id": "572860e03acd2414000df977",
+   "question": "What non-Chinese empire did the Yuan dynasty succeed?",
+   "refs": [
+    "Mongol Empire"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Yuan_dynasty-1"
+  },
+  {
+   "answer": "Ming dynasty",
+   "margin": 9.7522,
+   "citations": [
+    "Yuan_dynasty-1#0"
+   ],
+   "search_ms": 0.9363329999978305,
+   "retrieve_ms": 1.252250003744848,
+   "total_ms": 117.19712500052992,
+   "ids": [
+    "Yuan_dynasty-1#96",
+    "Yuan_dynasty-0#0",
+    "Yuan_dynasty-1#0"
+   ],
+   "rerank_ms": 20.14262499869801,
+   "reader_ms": 95.80224999808706,
+   "id": "572860e03acd2414000df978",
+   "question": "What dynasty came before the Yuan?",
+   "refs": [
+    "Song dynasty",
+    "Mongol Empire",
+    "the Song dynasty"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Yuan_dynasty-1"
+  },
+  {
+   "answer": "Tang dynasty",
+   "margin": 9.8135,
+   "citations": [
+    "Yuan_dynasty-1#96"
+   ],
+   "search_ms": 1.2577080000010028,
+   "retrieve_ms": 1.6447499947389588,
+   "total_ms": 103.33245899528265,
+   "ids": [
+    "Yuan_dynasty-1#96",
+    "Yuan_dynasty-1#0",
+    "Yuan_dynasty-0#96"
+   ],
+   "rerank_ms": 20.023375007440336,
+   "reader_ms": 81.66433399310336,
+   "id": "572860e03acd2414000df979",
+   "question": "What dynasty came after the Yuan?",
+   "refs": [
+    "Ming dynasty",
+    "the Ming dynasty"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Yuan_dynasty-1"
+  },
+  {
+   "answer": "Genghis Khan",
+   "margin": 15.5332,
+   "citations": [
+    "Yuan_dynasty-1#0"
+   ],
+   "search_ms": 1.132499999999709,
+   "retrieve_ms": 1.4835420006420463,
+   "total_ms": 236.5562500053784,
+   "ids": [
+    "Yuan_dynasty-1#0",
+    "Yuan_dynasty-0#0",
+    "Normans-14#0"
+   ],
+   "rerank_ms": 26.58783299557399,
+   "reader_ms": 208.48487500916235,
+   "id": "572860e03acd2414000df97a",
+   "question": "Who was Kublai Khan's grandfather?",
+   "refs": [
+    "Genghis Khan"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Yuan_dynasty-1"
+  },
+  {
+   "answer": "Tang dynasty",
+   "margin": 10.9022,
+   "citations": [
+    "Yuan_dynasty-1#96"
+   ],
+   "search_ms": 1.480666999999812,
+   "retrieve_ms": 1.8808339955285192,
+   "total_ms": 125.88541700097267,
+   "ids": [
+    "Yuan_dynasty-1#0",
+    "Yuan_dynasty-0#0",
+    "Yuan_dynasty-1#96"
+   ],
+   "rerank_ms": 24.365958000998944,
+   "reader_ms": 99.6386250044452,
+   "id": "5ad3ffef604f3c001a3ffcaf",
+   "question": "What non-Japanese empire did the Yuan dynasty succeed?",
+   "refs": [],
+   "baseline": false,
+   "correct": false,
+   "source": "Yuan_dynasty-1"
+  },
+  {
+   "answer": "Immunodeficiency",
+   "margin": 15.3734,
+   "citations": [
+    "Immune_system-1#0"
+   ],
+   "search_ms": 1.206291999998939,
+   "retrieve_ms": 1.7036249919328839,
+   "total_ms": 108.86304199812002,
+   "ids": [
+    "Immune_system-1#0",
+    "Immune_system-0#0",
+    "Imperialism-0#96"
+   ],
+   "rerank_ms": 20.762959000421688,
+   "reader_ms": 86.39645800576545,
+   "id": "5728f2e26aef051400154896",
+   "question": "What happens when the immune system less active than normal?",
+   "refs": [
+    "Immunodeficiency",
+    "Immunodeficiency occurs"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Immune_system-1"
+  },
+  {
+   "answer": "autoimmunity",
+   "margin": 14.2331,
+   "citations": [
+    "Immune_system-1#0"
+   ],
+   "search_ms": 1.222834000000148,
+   "retrieve_ms": 1.6580000083195046,
+   "total_ms": 111.66829100693576,
+   "ids": [
+    "Immune_system-1#0",
+    "Immune_system-0#0",
+    "Imperialism-0#96"
+   ],
+   "rerank_ms": 22.062374991946854,
+   "reader_ms": 87.9479160066694,
+   "id": "5728f2e26aef051400154897",
+   "question": "What is the term for a hyperactive immune system that attacks normal tissues?",
+   "refs": [
+    "autoimmunity"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Immune_system-1"
+  },
+  {
+   "answer": "Immunology",
+   "margin": 13.777,
+   "citations": [
+    "Immune_system-1#0"
+   ],
+   "search_ms": 1.3079999999972642,
+   "retrieve_ms": 1.6424579953309149,
+   "total_ms": 123.7675830052467,
+   "ids": [
+    "Immune_system-0#0",
+    "Immune_system-1#0",
+    "University_of_Chicago-1#0"
+   ],
+   "rerank_ms": 19.72004200797528,
+   "reader_ms": 102.40508300194051,
+   "id": "5728f2e26aef051400154898",
+   "question": "What field involves the study of the immune system?",
+   "refs": [
+    "Immunology"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Immune_system-1"
+  },
+  {
+   "answer": "HIV/AIDS",
+   "margin": 12.738,
+   "citations": [
+    "Immune_system-1#0"
+   ],
+   "search_ms": 1.0458749999997963,
+   "retrieve_ms": 1.3966660044388846,
+   "total_ms": 142.8192909952486,
+   "ids": [
+    "Immune_system-1#0",
+    "Immune_system-0#0",
+    "Black_Death-1#0"
+   ],
+   "rerank_ms": 23.008249991107732,
+   "reader_ms": 118.41437499970198,
+   "id": "5728f2e26aef051400154899",
+   "question": "What acquired condition results in immunodeficiency in humans?",
+   "refs": [
+    "HIV/AIDS"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Immune_system-1"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.3647500000006403,
+   "retrieve_ms": 1.7214580002473667,
+   "total_ms": 147.1187910065055,
+   "ids": [
+    "Immune_system-1#0",
+    "Immune_system-0#0",
+    "Black_Death-1#0"
+   ],
+   "rerank_ms": 22.112500009825453,
+   "reader_ms": 123.28483299643267,
+   "id": "5ad49faaba00c4001a268e24",
+   "question": "What is not caused by disorders of the immune system?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Immune_system-1"
+  },
+  {
+   "answer": "IPCC Bureau",
+   "margin": 7.1283,
+   "citations": [
+    "Intergovernmental_Panel_on_Climate_Change-1#0"
+   ],
+   "search_ms": 1.1496250000054715,
+   "retrieve_ms": 1.5000410057837144,
+   "total_ms": 206.67350001167506,
+   "ids": [
+    "Intergovernmental_Panel_on_Climate_Change-0#0",
+    "Intergovernmental_Panel_on_Climate_Change-1#0",
+    "Intergovernmental_Panel_on_Climate_Change-0#96"
+   ],
+   "rerank_ms": 25.7285419938853,
+   "reader_ms": 179.44491701200604,
+   "id": "57293b843f37b31900478133",
+   "question": "What organization is the IPCC a part of?",
+   "refs": [
+    "the United Nations"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Intergovernmental_Panel_on_Climate_Change-0"
+  },
+  {
+   "answer": "the World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP),",
+   "margin": 4.2695,
+   "citations": [
+    "Intergovernmental_Panel_on_Climate_Change-0#0"
+   ],
+   "search_ms": 1.6015000000043074,
+   "retrieve_ms": 2.0402499940246344,
+   "total_ms": 141.80895799654536,
+   "ids": [
+    "Intergovernmental_Panel_on_Climate_Change-0#0",
+    "Intergovernmental_Panel_on_Climate_Change-0#96",
+    "Intergovernmental_Panel_on_Climate_Change-1#0"
+   ],
+   "rerank_ms": 26.29116601019632,
+   "reader_ms": 113.4775419923244,
+   "id": "57293b843f37b31900478134",
+   "question": "What UN organizations established the IPCC?",
+   "refs": [
+    "the World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP)",
+    "World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP),"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Intergovernmental_Panel_on_Climate_Change-0"
+  },
+  {
+   "answer": "greenhouse gas concentrations in the atmosphere",
+   "margin": 7.3395,
+   "citations": [
+    "Intergovernmental_Panel_on_Climate_Change-0#96",
+    "Intergovernmental_Panel_on_Climate_Change-0#0"
+   ],
+   "search_ms": 1.1635419999947771,
+   "retrieve_ms": 1.5295830089598894,
+   "total_ms": 116.90449999878183,
+   "ids": [
+    "Intergovernmental_Panel_on_Climate_Change-0#96",
+    "Intergovernmental_Panel_on_Climate_Change-0#0",
+    "1973_oil_crisis-1#0"
+   ],
+   "rerank_ms": 21.8562919908436,
+   "reader_ms": 93.51862499897834,
+   "id": "57293b843f37b31900478135",
+   "question": "What does the UN want to stabilize?",
+   "refs": [
+    "greenhouse gas concentrations in the atmosphere",
+    "stabilize greenhouse gas concentrations in the atmosphere"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Intergovernmental_Panel_on_Climate_Change-0"
+  },
+  {
+   "answer": "United Nations Framework Convention on Climate Change",
+   "margin": 11.767,
+   "citations": [
+    "Intergovernmental_Panel_on_Climate_Change-0#0"
+   ],
+   "search_ms": 0.956917000003159,
+   "retrieve_ms": 1.3024159998167306,
+   "total_ms": 118.42529100249521,
+   "ids": [
+    "Intergovernmental_Panel_on_Climate_Change-0#96",
+    "Intergovernmental_Panel_on_Climate_Change-0#0",
+    "Amazon_rainforest-1#0"
+   ],
+   "rerank_ms": 19.18266699067317,
+   "reader_ms": 97.94020801200531,
+   "id": "57293b843f37b31900478136",
+   "question": "What is the UN's climate change treaty?",
+   "refs": [
+    "United Nations Framework Convention on Climate Change",
+    "United Nations Framework Convention on Climate Change (UNFCCC)",
+    "the United Nations Framework Convention on Climate Change (UNFCCC),"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Intergovernmental_Panel_on_Climate_Change-0"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.2432079999998678,
+   "retrieve_ms": 1.615208006114699,
+   "total_ms": 163.5917910025455,
+   "ids": [
+    "Intergovernmental_Panel_on_Climate_Change-0#0",
+    "European_Union_law-0#0",
+    "Imperialism-1#0"
+   ],
+   "rerank_ms": 22.52920799946878,
+   "reader_ms": 139.44737499696203,
+   "id": "5a3e2a95378766001a0024af",
+   "question": "What is the intergovernmental body under the control of the United States?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Intergovernmental_Panel_on_Climate_Change-0"
+  },
+  {
+   "answer": "factorization",
+   "margin": -2.031,
+   "citations": [
+    "Prime_number-0#96"
+   ],
+   "search_ms": 1.493291999999201,
+   "retrieve_ms": 1.915834000101313,
+   "total_ms": 179.01404200529214,
+   "ids": [
+    "Prime_number-0#0",
+    "Prime_number-0#96",
+    "Prime_number-1#96"
+   ],
+   "rerank_ms": 29.9174160027178,
+   "reader_ms": 147.18079200247303,
+   "id": "57296d571d04691400779413",
+   "question": "What is the only divisor besides 1 that a prime number can have?",
+   "refs": [
+    "itself"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Prime_number-0"
+  },
+  {
+   "answer": "factorization",
+   "margin": 3.6574,
+   "citations": [
+    "Prime_number-0#96"
+   ],
+   "search_ms": 1.31679200000508,
+   "retrieve_ms": 1.7640830046730116,
+   "total_ms": 126.27700000302866,
+   "ids": [
+    "Prime_number-0#0",
+    "Prime_number-1#0",
+    "Prime_number-0#96"
+   ],
+   "rerank_ms": 24.565916988649406,
+   "reader_ms": 99.94700000970624,
+   "id": "57296d571d04691400779414",
+   "question": "What are numbers greater than 1 that can be divided by 3 or more numbers called?",
+   "refs": [
+    "composite number",
+    "primes"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Prime_number-0"
+  },
+  {
+   "answer": "fundamental theorem of arithmetic",
+   "margin": 14.8155,
+   "citations": [
+    "Prime_number-0#0"
+   ],
+   "search_ms": 1.0869160000002012,
+   "retrieve_ms": 1.377917011268437,
+   "total_ms": 93.85991700401064,
+   "ids": [
+    "Prime_number-0#0",
+    "Prime_number-0#96",
+    "Prime_number-1#96"
+   ],
+   "rerank_ms": 18.285124999238178,
+   "reader_ms": 74.19687499350403,
+   "id": "57296d571d04691400779415",
+   "question": "What theorem defines the main role of primes in number theory?",
+   "refs": [
+    "The fundamental theorem of arithmetic",
+    "fundamental theorem of arithmetic",
+    "arithmetic"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Prime_number-0"
+  },
+  {
+   "answer": "primes",
+   "margin": 14.327,
+   "citations": [
+    "Prime_number-0#0",
+    "Prime_number-0#96"
+   ],
+   "search_ms": 0.9255409999968833,
+   "retrieve_ms": 1.2371250049909577,
+   "total_ms": 123.46025000442751,
+   "ids": [
+    "Prime_number-0#0",
+    "Prime_number-0#96",
+    "Prime_number-1#0"
+   ],
+   "rerank_ms": 20.04925000073854,
+   "reader_ms": 102.17387499869801,
+   "id": "57296d571d04691400779416",
+   "question": "Any number larger than 1 can be represented as a product of what?",
+   "refs": [
+    "a product of primes",
+    "product of primes that is unique up to ordering",
+    "primes",
+    "primes that is unique up to ordering"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Prime_number-0"
+  },
+  {
+   "answer": "prime",
+   "margin": -1.311,
+   "citations": [
+    "Prime_number-0#96"
+   ],
+   "search_ms": 1.4175000000032014,
+   "retrieve_ms": 1.8618749891174957,
+   "total_ms": 187.08983299438842,
+   "ids": [
+    "Prime_number-0#0",
+    "Prime_number-0#96",
+    "Ctenophora-1#0"
+   ],
+   "rerank_ms": 30.196791005437262,
+   "reader_ms": 155.03116699983366,
+   "id": "5a89117e19b91f001a626f2d",
+   "question": "What is the only divisor besides 1 that a product can have?",
+   "refs": [],
+   "baseline": true,
+   "correct": false,
+   "source": "Prime_number-0"
+  },
+  {
+   "answer": "primality",
+   "margin": 14.9282,
+   "citations": [
+    "Prime_number-1#0"
+   ],
+   "search_ms": 1.330458999997063,
+   "retrieve_ms": 1.698499996564351,
+   "total_ms": 126.8681670044316,
+   "ids": [
+    "Prime_number-1#0",
+    "Prime_number-0#0",
+    "Prime_number-1#96"
+   ],
+   "rerank_ms": 25.23050000309013,
+   "reader_ms": 99.93916700477712,
+   "id": "57296f293f37b319004783a3",
+   "question": "What is the name of the property that designates a number as being prime or not?",
+   "refs": [
+    "primality"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Prime_number-1"
+  },
+  {
+   "answer": "trial division",
+   "margin": 16.041,
+   "citations": [
+    "Prime_number-1#0"
+   ],
+   "search_ms": 1.2107499999983702,
+   "retrieve_ms": 1.5776250074850395,
+   "total_ms": 134.66029200935736,
+   "ids": [
+    "Prime_number-1#0",
+    "Prime_number-0#0",
+    "Islamism-1#0"
+   ],
+   "rerank_ms": 21.430458000395447,
+   "reader_ms": 111.65220900147688,
+   "id": "57296f293f37b319004783a4",
+   "question": "What is the name of the process which confirms the primality of a number n?",
+   "refs": [
+    "trial division"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Prime_number-1"
+  },
+  {
+   "answer": "Miller–Rabin primality test",
+   "margin": 14.3277,
+   "citations": [
+    "Prime_number-1#0"
+   ],
+   "search_ms": 0.9280839999992168,
+   "retrieve_ms": 1.2769169989041984,
+   "total_ms": 143.23395901010372,
+   "ids": [
+    "Prime_number-1#0",
+    "Computational_complexity_theory-1#0",
+    "Computational_complexity_theory-2#0"
+   ],
+   "rerank_ms": 20.359583009849302,
+   "reader_ms": 121.59745900135022,
+   "id": "57296f293f37b319004783a5",
+   "question": "What is the name of one algorithm useful for conveniently testing the primality of large numbers? ",
+   "refs": [
+    "the Miller–Rabin primality test",
+    "Miller–Rabin primality test"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Prime_number-1"
+  },
+  {
+   "answer": "Miller–Rabin primality test",
+   "margin": 14.002,
+   "citations": [
+    "Prime_number-1#0"
+   ],
+   "search_ms": 1.523458000003302,
+   "retrieve_ms": 1.939417008543387,
+   "total_ms": 176.0172080103075,
+   "ids": [
+    "Prime_number-1#0",
+    "Computational_complexity_theory-1#0",
+    "Computational_complexity_theory-2#0"
+   ],
+   "rerank_ms": 27.193707996048033,
+   "reader_ms": 146.8840830057161,
+   "id": "57296f293f37b319004783a6",
+   "question": "What is the name of another algorithm useful for conveniently testing the primality of large numbers? ",
+   "refs": [
+    "the AKS primality test",
+    "AKS primality test"
+   ],
+   "baseline": false,
+   "correct": false,
+   "source": "Prime_number-1"
+  },
+  {
+   "answer": "primality",
+   "margin": 6.5428,
+   "citations": [
+    "Prime_number-1#0"
+   ],
+   "search_ms": 1.3627500000002328,
+   "retrieve_ms": 1.825665996875614,
+   "total_ms": 149.7079999971902,
+   "ids": [
+    "Prime_number-1#0",
+    "Prime_number-0#0",
+    "Packet_switching-0#0"
+   ],
+   "rerank_ms": 25.393333999090828,
+   "reader_ms": 122.48900000122376,
+   "id": "5a89128d3b2508001a72a494",
+   "question": "What is the name of the property that designates a number as being efficient or not?",
+   "refs": [],
+   "baseline": false,
+   "correct": false,
+   "source": "Prime_number-1"
+  },
+  {
+   "answer": "Gaulish name Rēnos",
+   "margin": 12.8273,
+   "citations": [
+    "Rhine-1#0"
+   ],
+   "search_ms": 1.4677920000031008,
+   "retrieve_ms": 1.9701659912243485,
+   "total_ms": 188.12949999119155,
+   "ids": [
+    "Rhine-1#0",
+    "Rhine-0#0",
+    "Normans-0#0"
+   ],
+   "rerank_ms": 35.857249997206964,
+   "reader_ms": 150.30208400276024,
+   "id": "572f55e8a23a5019007fc56b",
+   "question": "Where does the name Rhine derive from? ",
+   "refs": [
+    "Gaulish name Rēnos",
+    "Rēnos",
+    "the Gaulish name Rēnos"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Rhine-1"
+  },
+  {
+   "answer": "le Rhin",
+   "margin": 16.3047,
+   "citations": [
+    "Rhine-0#0"
+   ],
+   "search_ms": 1.1341669999965234,
+   "retrieve_ms": 1.5321670070989057,
+   "total_ms": 131.19533300050534,
+   "ids": [
+    "Rhine-0#0",
+    "Rhine-1#0",
+    "Rhine-1#96"
+   ],
+   "rerank_ms": 23.63004100334365,
+   "reader_ms": 106.03312499006279,
+   "id": "572f55e8a23a5019007fc56c",
+   "question": "What is the French name for the Rhine? ",
+   "refs": [
+    "Rhin"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Rhine-1"
+  },
+  {
+   "answer": "Romansh: Rein",
+   "margin": 12.0601,
+   "citations": [
+    "Rhine-0#0"
+   ],
+   "search_ms": 1.086250000000291,
+   "retrieve_ms": 1.4310840051621199,
+   "total_ms": 130.63874999352265,
+   "ids": [
+    "Rhine-1#0",
+    "Rhine-0#0",
+    "Rhine-1#96"
+   ],
+   "rerank_ms": 22.187457987456582,
+   "reader_ms": 107.02020800090395,
+   "id": "572f55e8a23a5019007fc56d",
+   "question": "What is the Proto-Germanic adaptation of the name of the Rhine?",
+   "refs": [
+    "Rīnaz",
+    "*Rīnaz"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Rhine-1"
+  },
+  {
+   "answer": "1st century BC",
+   "margin": -5.4582,
+   "citations": [
+    "Rhine-1#0"
+   ],
+   "search_ms": 0.9467919999951846,
+   "retrieve_ms": 1.344583011814393,
+   "total_ms": 147.3392500047339,
+   "ids": [
+    "Rhine-1#0",
+    "Rhine-0#0",
+    "Normans-0#0"
+   ],
+   "rerank_ms": 21.551792000536807,
+   "reader_ms": 124.44287499238271,
+   "id": "572f55e8a23a5019007fc56e",
+   "question": "What century did the name of the Rhine come from?",
+   "refs": [
+    "1st century BC",
+    "1st",
+    "Roman-era"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Rhine-1"
+  },
+  {
+   "answer": "Romansh: Rein",
+   "margin": -2.9769,
+   "citations": [
+    "Rhine-0#0"
+   ],
+   "search_ms": 1.1213750000024447,
+   "retrieve_ms": 1.4768749970244244,
+   "total_ms": 151.93883400934283,
+   "ids": [
+    "Rhine-1#0",
+    "Rhine-0#0",
+    "Pharmacy-0#0"
+   ],
+   "rerank_ms": 22.939375005080365,
+   "reader_ms": 127.52258400723804,
+   "id": "5ad262fbd7d075001a4290dc",
+   "question": "Where are the variant forms of the name of the Rhine in ancient languages derived from?",
+   "refs": [],
+   "baseline": false,
+   "correct": false,
+   "source": "Rhine-1"
+  },
+  {
+   "answer": "12 May 1999",
+   "margin": 9.0468,
+   "citations": [
+    "Scottish_Parliament-0#96"
+   ],
+   "search_ms": 0.8945410000014817,
+   "retrieve_ms": 1.299124996876344,
+   "total_ms": 105.94850000052247,
+   "ids": [
+    "Scottish_Parliament-0#0",
+    "Scottish_Parliament-1#0",
+    "Scottish_Parliament-0#96"
+   ],
+   "rerank_ms": 18.00766700762324,
+   "reader_ms": 86.64170799602289,
+   "id": "572fac17947a6a140053cb54",
+   "question": "When was the current parliament of Scotland convened?",
+   "refs": [
+    "Following a referendum in 1997",
+    "1998"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Scottish_Parliament-0"
+  },
+  {
+   "answer": "Scotland Act 1998",
+   "margin": 9.3298,
+   "citations": [
+    "Scottish_Parliament-0#0"
+   ],
+   "search_ms": 1.140625,
+   "retrieve_ms": 1.4888750010868534,
+   "total_ms": 121.08137499308214,
+   "ids": [
+    "Scottish_Parliament-0#0",
+    "Scottish_Parliament-1#0",
+    "Scottish_Parliament-0#96"
+   ],
+   "rerank_ms": 20.138540989137255,
+   "reader_ms": 99.45395900285803,
+   "id": "572fac17947a6a140053cb55",
+   "question": "What act set out the Parliament's powers as a devolved legislature?",
+   "refs": [
+    "Scotland Act 1998",
+    "Scotland Act"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Scottish_Parliament-0"
+  },
+  {
+   "answer": "the areas in which it can make laws",
+   "margin": 10.8517,
+   "citations": [
+    "Scottish_Parliament-0#0"
+   ],
+   "search_ms": 1.332416999997804,
+   "retrieve_ms": 1.735291996737942,
+   "total_ms": 125.77529200643767,
+   "ids": [
+    "Scottish_Parliament-0#0",
+    "Scottish_Parliament-0#96",
+    "Scottish_Parliament-1#0"
+   ],
+   "rerank_ms": 25.442124999244697,
+   "reader_ms": 98.59787501045503,
+   "id": "572fac17947a6a140053cb56",
+   "question": "The legislative competence of the Parliament species what areas?",
+   "refs": [
+    "in which it can make laws",
+    "the areas in which it can make laws",
+    "powers that are \"reserved\" to the Parliament of the United Kingdom"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Scottish_Parliament-0"
+  },
+  {
+   "answer": "the Parliament of the United Kingdom",
+   "margin": 10.7938,
+   "citations": [
+    "Scottish_Parliament-0#0"
+   ],
+   "search_ms": 1.2969589999993332,
+   "retrieve_ms": 1.6770410002209246,
+   "total_ms": 122.72462500550319,
+   "ids": [
+    "Scottish_Parliament-0#0",
+    "European_Union_law-0#0",
+    "Intergovernmental_Panel_on_Climate_Change-0#0"
+   ],
+   "rerank_ms": 22.117750006145798,
+   "reader_ms": 98.92983399913646,
+   "id": "572fac17947a6a140053cb57",
+   "question": "To what body are certain powers explicitly specified as being reserved for?",
+   "refs": [
+    "Parliament of the United Kingdom",
+    "The British Parliament"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Scottish_Parliament-0"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.8918750000011642,
+   "retrieve_ms": 1.2035840045427904,
+   "total_ms": 102.71362500498071,
+   "ids": [
+    "Scottish_Parliament-0#0",
+    "Scottish_Parliament-1#0",
+    "Scottish_Parliament-0#96"
+   ],
+   "rerank_ms": 22.19537500059232,
+   "reader_ms": 79.3146659998456,
+   "id": "5ad0213377cf76001a686b0c",
+   "question": "What act convened the old parliament of Scotland?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Scottish_Parliament-0"
+  },
+  {
+   "answer": "Islamism",
+   "margin": 11.8341,
+   "citations": [
+    "Islamism-0#0"
+   ],
+   "search_ms": 1.0507500000021537,
+   "retrieve_ms": 1.367709002806805,
+   "total_ms": 126.40312500298023,
+   "ids": [
+    "Islamism-0#0",
+    "Islamism-1#0",
+    "Huguenot-1#96"
+   ],
+   "rerank_ms": 20.22975000727456,
+   "reader_ms": 104.80566599289887,
+   "id": "572ff626947a6a140053ce8e",
+   "question": "What is an Islamic revival movement?",
+   "refs": [
+    "Islamism"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Islamism-0"
+  },
+  {
+   "answer": "all spheres",
+   "margin": 8.5807,
+   "citations": [
+    "Islamism-0#0"
+   ],
+   "search_ms": 0.9839589999974123,
+   "retrieve_ms": 1.2887500051874667,
+   "total_ms": 122.96129199967254,
+   "ids": [
+    "Islamism-0#0",
+    "Immune_system-1#0",
+    "Immune_system-0#0"
+   ],
+   "rerank_ms": 21.29366699955426,
+   "reader_ms": 100.37887499493081,
+   "id": "572ff626947a6a140053ce8f",
+   "question": "What aspects of life does Islamism seek to integrate itself into?",
+   "refs": [
+    "all spheres of life.",
+    "all spheres of life",
+    "all spheres"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Islamism-0"
+  },
+  {
+   "answer": "reordering",
+   "margin": 16.2634,
+   "citations": [
+    "Islamism-0#0"
+   ],
+   "search_ms": 1.0642080000034184,
+   "retrieve_ms": 1.4033329935045913,
+   "total_ms": 112.21766599919647,
+   "ids": [
+    "Islamism-0#0",
+    "Scottish_Parliament-1#0",
+    "Scottish_Parliament-1#96"
+   ],
+   "rerank_ms": 20.867291998001747,
+   "reader_ms": 89.94704100769013,
+   "id": "572ff626947a6a140053ce90",
+   "question": "What goal does Islamism have when it comes to society and government?",
+   "refs": [
+    "reordering",
+    "reordering of government and society in accordance with the Shari'a"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Islamism-0"
+  },
+  {
+   "answer": "two poles",
+   "margin": 14.2891,
+   "citations": [
+    "Islamism-0#0"
+   ],
+   "search_ms": 0.9101670000018203,
+   "retrieve_ms": 1.2061250017723069,
+   "total_ms": 128.50374999106862,
+   "ids": [
+    "Islamism-0#0",
+    "Islamism-1#0",
+    "Geology-1#0"
+   ],
+   "rerank_ms": 21.751915992354043,
+   "reader_ms": 105.54570899694227,
+   "id": "572ff626947a6a140053ce91",
+   "question": "What have the two different Islamist movements been described as oscillating between?",
+   "refs": [
+    "poles",
+    "two poles"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Islamism-0"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.138082999998005,
+   "retrieve_ms": 1.4828330022282898,
+   "total_ms": 118.01529199874494,
+   "ids": [
+    "Islamism-0#0",
+    "Islamism-1#0",
+    "Civil_disobedience-0#0"
+   ],
+   "rerank_ms": 19.499000001815148,
+   "reader_ms": 97.0334589947015,
+   "id": "5acfe40a77cf76001a686390",
+   "question": "What is a non-Islamic revival movement?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Islamism-0"
+  },
+  {
+   "answer": "democratic",
+   "margin": 9.5385,
+   "citations": [
+    "Islamism-1#0"
+   ],
+   "search_ms": 0.9930000000022119,
+   "retrieve_ms": 1.3184169947635382,
+   "total_ms": 117.21824998676311,
+   "ids": [
+    "Islamism-1#0",
+    "Islamism-0#0",
+    "Steam_engine-0#0"
+   ],
+   "rerank_ms": 20.243499995558523,
+   "reader_ms": 95.65633299644105,
+   "id": "572ff760b2c2fd1400568677",
+   "question": "What process do moderate and reformist Islamists work within the boundaries of?",
+   "refs": [
+    "democratic",
+    "democratic process"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Islamism-1"
+  },
+  {
+   "answer": "Palestine",
+   "margin": 13.7305,
+   "citations": [
+    "Islamism-1#0"
+   ],
+   "search_ms": 0.9544170000008307,
+   "retrieve_ms": 1.2403750006342307,
+   "total_ms": 121.17633399611805,
+   "ids": [
+    "Islamism-1#0",
+    "Black_Death-1#0",
+    "Islamism-0#0"
+   ],
+   "rerank_ms": 19.740499992622063,
+   "reader_ms": 100.19545900286175,
+   "id": "572ff760b2c2fd1400568678",
+   "question": "Where does Hamas originate?",
+   "refs": [
+    "Palestine"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Islamism-1"
+  },
+  {
+   "answer": "to abolish the state of Israel",
+   "margin": 13.3062,
+   "citations": [
+    "Islamism-1#0"
+   ],
+   "search_ms": 0.9072919999962323,
+   "retrieve_ms": 1.1906250001629815,
+   "total_ms": 114.74745899613481,
+   "ids": [
+    "Islamism-1#0",
+    "Islamism-0#0",
+    "Ctenophora-0#96"
+   ],
+   "rerank_ms": 22.231374998227693,
+   "reader_ms": 91.32545899774414,
+   "id": "572ff760b2c2fd1400568679",
+   "question": "What is the goal of Islamist groups like Hezbollah and Hamas?",
+   "refs": [
+    "abolish the state of Israel"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Islamism-1"
+  },
+  {
+   "answer": "democracy",
+   "margin": 13.8247,
+   "citations": [
+    "Islamism-1#0"
+   ],
+   "search_ms": 1.0547909999950207,
+   "retrieve_ms": 1.3846250076312572,
+   "total_ms": 129.4139579986222,
+   "ids": [
+    "Islamism-1#0",
+    "Islamism-0#0",
+    "Intergovernmental_Panel_on_Climate_Change-0#0"
+   ],
+   "rerank_ms": 20.81037499010563,
+   "reader_ms": 107.21895800088532,
+   "id": "572ff760b2c2fd140056867a",
+   "question": "What do radical Islamist organizations reject entirely?",
+   "refs": [
+    "democracy"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Islamism-1"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 0.9570000000021537,
+   "retrieve_ms": 1.264291990082711,
+   "total_ms": 127.36216699704528,
+   "ids": [
+    "Islamism-1#0",
+    "Islamism-0#0",
+    "Steam_engine-0#0"
+   ],
+   "rerank_ms": 22.564167011296377,
+   "reader_ms": 103.53370799566619,
+   "id": "5acfe5ce77cf76001a6863ac",
+   "question": "What process do moderate and reformist Islamists not work within the boundaries of?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Islamism-1"
+  },
+  {
+   "answer": "influence",
+   "margin": 13.7321,
+   "citations": [
+    "Imperialism-0#0",
+    "Imperialism-1#0"
+   ],
+   "search_ms": 1.5737079999962589,
+   "retrieve_ms": 2.166666992707178,
+   "total_ms": 189.67720899672713,
+   "ids": [
+    "Imperialism-0#0",
+    "Imperialism-1#0",
+    "Scottish_Parliament-0#0"
+   ],
+   "rerank_ms": 33.0151670059422,
+   "reader_ms": 154.49537499807775,
+   "id": "573062662461fd1900a9cdf7",
+   "question": "Imperialism extends a country's power and what?",
+   "refs": [
+    "influence"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Imperialism-1"
+  },
+  {
+   "answer": "Formal",
+   "margin": 11.3194,
+   "citations": [
+    "Imperialism-1#0"
+   ],
+   "search_ms": 2.0593749999970896,
+   "retrieve_ms": 3.1039580062497407,
+   "total_ms": 262.1062499965774,
+   "ids": [
+    "Imperialism-0#0",
+    "Imperialism-1#0",
+    "French_and_Indian_War-2#0"
+   ],
+   "rerank_ms": 54.08087499381509,
+   "reader_ms": 204.92141699651256,
+   "id": "573062662461fd1900a9cdf8",
+   "question": "colonial rule would be considered what type of imperialism?",
+   "refs": [
+    "\"Formal imperialism\"",
+    "formal",
+    "\"Formal imperialism",
+    "Formal imperialism",
+    "Formal"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Imperialism-1"
+  },
+  {
+   "answer": "othering",
+   "margin": -4.8614,
+   "citations": [
+    "Imperialism-1#0"
+   ],
+   "search_ms": 1.5500410000022384,
+   "retrieve_ms": 2.0166250033071265,
+   "total_ms": 234.5835839951178,
+   "ids": [
+    "Imperialism-0#0",
+    "Imperialism-1#0",
+    "Civil_disobedience-0#0"
+   ],
+   "rerank_ms": 32.925708990660496,
+   "reader_ms": 199.64125000115018,
+   "id": "573062662461fd1900a9cdfa",
+   "question": "imperialism often divides countries by using which technique?",
+   "refs": [
+    "othering"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Imperialism-1"
+  },
+  {
+   "answer": "direct",
+   "margin": 8.7672,
+   "citations": [
+    "Imperialism-1#0"
+   ],
+   "search_ms": 1.611166000002413,
+   "retrieve_ms": 2.0684589981101453,
+   "total_ms": 204.2092089977814,
+   "ids": [
+    "Imperialism-1#0",
+    "Imperialism-0#0",
+    "Pharmacy-0#96"
+   ],
+   "rerank_ms": 37.58445799758192,
+   "reader_ms": 164.55629200208932,
+   "id": "573062662461fd1900a9cdfb",
+   "question": "Informal imperialism is still dominant; however, less what?",
+   "refs": [
+    "direct"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Imperialism-1"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.699083999999857,
+   "retrieve_ms": 2.200584000092931,
+   "total_ms": 229.59550000086892,
+   "ids": [
+    "Imperialism-1#0",
+    "Imperialism-0#0",
+    "Scottish_Parliament-0#0"
+   ],
+   "rerank_ms": 34.150957988458686,
+   "reader_ms": 193.2439580123173,
+   "id": "5acff3b377cf76001a6865f8",
+   "question": "Imperialism does not extend a country's power and what?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Imperialism-1"
+  },
+  {
+   "answer": "Warsaw",
+   "margin": 14.3973,
+   "citations": [
+    "Warsaw-0#0",
+    "Warsaw-1#0",
+    "Warsaw-1#96"
+   ],
+   "search_ms": 1.310791000003519,
+   "retrieve_ms": 1.7594579985598102,
+   "total_ms": 278.95462499873247,
+   "ids": [
+    "Warsaw-0#0",
+    "Warsaw-1#0",
+    "Warsaw-1#96"
+   ],
+   "rerank_ms": 48.749791996669956,
+   "reader_ms": 228.4453750035027,
+   "id": "5732b6b5328d981900602021",
+   "question": "What is the largest city of Poland?",
+   "refs": [
+    "Warsaw"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Warsaw-0"
+  },
+  {
+   "answer": "Vistula River",
+   "margin": 17.9654,
+   "citations": [
+    "Warsaw-0#0"
+   ],
+   "search_ms": 2.761958000002778,
+   "retrieve_ms": 3.4378330019535497,
+   "total_ms": 215.8296249981504,
+   "ids": [
+    "Warsaw-0#0",
+    "Warsaw-1#96",
+    "Warsaw-1#0"
+   ],
+   "rerank_ms": 47.17708399402909,
+   "reader_ms": 165.21470800216775,
+   "id": "5732b6b5328d981900602022",
+   "question": "On what river does Warsaw stand?",
+   "refs": [
+    "Vistula",
+    "Vistula River"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "Warsaw-0"
+  },
+  {
+   "answer": "260 kilometres",
+   "margin": 15.8036,
+   "citations": [
+    "Warsaw-0#0"
+   ],
+   "search_ms": 1.2518330000020796,
+   "retrieve_ms": 1.6887499950826168,
+   "total_ms": 244.25862499629147,
+   "ids": [
+    "Warsaw-0#0",
+    "Warsaw-1#0",
+    "Warsaw-1#96"
+   ],
+   "rerank_ms": 36.70845800661482,
+   "reader_ms": 205.86141699459404,
+   "id": "5732b6b5328d981900602023",
+   "question": "How far is Warsaw from the Baltic Sea?",
+   "refs": [
+    "roughly 260 kilometres",
+    "260 kilometres"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Warsaw-0"
+  },
+  {
+   "answer": "2.666 million",
+   "margin": 14.856,
+   "citations": [
+    "Warsaw-0#0"
+   ],
+   "search_ms": 1.5986250000059954,
+   "retrieve_ms": 2.089082991005853,
+   "total_ms": 191.02704199030995,
+   "ids": [
+    "Warsaw-0#0",
+    "Jacksonville,_Florida-0#0",
+    "Southern_California-1#0"
+   ],
+   "rerank_ms": 30.729542006156407,
+   "reader_ms": 158.2084169931477,
+   "id": "5732b6b5328d981900602024",
+   "question": "How many residents does the greater metropolitan area have?",
+   "refs": [
+    "2.666 million"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Warsaw-0"
+  },
+  {
+   "answer": "Mountains",
+   "margin": -3.2289,
+   "citations": [
+    "Warsaw-0#0"
+   ],
+   "search_ms": 1.544291999998677,
+   "retrieve_ms": 2.0631669904105365,
+   "total_ms": 221.16733298753388,
+   "ids": [
+    "Warsaw-0#0",
+    "Warsaw-1#0",
+    "Warsaw-1#96"
+   ],
+   "rerank_ms": 39.06495800765697,
+   "reader_ms": 180.03920798946638,
+   "id": "5ad4bbbb5b96ef001a109e88",
+   "question": "What is Warsaw known as in Carpathian?",
+   "refs": [],
+   "baseline": false,
+   "correct": false,
+   "source": "Warsaw-0"
+  },
+  {
+   "answer": "1754–1763",
+   "margin": 13.9573,
+   "citations": [
+    "French_and_Indian_War-0#0"
+   ],
+   "search_ms": 1.0365830000009737,
+   "retrieve_ms": 1.3935419992776588,
+   "total_ms": 114.90012500144076,
+   "ids": [
+    "French_and_Indian_War-0#0",
+    "French_and_Indian_War-2#0",
+    "Huguenot-0#0"
+   ],
+   "rerank_ms": 17.936082993401214,
+   "reader_ms": 95.57050000876188,
+   "id": "5733cf61d058e614000b62e9",
+   "question": "When was the French and Indian War?",
+   "refs": [
+    "1754–1763"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "French_and_Indian_War-0"
+  },
+  {
+   "answer": "British America and New France",
+   "margin": 10.7674,
+   "citations": [
+    "French_and_Indian_War-0#0"
+   ],
+   "search_ms": 0.9549160000024131,
+   "retrieve_ms": 1.2643750087590888,
+   "total_ms": 114.18429200421087,
+   "ids": [
+    "French_and_Indian_War-0#0",
+    "French_and_Indian_War-2#0",
+    "Huguenot-0#0"
+   ],
+   "rerank_ms": 17.836749990237877,
+   "reader_ms": 95.08316700521391,
+   "id": "5733cf61d058e614000b62ea",
+   "question": "Who fought in the French and Indian war?",
+   "refs": [
+    "colonies of British America and New France",
+    "British America and New France",
+    "the colonies of British America and New France"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "French_and_Indian_War-0"
+  },
+  {
+   "answer": "60,000",
+   "margin": 11.6282,
+   "citations": [
+    "French_and_Indian_War-0#0"
+   ],
+   "search_ms": 1.063916999999492,
+   "retrieve_ms": 1.348042002064176,
+   "total_ms": 117.30174999684095,
+   "ids": [
+    "French_and_Indian_War-0#0",
+    "French_and_Indian_War-2#0",
+    "Jacksonville,_Florida-1#0"
+   ],
+   "rerank_ms": 18.260707991430536,
+   "reader_ms": 97.69300000334624,
+   "id": "5733cf61d058e614000b62eb",
+   "question": "How many people were in French North American Colonies?",
+   "refs": [
+    "roughly 60,000 European settlers",
+    "60,000",
+    "60,000 European settlers"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "French_and_Indian_War-0"
+  },
+  {
+   "answer": "2 million",
+   "margin": 15.3995,
+   "citations": [
+    "French_and_Indian_War-0#0"
+   ],
+   "search_ms": 0.8985840000023018,
+   "retrieve_ms": 1.1877499928232282,
+   "total_ms": 112.65608298708685,
+   "ids": [
+    "French_and_Indian_War-0#0",
+    "French_and_Indian_War-2#0",
+    "French_and_Indian_War-2#96"
+   ],
+   "rerank_ms": 19.086500004050322,
+   "reader_ms": 92.3818329902133,
+   "id": "5733cf61d058e614000b62ec",
+   "question": "How many people were in British North American Colonies?",
+   "refs": [
+    "2 million"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "French_and_Indian_War-0"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.1110410000037518,
+   "retrieve_ms": 1.4020829985383898,
+   "total_ms": 117.26437498873565,
+   "ids": [
+    "French_and_Indian_War-0#0",
+    "French_and_Indian_War-2#0",
+    "Huguenot-0#0"
+   ],
+   "rerank_ms": 18.934124993393198,
+   "reader_ms": 96.92816699680407,
+   "id": "5ad3a01a604f3c001a3fe971",
+   "question": "When wasn't the French and Indian War?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "French_and_Indian_War-0"
+  },
+  {
+   "answer": "1755",
+   "margin": 14.8688,
+   "citations": [
+    "French_and_Indian_War-2#0"
+   ],
+   "search_ms": 0.9599589999997988,
+   "retrieve_ms": 1.3190409954404458,
+   "total_ms": 123.05295800615568,
+   "ids": [
+    "French_and_Indian_War-2#0",
+    "French_and_Indian_War-0#0",
+    "Huguenot-0#0"
+   ],
+   "rerank_ms": 19.047959009185433,
+   "reader_ms": 102.6859580015298,
+   "id": "5733d13e4776f419006612c4",
+   "question": "When did colonial governors meet with General Edward Braddock about attack on the french?",
+   "refs": [
+    "1755"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "French_and_Indian_War-2"
+  },
+  {
+   "answer": "a disaster",
+   "margin": 12.1633,
+   "citations": [
+    "French_and_Indian_War-2#0"
+   ],
+   "search_ms": 1.144958000004408,
+   "retrieve_ms": 1.4931250043446198,
+   "total_ms": 121.13029099418782,
+   "ids": [
+    "French_and_Indian_War-2#0",
+    "Steam_engine-1#0",
+    "Packet_switching-0#0"
+   ],
+   "rerank_ms": 18.0095830000937,
+   "reader_ms": 101.6275829897495,
+   "id": "5733d13e4776f419006612c5",
+   "question": "How successful was initial effort by Braddock?",
+   "refs": [
+    "disaster; he was defeated in the Battle of the Monongahela",
+    "disaster",
+    "was a disaster",
+    "he was defeated",
+    "None succeeded"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "French_and_Indian_War-2"
+  },
+  {
+   "answer": "poor management, internal divisions, and effective Canadian scouts, French regular forces, and Indian warrior allies",
+   "margin": 13.9708,
+   "citations": [
+    "French_and_Indian_War-2#0"
+   ],
+   "search_ms": 0.9640409999992698,
+   "retrieve_ms": 1.3018750032642856,
+   "total_ms": 109.71083299955353,
+   "ids": [
+    "French_and_Indian_War-2#0",
+    "French_and_Indian_War-2#96",
+    "French_and_Indian_War-0#0"
+   ],
+   "rerank_ms": 18.935375002911314,
+   "reader_ms": 89.47358299337793,
+   "id": "5733d13e4776f419006612c6",
+   "question": "Why did British operation fail in 1755, 56, 57?",
+   "refs": [
+    "combination of poor management, internal divisions, and effective Canadian scouts, French regular forces, and Indian warrior allies",
+    "poor management, internal divisions, and effective Canadian scouts, French regular forces, and Indian warrior allies",
+    "a combination of poor management, internal divisions, and effective Canadian scouts, French regular forces, and Indian warrior allies",
+    "poor management, internal divisions, and effective Canadian scouts",
+    "a combination of poor management, internal divisions, and effective Canadian scouts"
+   ],
+   "baseline": false,
+   "correct": true,
+   "source": "French_and_Indian_War-2"
+  },
+  {
+   "answer": "Fort Beauséjour",
+   "margin": 17.8383,
+   "citations": [
+    "French_and_Indian_War-2#96",
+    "French_and_Indian_War-2#0"
+   ],
+   "search_ms": 1.0437920000040322,
+   "retrieve_ms": 1.3501659996109083,
+   "total_ms": 107.96016600215808,
+   "ids": [
+    "French_and_Indian_War-2#96",
+    "French_and_Indian_War-2#0",
+    "French_and_Indian_War-0#0"
+   ],
+   "rerank_ms": 17.96454199939035,
+   "reader_ms": 88.64545800315682,
+   "id": "5733d13e4776f419006612c7",
+   "question": "In 1755 what fort did British capture?",
+   "refs": [
+    "Fort Beauséjour"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "French_and_Indian_War-2"
+  },
+  {
+   "answer": "1755",
+   "margin": -2.7288,
+   "citations": [
+    "French_and_Indian_War-2#0"
+   ],
+   "search_ms": 0.9443749999991269,
+   "retrieve_ms": 1.2549579987535253,
+   "total_ms": 109.43749999569263,
+   "ids": [
+    "French_and_Indian_War-2#0",
+    "French_and_Indian_War-0#0",
+    "Huguenot-0#0"
+   ],
+   "rerank_ms": 17.418208997696638,
+   "reader_ms": 90.76433299924247,
+   "id": "5ad3a16d604f3c001a3fe9e1",
+   "question": "When did colonial governors meet with General Edward Braddock about peace with the french?",
+   "refs": [],
+   "baseline": false,
+   "correct": false,
+   "source": "French_and_Indian_War-2"
+  },
+  {
+   "answer": "Standard Model",
+   "margin": -5.315,
+   "citations": [
+    "Force-1#0"
+   ],
+   "search_ms": 0.9084579999980633,
+   "retrieve_ms": 1.2275830085854977,
+   "total_ms": 97.12325000145938,
+   "ids": [
+    "Force-1#0",
+    "Oxygen-0#0",
+    "Imperialism-0#96"
+   ],
+   "rerank_ms": 18.50712500163354,
+   "reader_ms": 77.38854199124034,
+   "id": "57373a9fc3c5551400e51e7b",
+   "question": "What has partical physics made to describe sub-atomic forces?",
+   "refs": [
+    "Standard Model",
+    "a Standard Model"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Force-1"
+  },
+  {
+   "answer": "gauge bosons",
+   "margin": 14.2771,
+   "citations": [
+    "Force-1#0"
+   ],
+   "search_ms": 0.9737909999967087,
+   "retrieve_ms": 1.2607090029632673,
+   "total_ms": 101.8031669955235,
+   "ids": [
+    "Force-1#0",
+    "Oxygen-0#0",
+    "Force-0#96"
+   ],
+   "rerank_ms": 18.630207996466197,
+   "reader_ms": 81.91224999609403,
+   "id": "57373a9fc3c5551400e51e7c",
+   "question": "What are the exchanged particles predicted by the standard Model?",
+   "refs": [
+    "gauge bosons"
+   ],
+   "baseline": true,
+   "correct": true,
+   "source": "Force-1"
+  },
+  {
+   "answer": "Stock Exchange",
+   "margin": 2.7489,
+   "citations": [
+    "Warsaw-1#96"
+   ],
+   "search_ms": 0.8818329999994603,
+   "retrieve_ms": 1.2157500023022294,
+   "total_ms": 114.01087499689311,
+   "ids": [
+    "Force-1#0",
+    "Warsaw-1#96",
+    "Intergovernmental_Panel_on_Climate_Change-0#0"
+   ],
+   "rerank_ms": 19.05537499987986,
+   "reader_ms": 93.73974999471102,
+   "id": "57373a9fc3c5551400e51e7d",
+   "question": "What is the strongest main interaction?",
+   "refs": [
+    "strong",
+    "strong,",
+    "strong, electromagnetic"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Force-1"
+  },
+  {
+   "answer": "electromagnetic",
+   "margin": -6.8661,
+   "citations": [
+    "Force-1#0"
+   ],
+   "search_ms": 0.9046670000025188,
+   "retrieve_ms": 1.2520000018412247,
+   "total_ms": 108.72204200131819,
+   "ids": [
+    "Force-1#0",
+    "European_Union_law-0#0",
+    "Intergovernmental_Panel_on_Climate_Change-0#0"
+   ],
+   "rerank_ms": 17.79445899592247,
+   "reader_ms": 89.6755830035545,
+   "id": "57373a9fc3c5551400e51e7e",
+   "question": "What is the weakest main interaction?",
+   "refs": [
+    "gravitational"
+   ],
+   "baseline": true,
+   "correct": false,
+   "source": "Force-1"
+  },
+  {
+   "answer": "",
+   "margin": -100,
+   "citations": [],
+   "search_ms": 1.0447080000012647,
+   "retrieve_ms": 1.3600419915746897,
+   "total_ms": 95.00687499530613,
+   "ids": [
+    "Force-1#0",
+    "Force-0#96",
+    "Oxygen-1#96"
+   ],
+   "rerank_ms": 20.33812500303611,
+   "reader_ms": 73.30870800069533,
+   "id": "5ad25f82d7d075001a428f84",
+   "question": "What can decelerate particles close to the speed of light?",
+   "refs": [],
+   "baseline": false,
+   "correct": true,
+   "source": "Force-1"
+  }
+ ]
+}

@@ -4,6 +4,10 @@
 
 RAGBench helps a reviewer decide whether a retrieval change should ship. It keeps each question, ranked passage, extracted sentence and source together so a reviewer can investigate a higher average score that hides individual regressions.
 
+## Agent Lab
+
+Choose **Explore Agent Lab** for recorded LangGraph tool traces and a CPU comparison of cross-encoder reranking with multi-passage span selection. [Methods, limitations and local setup](docs/lab.md).
+
 ## Two-minute walkthrough
 
 Choose **Start guide** to run the public SQuAD comparison, open a changed answer with both cited passages and export the paired JSON. **Skip** hides the invitation. **Replay guide** uses the same public defaults without changing your current settings. The browser remembers only the dismissal preference when local storage is available.
