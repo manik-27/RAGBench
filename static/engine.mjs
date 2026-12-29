@@ -1,4 +1,4 @@
-import { precise, normalize, grounded } from "./answers.mjs";
+import { precise, normalize, grounded } from "./answers.mjs?v=30d4467";
 // Shared by the browser demo, API adapter and reproducible Node runner.
 const stop = new Set(
   "a an the to of for in is are what who was were does did on with when how where which as and it that from by do be why at has have had many this can".split(

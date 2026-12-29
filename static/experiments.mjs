@@ -5,7 +5,7 @@ import {
   compare,
   trials,
   defaults,
-} from "./engine.mjs";
+} from "./engine.mjs?v=30d4467";
 export async function digest(value) {
   return Array.from(
     new Uint8Array(
@@ -55,7 +55,7 @@ export async function experiment(data, cfg, split, vectors) {
   }
   let proposals;
   if (cfg.reader === "quantized") {
-    const { readSpans } = await import("./neural.mjs");
+    const { readSpans } = await import("./neural.mjs?v=30d4467");
     proposals = [];
     for (const [i, c] of cases.entries()) {
       const start = performance.now();

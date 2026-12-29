@@ -1,4 +1,4 @@
-import { supports, normalize } from "./answers.mjs";
+import { supports, normalize } from "./answers.mjs?v=30d4467";
 export const storageKey = "ragbench.private.v1";
 export function label(row, docs, i) {
   const { question, expected = "", type, source } = row || {};

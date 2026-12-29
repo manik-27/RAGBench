@@ -1,4 +1,4 @@
-import { archive, historyKey, snapshotPair } from "./archive.mjs";
+import { archive, historyKey, snapshotPair } from "./archive.mjs?v=30d4467";
 import {
   label,
   storageKey,
@@ -8,7 +8,7 @@ import {
   rows,
   parseCSV,
   send,
-} from "./workspace.mjs";
+} from "./workspace.mjs?v=30d4467";
 import { lab } from "./lab.mjs";
 import {
   summarize,
@@ -17,14 +17,14 @@ import {
   changedIndex,
   stages,
 } from "./insights.mjs";
-import { index, query, defaults, compare, monitor } from "./engine.mjs";
+import { index, query, defaults, compare, monitor } from "./engine.mjs?v=30d4467";
 import {
   experiment,
   regression,
   optimize,
   safety,
   digest,
-} from "./experiments.mjs";
+} from "./experiments.mjs?v=30d4467";
 const $ = (id) => document.getElementById(id),
   esc = (v) =>
     String(v)
@@ -1430,7 +1430,7 @@ function test() {
       neural,
     );
     if (cfg.reader === "quantized") {
-      r = await (await import("./neural.mjs")).readSpans(q, r);
+      r = await (await import("./neural.mjs?v=30d4467")).readSpans(q, r);
       label += " · TinyRoBERTa Q8";
     }
     if (data === personal)

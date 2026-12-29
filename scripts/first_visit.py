@@ -12,6 +12,8 @@ with sync_playwright() as p:
         errors = []
         page.on("pageerror", errors.append)
         page.on("dialog", lambda d: d.accept())
+        # Simulate a stale, incompatible unversioned engine in a browser cache.
+        page.route("**/engine.mjs", lambda route: route.abort())
         page.goto(sys.argv[1])
         loc = page.locator
 

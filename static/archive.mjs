@@ -1,5 +1,5 @@
-import { digest } from "./experiments.mjs";
-import { download } from "./workspace.mjs";
+import { digest } from "./experiments.mjs?v=30d4467";
+import { download } from "./workspace.mjs?v=30d4467";
 
 export const historyKey = "ragbench.savedPairs.v1";
 const limit = 4_000_000;
